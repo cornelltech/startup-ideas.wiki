@@ -1,1 +1,172 @@
-Welcome to the entrepreneurial-lens wiki!
+## Syllabus 
+
+### Week 1: Imagining startup ideas
+
+Learning objectives: 
+* Practice a creative approach to imagining startup ideas
+
+Discussion (30m):
+* Introduction to practicum
+* Approaches to startup ideation: 
+ * Startup ideation as a muscle
+ * Startup ideation as a toolkit
+ * Individual vs networked ideation
+ * Organic vs inorganic ideation
+* Why "ideas are cheap":
+ * Ideas are starting points
+ * Ideas aren't unique
+ * Ideas grow when shared
+ * Ideas are hard to defend
+ * Ideas are unpredictably good and bad 
+ * “It’s all about execution”
+* Working backwards from the future (the adjacent possible)
+
+Exercise (90m):
+* "Remember when..." brainstorm in randomly-assigned teams (30m)
+* Improving startup ideas (30m):
+ * Use vs usage (how many people want it vs how much do they want it)
+ * Early adopters—which few want it bad
+* "Remember when..." brainstorm in randomly-assigned teams (30m)
+
+Guests: none
+
+Recommended reading:
+* Paul Graham, [How to Get Startup Ideas](http://www.paulgraham.com/startupideas.html)
+* Steven Johnson, [Where Good Ideas Come From](http://www.amazon.com/Where-Good-Ideas-Steven-Johnson-ebook/dp/B003ZK58TA/)
+* Geoffrey Moore, [Early Adopters: The Visionaries (p25–28)](http://498w11.pbworks.com/w/file/fetch/36354350/Crossing-The-Chasm.pdf)
+
+### Week 2: Discovering startup ideas
+
+Learning objectives: 
+* Practice a data-driven approach to discovering startup ideas
+
+Discussion (20m):
+* Demand as the driver: current demand and potential demand
+* Consumer thought vs consumer behavior
+
+Exercise (100m):
+* Search query log and SEM log arbitrage in randomly-assigned teams to discover unmet or poorly met demand
+
+Guests:
+* Gerry Campbell, author of “Demand Horizon”
+
+Recommended reading:
+* Gerry Campbell, [Demand Horizon](http://www.amazon.com/Demand-Horizon-Revolutionary-Approach-Creating-ebook/dp/B00GLUPE4A/)
+
+### Week 3: Synthesizing startup ideas
+
+Learning objectives: 
+* Practice an approach to inspiring startup ideas by recombining existing startups, platforms, and use cases 
+* Gain familiarity with up-and-coming technology platforms
+
+Discussion (10m):
+* Innovation as recombination
+* VC bait (“the X of Y”)
+
+Exercise (110m):
+* Guests introduce their platforms (5m) 
+* "X of Y" brainstorm in randomly-assigned teams, where X are the given platforms and Y are random use cases (35m)
+* Improving startup ideas (30m):
+ * Market vs innovation
+ * Crowded markets
+* "X of Y" brainstorm in randomly-assigned teams, where X are random startups, platforms, etc. and Y are random use cases (40m)
+
+Guests:
+* Dejan Radeka, Client Technical Architect at IBM Watson (Watson)
+* Raphael Pass, Professor at Cornell Tech (Blockchain/Bitcoin)
+* TBD
+* TBD
+
+Required reading:
+* TBD (readings recommended by the guests about their given platforms)
+
+### Week 4: Experiencing startup ideas
+
+Learning objectives: 
+* Practice an approach for deriving startup ideas from personal experience
+
+Discussion (15m):
+* Approaches to deriving startup ideas from personal experience
+* Reducing friction, pain, effort, ugliness
+* Fulfilling wants and plugging holes
+* Blowing up features
+* Being an expert—being on the edge, riding the wave
+* Doing what’s fun and interesting
+* All the above, for a friend
+
+Exercise (105m):
+* Interview each other in randomly-assigned teams to surface frictions, needs, etc. from personal experience, then brainstorm inspired product and startup ideas (75m)
+* Share “best of” ideas (30m)
+
+Guests: none
+
+Recommended reading: none
+
+### Week 5: Iterating startup ideas
+
+Learning objectives: 
+* Practice an approach to iterating on startup ideas based on pitching and listening
+* Gain familiarity with unfamiliar market sectors
+
+Discussion (10m):
+* Iterating on startup ideas (5m)
+* Guests introduce themselves and their spaces of interest (5m)
+
+Exercise (110m):
+* Guests further describe their spaces of interest to randomly-assigned teams (10m)
+* Each team originates a seed of an idea in the given space and drafts a NewCo deck (30m)
+* Each team pitches deck to guest in that space and gets feedback (10m/team, 30m total)
+* Students improve their deck based on feedback (20m)
+* As a group, share “best” idea from each space (5m/team, 20m total)
+
+Guests:
+* Green Visor (fintech)
+* Mor Naaman, Professor at Cornell Tech (connective media)
+* Deborah Estrin, Professor at Cornell Tech (health tech)
+* [Brain Challenge](http://www.brainstartupchallenge.org) (health tech)
+* Michael Faye, Director at GiveDirectly (social entrepreneurship)
+ 
+Required reading:
+* Nat Turner, [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea)
+
+Homework:
+* As input to next week’s debate, students submit their own favorite ideas, each with a brief narrative, and endorse the ideas of other students
+* Pre-assigned advocates and challengers prepare their arguments for next week’s debate
+
+### Week 6: Debating startup ideas
+
+Learning objectives: 
+* Practice debating the promise of startup ideas
+* Practice helping each other improve startup ideas
+
+Discussion: none
+
+Exercise (120m):
+* Debate open to the Cornell Tech community, where the most endorsed ideas are debated by pre-assigned advocates and challengers (first hour)
+* Working session to improve everyone’s most endorsed idea, with pre-assigned teams (second hour)
+
+Guests:
+* Cornell Tech community (for the open debate)
+
+Recommended Reading:
+* TBD (debate tips)
+
+Homework:
+* Attend the social directly after this week’s practicum
+* For next session, self-organize into teams focused on a specific startup idea and prepare a short narrative on the team’s choice of idea and team members and the team’s ambitions for next semester’s Startup Project.
+
+### Week 7: Launching startup projects
+
+Learning objectives: 
+* Practice creating and presenting a short-form narrative
+
+Discussion: none
+
+Exercise (120m):
+* Teams unveil their team selections and startup ideas in the form of a short narrative, including their initial thoughts on what they plan to build for their Startup Project the following semester (5m/team)
+
+Guests:
+* Cornell Tech community
+
+Recommended Readings:
+* The [Startup Projects](https://github.com/cornelltech/startup-projects) page
