@@ -24,8 +24,8 @@ Discussion (30m):
 Exercise (90m):
 * "Remember when..." brainstorm in randomly-assigned teams (30m)
 * Improving startup ideas (30m):
- * Use vs usage (how many people want it vs how much do they want it)
- * Early adopters—which few want it bad
+ * Evaluating startup potential with the product/market map
+ * Early adopters and usage
 * "Remember when..." brainstorm in randomly-assigned teams (30m)
 
 Guests: none
