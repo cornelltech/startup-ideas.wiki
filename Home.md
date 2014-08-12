@@ -24,7 +24,7 @@ Discussion (30m):
 Exercise (90m):
 * "Remember when..." brainstorm in randomly-assigned teams (30m)
 * Improving startup ideas (30m):
- * [Evaluating startup potential](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Evaluating%20startup%20potential%20map.pdf) with the product/market map
+ * Evaluating startup potential with the [product/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Evaluating%20startup%20potential%20map.pdf)
  * Early adopters and usage
 * "Remember when..." brainstorm in randomly-assigned teams (30m)
 
@@ -67,7 +67,7 @@ Exercise (110m):
 * Guests introduce their platforms (5m) 
 * "X of Y" brainstorm in randomly-assigned teams, where X are the given platforms and Y are random use cases (35m)
 * Improving startup ideas (30m):
- * [Imagining disruptive startups](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Imagining%20disruptive%20startups%20map.pdf) with the innovation/market map
+ * Imagining disruptive startups with the [innovation/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Imagining%20disruptive%20startups%20map.pdf)
  * Crowded markets
 * "X of Y" brainstorm in randomly-assigned teams, where X are random startups, platforms, etc. and Y are random use cases (40m)
 
