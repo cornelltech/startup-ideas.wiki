@@ -122,7 +122,7 @@ Exercise (110m):
 Guests:
 * TBD at Green Visor (fintech)
 * Mor Naaman, Professor at Cornell Tech (connective media)
-* Deborah Estrin, Professor at Cornell Tech and TBD at [Brain Challenge](http://www.brainstartupchallenge.org) (health tech)
+* Deborah Estrin, Professor at Cornell Tech and Rosemarie Truman at [Brain Challenge](http://www.brainstartupchallenge.org) (health tech)
 * Michael Faye, Director at GiveDirectly (social entrepreneurship)
  
 Required reading:
