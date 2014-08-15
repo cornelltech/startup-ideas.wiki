@@ -1,4 +1,5 @@
 There are several successful startup companies that started as an idea inspired by unquestionable pain or inefficiency experienced by the founder and other individuals. Based on this principle, one method of startup discovery is to develop a systematic and scalable approach to alleviating friction in individuals’ lives. Below is a list of interview questions that can help surface friction and reveal new market opportunities:
+
 1. What was the most time consuming task you experienced last week?
 2. Tell me about a responsibility that you have been putting off for weeks. Why haven’t you done it yet?
 3. What was the most inefficient process or workflow that you experienced in your last job?
