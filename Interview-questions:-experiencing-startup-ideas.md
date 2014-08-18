@@ -37,6 +37,7 @@ Below are questions to help you derive of startup ideas:
      a. What is something you understand about this area that a common enthusiast does not?
      b. What is the biggest challenge facing this area? How would you address it with unlimited resources? 
         How can you implement that solution with limited resources?
+
 2. In your opinion, what industry is undergoing the most radical change?
 3. What was changing rapidly in your last place of employment?
 
