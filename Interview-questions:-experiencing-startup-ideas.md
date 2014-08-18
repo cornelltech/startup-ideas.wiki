@@ -21,7 +21,7 @@ Below are questions to help you derive of startup ideas:
 
 1. What was the most inefficient process or workflow that you experienced in your last job?
 2. Tell me about a common process/experience (e.g. handwritten thank you notes) that you remember from the past that no longer exists. What replaced that process/experience (e.g. emailing thank you notes)? What can replace the replacement? 
-3. Think about a community that you identify with; what is one pressing need and how will you solve it?
+3. Think about a community that you identify with; what is one pressing need of the community and how would you solve it?
 
 **Blowing up features**
 
