@@ -1,4 +1,4 @@
-Below are questions to help inspire startup ideas:
+Below are questions to help inspire startup ideas. Use these questions to brainstorm startup ideas and to iterate on those ideas to develop thought startups that are based on first hand experiences.
 
 **Personal experience**
 
