@@ -33,6 +33,7 @@ Below are questions to help you derive of startup ideas:
 **Being an expert—being on the edge, riding the wave**
 
 1. The people who know you the best would say you are a master of what?
+
      a. What is something you understand about this area that a common enthusiast does not?
      b. What is the biggest challenge facing this area? How would you address it with unlimited resources? 
         How can you implement that solution with limited resources?
