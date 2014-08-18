@@ -1,4 +1,4 @@
-Below are questions to help you derive of startup ideas:
+Below are questions to help inspire startup ideas:
 
 **Personal experience**
 
