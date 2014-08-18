@@ -15,7 +15,7 @@ Below are questions to help you derive of startup ideas:
 4. Name 5 of the most repetitive and trivial tasks that you complete from week-to-week. Name tasks that can be automated by other humans, machines, or algorithms.
 5. Complete the sentence. If I had endless resources, I would pay someone to _________.
 6. Complete the sentence. People of the future will not have to deal with _________.
-7. Tell me about an innovative startup idea that you have that solves a problem you faced first hand.
+7. Tell me about an innovative startup idea that you have that solves a problem you faced?
 
 **Fulfilling wants and plugging holes**
 
