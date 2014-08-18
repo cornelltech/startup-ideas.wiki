@@ -2,7 +2,7 @@ Below are questions to help you derive of startup ideas:
 
 **Personal experience**
 
-1. What is the most urgent and important item in your to-do list right now?
+1. What is the most urgent and important task in your to-do list right now?
 2. What is the most mundane assignment you completed within the last month?
 3. What is something you want to learn to do, but don’t have enough time to dedicate to it?
 4. Complete the sentence. The most joyful time in my life was _________, I wish I can repeat the experience/feeling over and over again.
