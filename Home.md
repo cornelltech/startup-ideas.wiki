@@ -65,11 +65,11 @@ Discussion (10m):
 
 Exercise (110m):
 * Guests introduce their platforms (5m) 
-* "X of Y" brainstorm in randomly-assigned teams, where X are the given platforms and Y are random use cases (35m)
+* Play VC Bait in randomly-assigned teams, with guests as the VCs playing their given platforms as comparables (35m)
 * Improving startup ideas (30m):
  * Imagining disruptive startups with the [innovation/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Imagining%20disruptive%20startups%20map.pdf)
  * Crowded markets
-* "X of Y" brainstorm in randomly-assigned teams, where X are random startups, platforms, etc. and Y are random use cases (40m)
+* Play VC Bait in randomly-assigned teams, with guests as the VCs, now playing all comparables (40m)
 
 Guests:
 * Dejan Radeka, Client Technical Architect at IBM Watson (Watson)
