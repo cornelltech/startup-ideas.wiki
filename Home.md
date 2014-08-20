@@ -63,7 +63,10 @@ Learning objectives:
 * Practice an approach to inspiring startup ideas by recombining existing startups, platforms, and use cases 
 * Gain familiarity with up-and-coming technology platforms
 
-Prework: none
+Prework: 
+
+* Required readings:
+ * TBD (readings recommended by the guests about their given platforms)
 
 Discussion (10m):
 * Innovation as recombination
@@ -82,9 +85,6 @@ Guests:
 * Raphael Pass, Professor at Cornell Tech and Ken Lang, CTO at Vringo and former CTO at Lycos (Blockchain/Bitcoin)
 * TBD
 * TBD
-
-Required reading:
-* TBD (readings recommended by the guests about their given platforms)
 
 ### Week 4: Experiencing startup ideas
 
@@ -108,8 +108,6 @@ Exercise (105m):
 
 Guests: none
 
-Recommended reading: none
-
 ### Week 5: Iterating startup ideas
 
 Learning objectives: 
@@ -119,6 +117,8 @@ Learning objectives:
 Prework:
 
 * Based on assigned team and space, prepare a seed of a startup idea to discuss with guest in that space
+* Required reading:
+ * Nat Turner, [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea)
 
 Discussion (10m):
 * Iterating on startup ideas (5m)
@@ -136,9 +136,6 @@ Guests:
 * Deborah Estrin, Professor at Cornell Tech and Rosemarie Truman at [Brain Challenge](http://www.brainstartupchallenge.org) (health tech)
 * Michael Faye, Director at GiveDirectly (social entrepreneurship)
  
-Required reading:
-* Nat Turner, [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea)
-
 ### Week 6: Debating startup ideas
 
 Learning objectives: 
