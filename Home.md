@@ -5,6 +5,8 @@
 Learning objectives: 
 * Practice a creative approach to imagining startup ideas
 
+Prework: none
+
 Discussion (30m):
 * Introduction to practicum
 * Approaches to startup ideation: 
@@ -40,6 +42,8 @@ Recommended reading:
 Learning objectives: 
 * Practice a data-driven approach to discovering startup ideas
 
+Prework: none
+
 Discussion (20m):
 * Demand as the driver: current demand and potential demand
 * Consumer thought vs consumer behavior
@@ -58,6 +62,8 @@ Recommended reading:
 Learning objectives: 
 * Practice an approach to inspiring startup ideas by recombining existing startups, platforms, and use cases 
 * Gain familiarity with up-and-coming technology platforms
+
+Prework: none
 
 Discussion (10m):
 * Innovation as recombination
@@ -85,6 +91,8 @@ Required reading:
 Learning objectives: 
 * Practice an approach for deriving startup ideas from personal experience
 
+Prework: none
+
 Discussion (15m):
 * Approaches to deriving startup ideas from personal experience
 * Reducing friction, pain, effort, ugliness
@@ -108,15 +116,18 @@ Learning objectives:
 * Practice an approach to iterating on startup ideas based on pitching and listening
 * Gain familiarity with unfamiliar market sectors
 
+Prework:
+
+* Based on assigned team and space, prepare a seed of a startup idea to discuss with guest in that space
+
 Discussion (10m):
 * Iterating on startup ideas (5m)
 * Guests introduce themselves and their spaces of interest (5m)
 
 Exercise (110m):
-* Guests further describe their spaces of interest to randomly-assigned teams (10m)
-* Each team originates a seed of an idea in the given space and drafts a NewCo deck (30m)
-* Each team pitches deck to guest in that space and gets feedback (10m/team, 30m total)
-* Students improve their deck based on feedback (20m)
+* Each team discusses "over coffee" a seed of a startup idea in the given space with the guest (10m/team, 30m total)
+* Each team drafts a NewCo deck and pitches to guest (10m/team, 40m total)
+* Students improve their pitch based on feedback (20m)
 * As a group, share “best” idea from each space (5m/team, 20m total)
 
 Guests:
@@ -128,15 +139,16 @@ Guests:
 Required reading:
 * Nat Turner, [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea)
 
-Homework:
-* As input to next week’s debate, students submit their own favorite ideas, each with a brief narrative, and endorse the ideas of other students
-* Pre-assigned advocates and challengers prepare their arguments for next week’s debate
-
 ### Week 6: Debating startup ideas
 
 Learning objectives: 
 * Practice debating the promise of startup ideas
 * Practice helping each other improve startup ideas
+
+Prework:
+
+* Each student submits a favorite startup idea, and all students endorse their favorite three ideas of other students
+* Based on endorsements, teams of advocates and challengers are assigned for a given startup idea to prepare their arguments for the debate
 
 Discussion: none
 
@@ -152,12 +164,15 @@ Recommended Reading:
 
 Homework:
 * Attend the social directly after this week’s practicum
-* For next session, self-organize into teams focused on a specific startup idea and prepare a short narrative on the team’s choice of idea and team members and the team’s ambitions for next semester’s Startup Project.
 
 ### Week 7: Launching startup projects
 
 Learning objectives: 
 * Practice creating and presenting a short-form narrative
+
+Prework:
+
+* Self-organize into teams focused on a specific startup idea and prepare a short narrative on the team’s choice of startup idea & team members and the team’s ambitions for next semester’s Startup Project.
 
 Discussion: none
 
