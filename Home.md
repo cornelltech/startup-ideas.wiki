@@ -83,7 +83,7 @@ Exercise (110m):
 Guests:
 * Dejan Radeka, Client Technical Architect at IBM Watson (Watson)
 * Raphael Pass, Professor at Cornell Tech and Ken Lang, CTO at Vringo and former CTO at Lycos (Blockchain/Bitcoin)
-* TBD
+* Anthony Moschella, VP Product at MakerBot
 * TBD
 
 ### Week 4: Experiencing startup ideas
