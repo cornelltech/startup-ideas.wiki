@@ -9,12 +9,6 @@ Prework: none
 
 Discussion (30m):
 * Introduction to practicum
-* Approaches to startup ideation: 
- * Startup ideation as a muscle
- * Startup ideation as a toolkit
- * Individual vs networked ideation
- * Organic vs inorganic ideation
- * Multiple approaches
 * Why "ideas are cheap":
  * Ideas are starting points
  * Ideas aren't unique
@@ -22,6 +16,12 @@ Discussion (30m):
  * Ideas are hard to defend
  * Ideas are unpredictably good and bad 
  * “It’s all about execution”
+* Approaches to startup ideation: 
+ * Startup ideation as a muscle
+ * Startup ideation as a toolkit
+ * Individual vs networked ideation
+ * Organic vs inorganic ideation
+ * Multiple approaches
 * Working backwards from the future (the adjacent possible)
 
 Exercise (90m):
