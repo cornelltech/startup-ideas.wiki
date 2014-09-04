@@ -17,8 +17,8 @@ Discussion (30m):
  * Ideas are unpredictably good and bad 
  * “It’s all about execution”
 * Approaches to startup ideation: 
- * Startup ideation as a muscle
  * Startup ideation as a toolkit
+ * Startup ideation as a muscle
  * Individual vs networked ideation
  * Organic vs inorganic ideation
  * Multiple approaches
