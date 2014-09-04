@@ -14,6 +14,7 @@ Discussion (30m):
  * Startup ideation as a toolkit
  * Individual vs networked ideation
  * Organic vs inorganic ideation
+ * Multiple approaches
 * Why "ideas are cheap":
  * Ideas are starting points
  * Ideas aren't unique
