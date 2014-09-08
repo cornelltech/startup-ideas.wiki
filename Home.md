@@ -43,7 +43,8 @@ Recommended reading:
 Learning objectives: 
 * Practice a data-driven approach to discovering startup ideas
 
-Prework: none
+Prework:
+ * Marc Andreesen, [Product/Market Fit](http://web.stanford.edu/class/ee204/ProductMarketFit.html)
 
 Discussion (20m):
 * Demand as the driver: current demand and potential demand
