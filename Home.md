@@ -48,10 +48,11 @@ Prework:
 
 Discussion (20m):
 * Demand as the driver: current demand and potential demand
-* Consumer thought vs consumer behavior
+* Supply vs demand
 
 Exercise (100m):
-* Search query log and SEM log arbitrage in randomly-assigned teams to discover unmet or poorly met demand
+* Mine search query trends to discover interesting patterns of demand in randomly-assigned teams
+* Further explore interesting patterns to discover unmet or poorly met demand
 
 Guests:
 * Gerry Campbell, author of “Demand Horizon”
