@@ -69,7 +69,9 @@ Learning objectives:
 Prework: 
 
 * Required readings:
- * TBD (readings recommended by the guests about their given platforms)
+ * [How the bitcon protocol works](http://www.michaelnielsen.org/ddi/how-the-bitcoin-protocol-actually-works/)
+ * [Innovation in 3D Printing](https://www.youtube.com/watch?v=GB5527VPfTQ&index=8&list=PLbzoR-pLrL6qmJ5_7hf64Uku-sGt5nLKs)
+ * [3d Printing in the educational segment (from  1:07-1:30)](http://techland.time.com/2013/11/21/time-panel-discussion-the-future-of-invention/)
 
 Discussion (10m):
 * Innovation as recombination
