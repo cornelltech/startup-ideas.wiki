@@ -83,12 +83,12 @@ Discussion (10m):
 * VC bait (“the X of Y”)
 
 Exercise (110m):
-* Guests introduce their platforms (5m) 
-* Play VC Bait in randomly-assigned teams, with guests as the VCs playing their given platforms as comparables (35m)
-* Improving startup ideas (30m):
+* Play VC Bait in randomly-assigned teams (30m)
+* Improving startup ideas (15m):
  * Imagining disruptive startups with the [innovation/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Imagining%20disruptive%20startups%20map.pdf)
  * Crowded markets
-* Play VC Bait in randomly-assigned teams, with guests as the VCs, now playing all comparables (40m)
+* Guests introduce their platforms (15m)
+* Play VC Bait in randomly-assigned teams within three groups (Watson, Bitcoin, 3D Printing), with guests as the VCs playing their given platforms as comparables (50m)
 
 Guests:
 * Dejan Radeka, Client Technical Architect at IBM Watson (Watson)
