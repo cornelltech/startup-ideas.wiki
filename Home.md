@@ -68,16 +68,15 @@ Learning objectives:
 
 Prework: 
 
-* Required readings:
- * [All about Watson](http://www.ibm.com/smarterplanet/us/en/ibmwatson/what-is-watson.html)
- * Watson examples:
-  * [Jeopardy IBM challenge day 1](https://www.youtube.com/watch?v=uMpPT_2gADM)
-  * [Jeopardy IBM challenge day 1](https://www.youtube.com/watch?v=JIuTJYQLhuQ)
-  * [Oncology demo](https://www.youtube.com/watch?v=HZsPc0h_mtM)
-  * [IBM’s Watson-Based Oncology Computing System Recommends Treatment with High Accuracy](http://am.asco.org/ibm%E2%80%99s-watson-based-oncology-computing-system-recommends-treatment-high-accuracy)
- * [How the bitcon protocol works](http://www.michaelnielsen.org/ddi/how-the-bitcoin-protocol-actually-works/)
- * [Innovation in 3D printing](https://www.youtube.com/watch?v=GB5527VPfTQ&index=8&list=PLbzoR-pLrL6qmJ5_7hf64Uku-sGt5nLKs)
- * [3D printing in the educational segment (from  1:07-1:30)](http://techland.time.com/2013/11/21/time-panel-discussion-the-future-of-invention/)
+* [All about Watson](http://www.ibm.com/smarterplanet/us/en/ibmwatson/what-is-watson.html)
+* Watson examples:
+ * [Jeopardy IBM challenge day 1](https://www.youtube.com/watch?v=uMpPT_2gADM)
+ * [Jeopardy IBM challenge day 1](https://www.youtube.com/watch?v=JIuTJYQLhuQ)
+ * [Oncology demo](https://www.youtube.com/watch?v=HZsPc0h_mtM)
+ * [IBM’s Watson-Based Oncology Computing System Recommends Treatment with High Accuracy](http://am.asco.org/ibm%E2%80%99s-watson-based-oncology-computing-system-recommends-treatment-high-accuracy)
+* [How the bitcon protocol works](http://www.michaelnielsen.org/ddi/how-the-bitcoin-protocol-actually-works/)
+* [Innovation in 3D printing](https://www.youtube.com/watch?v=GB5527VPfTQ&index=8&list=PLbzoR-pLrL6qmJ5_7hf64Uku-sGt5nLKs)
+* [3D printing in the educational segment (from  1:07-1:30)](http://techland.time.com/2013/11/21/time-panel-discussion-the-future-of-invention/)
 
 Discussion (10m):
 * Innovation as recombination
