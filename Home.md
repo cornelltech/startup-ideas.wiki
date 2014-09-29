@@ -44,7 +44,7 @@ Learning objectives:
 * Practice a data-driven approach to discovering startup ideas
 
 Prework:
- * Marc Andreesen, [Product/Market Fit](http://web.stanford.edu/class/ee204/ProductMarketFit.html)
+* Marc Andreesen, [Product/Market Fit](http://web.stanford.edu/class/ee204/ProductMarketFit.html)
 
 Discussion (20m):
 * Demand as the driver: current demand and potential demand
@@ -69,7 +69,6 @@ Learning objectives:
 Prework: 
 
 * Required readings:
-
  * [All about Watson](http://www.ibm.com/smarterplanet/us/en/ibmwatson/what-is-watson.html)
  * Watson examples:
   * [Jeopardy IBM challenge day 1](https://www.youtube.com/watch?v=uMpPT_2gADM)
