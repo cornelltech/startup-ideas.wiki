@@ -78,7 +78,6 @@ Prework:
 * More Bitcoin examples: 
  * [How Bitcoin works diagram](http://spectrum.ieee.org/img/06Bitcoin-1338412974774.jpg)
  * [Future of money](http://www.wired.com/2013/11/bitcoin-survival-guide)
- * []()
 * [About MakerBot] (http://www.makerbot.com/?gclid=CjwKEAjwhqShBRDS95LciqqaonISJADj1rgawz0-g27aLpbx-Hg1Xnat8CDoGd960T9jZKxAMAzugxoCv1fw_wcB):
 * 3D printing examples
  * [Innovation in 3D printing](https://www.youtube.com/watch?v=GB5527VPfTQ&index=8&list=PLbzoR-pLrL6qmJ5_7hf64Uku-sGt5nLKs)
