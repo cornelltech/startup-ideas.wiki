@@ -74,9 +74,16 @@ Prework:
  * [Jeopardy IBM challenge day 1](https://www.youtube.com/watch?v=JIuTJYQLhuQ)
  * [Oncology demo](https://www.youtube.com/watch?v=HZsPc0h_mtM)
  * [IBM’s Watson-Based Oncology Computing System Recommends Treatment with High Accuracy](http://am.asco.org/ibm%E2%80%99s-watson-based-oncology-computing-system-recommends-treatment-high-accuracy)
-* [How the bitcon protocol works](http://www.michaelnielsen.org/ddi/how-the-bitcoin-protocol-actually-works/)
-* [Innovation in 3D printing](https://www.youtube.com/watch?v=GB5527VPfTQ&index=8&list=PLbzoR-pLrL6qmJ5_7hf64Uku-sGt5nLKs)
-* [3D printing in the educational segment (from  1:07-1:30)](http://techland.time.com/2013/11/21/time-panel-discussion-the-future-of-invention/)
+* [All about Bitcoin](http://www.michaelnielsen.org/ddi/how-the-bitcoin-protocol-actually-works/):
+* More Bitcoin examples: 
+ * [How Bitcoin works diagram](http://spectrum.ieee.org/img/06Bitcoin-1338412974774.jpg)
+ * [Future of money](http://www.wired.com/2013/11/bitcoin-survival-guide)
+ * []()
+* [About MakerBot] (http://www.makerbot.com/?gclid=CjwKEAjwhqShBRDS95LciqqaonISJADj1rgawz0-g27aLpbx-Hg1Xnat8CDoGd960T9jZKxAMAzugxoCv1fw_wcB):
+* 3D printing examples
+ * [Innovation in 3D printing](https://www.youtube.com/watch?v=GB5527VPfTQ&index=8&list=PLbzoR-pLrL6qmJ5_7hf64Uku-sGt5nLKs)
+https://www.youtube.com/watch?v=nRtuX-3ACxU
+ * [3D printing in the educational segment (from  1:07-1:30)](http://techland.time.com/2013/11/21/time-panel-discussion-the-future-of-invention/)
 
 Discussion (10m):
 * Innovation as recombination
