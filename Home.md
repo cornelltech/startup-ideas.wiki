@@ -99,7 +99,7 @@ Exercise (110m):
 Guests:
 * Dejan Radeka, Client Technical Architect at IBM Watson (Watson)
 * Ken Lang, CTO at Vringo and former CTO at Lycos and Scott Johnson, CFO of Coinometrics (Blockchain/Bitcoin)
-* Anthony Moschella, VP Product and Johnathan Cook, Senior Product Manager at MakerBot (3D Printing)
+* Anthony Moschella, VP Product and Jonathan Cook, Senior Product Manager at MakerBot (3D Printing)
 
 ### Week 4: Experiencing startup ideas
 
