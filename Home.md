@@ -118,7 +118,7 @@ Discussion (15m):
 * All the above, for a friend
 
 Exercise (105m):
-* Interview each other in randomly-assigned teams to surface frictions, needs, etc. from personal experience, then brainstorm inspired product and startup ideas (75m)
+* [Interview](Interview questions: experiencing startup ideas) each other in randomly-assigned teams to surface frictions, needs, etc. from personal experience, then brainstorm inspired product and startup ideas (75m)
 * Share “best of” ideas (30m)
 
 Guests: none
