@@ -1,5 +1,17 @@
 Use these questions to brainstorm and develop startup ideas that are based on first hand experiences.
 
+**Being an expert, being on the edge, and riding the wave**
+
+1. The people who know you the best would say you are a master of what?
+2. What do you know that few people know or understand?
+3. What is something you understand about some area that a common enthusiast does not?
+4. What is the biggest challenge facing your area of expertise? How would you address it with unlimited resources? How can you implement that solution with limited resources?
+5. What was changing rapidly in your last place of employment?
+6. In what part of your life are you an early adopter?
+7. Is there some aspect of the future that you can predict particularly well?
+8. What is your secrete sauce?
+9. What hobbies influence your professional life?
+
 **Reducing friction, pain, effort, and ugliness**
 
 1. What was the most time consuming task you experienced last week?
@@ -13,32 +25,15 @@ Use these questions to brainstorm and develop startup ideas that are based on fi
 9. What is the most mundane assignment you completed within the last month?
 10. What is something you want to learn to do, but don’t have enough time to dedicate to it?
 
-**Fulfilling wants and plugging holes**
+**Fulfilling wants, plugging holes, and blowing up features**
 
 1. What was the most inefficient process or workflow that you experienced in your last job?
 2. Tell me about a common process/experience (e.g. handwritten thank you notes) that you remember from the past that no longer exists. What replaced that process/experience (e.g. emailing thank you notes)? What can replace the replacement? 
 3. Think about a community that you identify with; what is one pressing need of the community and how would you solve it?
 4. What idea, problem, or opportunity keeps you up at night?
-
-**Blowing up features**
-
-1. Name the most utilized feature on your smartphone, tablet, and desktop? How can you make each of those features better and stand alone?
-2. What is the best feature of the app or software that you use the most?
-3. Complete the sentence. Ten years ago we used to _________, but now in 2024 we _________.
-4. Complete the sentence. I can’t believe it is 2014 and we still _________.
-
-**Being an expert—being on the edge, riding the wave**
-
-1. The people who know you the best would say you are a master of what?
-
-     a. What is something you understand about this area that a common enthusiast does not?
-
-     b. What is the biggest challenge facing this area? How would you address it with unlimited resources? 
-        How can you implement that solution with limited resources?
-
-2. In your opinion, what industry is undergoing the most radical change?
-3. What was changing rapidly in your last place of employment?
-4. What do you know that few people know or understand?
+5. What product do you wish existed?
+6. Name the most utilized feature on your smartphone, tablet, and desktop? How can you make each of those features better and stand alone?
+7. What is the best feature of the app or software that you use the most?
 
 **Doing what’s fun and interesting**
 
