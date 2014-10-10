@@ -1,13 +1,4 @@
-Below are questions to help inspire startup ideas. Use these questions to brainstorm startup ideas and to iterate on those ideas to develop thought startups that are based on first hand experiences.
-
-**Personal experience**
-
-1. What is the most urgent and important task on your to-do list right now?
-2. What is the most mundane assignment you completed within the last month?
-3. What is something you want to learn to do, but don’t have enough time to dedicate to it?
-4. What idea, problem, or opportunity keeps you up at night?
-5. What motivates you more than anything else?
-6. Complete the sentence. The most joyful time in my life was _________, I wish I can repeat the experience/feeling over and over again.
+Use these questions to brainstorm and develop startup ideas that are based on first hand experiences.
 
 **Reducing friction, pain, effort, and ugliness**
 
@@ -18,12 +9,16 @@ Below are questions to help inspire startup ideas. Use these questions to brains
 5. Complete the sentence. If I had endless resources, I would pay someone to _________.
 6. Complete the sentence. People of the future will not have to deal with _________.
 7. Tell me about an innovative startup idea that you have that solves a problem you faced?
+8. What is the most urgent and important task on your to-do list right now?
+9. What is the most mundane assignment you completed within the last month?
+10. What is something you want to learn to do, but don’t have enough time to dedicate to it?
 
 **Fulfilling wants and plugging holes**
 
 1. What was the most inefficient process or workflow that you experienced in your last job?
 2. Tell me about a common process/experience (e.g. handwritten thank you notes) that you remember from the past that no longer exists. What replaced that process/experience (e.g. emailing thank you notes)? What can replace the replacement? 
 3. Think about a community that you identify with; what is one pressing need of the community and how would you solve it?
+4. What idea, problem, or opportunity keeps you up at night?
 
 **Blowing up features**
 
@@ -52,3 +47,5 @@ Below are questions to help inspire startup ideas. Use these questions to brains
 3. What is fun to you, but weird to others?
 4. What do you think about before going to bed?
 5. Complete the sentence. When I am with friends, I really enjoy _________.
+6. What motivates you more than anything else?
+7. Complete the sentence. The most joyful time in my life was _________, I wish I can repeat the experience/feeling over and over again.
