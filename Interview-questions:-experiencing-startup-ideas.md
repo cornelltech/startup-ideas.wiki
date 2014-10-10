@@ -5,7 +5,9 @@ Below are questions to help inspire startup ideas. Use these questions to brains
 1. What is the most urgent and important task on your to-do list right now?
 2. What is the most mundane assignment you completed within the last month?
 3. What is something you want to learn to do, but don’t have enough time to dedicate to it?
-4. Complete the sentence. The most joyful time in my life was _________, I wish I can repeat the experience/feeling over and over again.
+4. What idea, problem, or opportunity keeps you up at night?
+5. What motivates you more than anything else?
+6. Complete the sentence. The most joyful time in my life was _________, I wish I can repeat the experience/feeling over and over again.
 
 **Reducing friction, pain, effort, and ugliness**
 
@@ -41,6 +43,7 @@ Below are questions to help inspire startup ideas. Use these questions to brains
 
 2. In your opinion, what industry is undergoing the most radical change?
 3. What was changing rapidly in your last place of employment?
+4. What do you know that few people know or understand?
 
 **Doing what’s fun and interesting**
 
