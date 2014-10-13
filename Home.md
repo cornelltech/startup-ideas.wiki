@@ -109,16 +109,15 @@ Learning objectives:
 Prework: none
 
 Discussion (15m):
-* Approaches to deriving startup ideas from personal experience
-* Reducing friction, pain, effort, ugliness
-* Fulfilling wants and plugging holes
-* Blowing up features
-* Being an expert—being on the edge, riding the wave
-* Doing what’s fun and interesting
-* All the above, for a friend
+* Approaches to deriving startup ideas from personal experience:
+ * Being an expert, being on the edge, and riding the wave
+ * Reducing friction, pain, effort, and ugliness
+ * Fulfilling wants, plugging holes, and blowing up features
+ * Doing what’s fun and interesting
+ * All the above, for a friend
 
 Exercise (105m):
-* [Interview](https://github.com/cornelltech/entrepreneurial-lens/wiki/Interview-questions:-experiencing-startup-ideas) each other in randomly-assigned teams to surface frictions, needs, etc. from personal experience, then brainstorm inspired product and startup ideas (75m)
+* [Interview](https://github.com/cornelltech/entrepreneurial-lens/wiki/Interview-questions:-experiencing-startup-ideas) each other in randomly-assigned teams to surface aspects of personal experience, then brainstorm inspired product and startup ideas (75m)
 * Share “best of” ideas (30m)
 
 Guests: none
