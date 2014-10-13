@@ -132,6 +132,11 @@ Prework:
 
 * Based on assigned team and space, prepare a seed of a startup idea to discuss with guest in that space
 * Required reading:
+ * Fin Tech reading:
+  * [Banking 2020](http://www.accenture.com/SiteCollectionDocuments/PDF/Accenture-Banking-2020-POV.pdf)
+  * [Visa's Design Lab](http://www.bloomberg.com/news/2014-10-02/visa-fends-off-usurpers-by-joining-apple-in-pay-system.html)
+  * [Andreessen on Finance](http://www.bloomberg.com/news/2014-10-07/andreessen-on-finance-we-can-reinvent-the-entire-thing-.html)
+  * [The Digital Wallet Revolution](http://www.nytimes.com/2014/09/11/opinion/the-digital-wallet-revolution.html?_r=1)
  * Nat Turner, [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea)
 
 Discussion (10m):
