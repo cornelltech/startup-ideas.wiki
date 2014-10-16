@@ -132,12 +132,12 @@ Prework:
 
 * Based on assigned team and space, prepare a seed of a startup idea to discuss with guest in that space
 * Required reading:
- * Fin Tech reading:
+ * Nat Turner, [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea)
+ * For fintech:
     * [Banking 2020](http://www.accenture.com/SiteCollectionDocuments/PDF/Accenture-Banking-2020-POV.pdf)
     * [Visa's Design Lab](http://www.bloomberg.com/news/2014-10-02/visa-fends-off-usurpers-by-joining-apple-in-pay-system.html)
     * [Andreessen on Finance](http://www.bloomberg.com/news/2014-10-07/andreessen-on-finance-we-can-reinvent-the-entire-thing-.html)
     * [The Digital Wallet Revolution](http://www.nytimes.com/2014/09/11/opinion/the-digital-wallet-revolution.html?_r=1)
- * Nat Turner, [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea)
 
 Discussion (10m):
 * Iterating on startup ideas (5m)
@@ -150,9 +150,9 @@ Exercise (110m):
 * As a group, share “best” idea from each space (5m/team, 20m total)
 
 Guests:
-* TBD at Green Visor (fintech)
-* Mor Naaman, Professor at Cornell Tech (connective media)
-* Deborah Estrin, Professor at Cornell Tech and Rosemarie Truman at [Brain Challenge](http://www.brainstartupchallenge.org) (health tech)
+* Mike Walsh, General Partner at Green Visor (fintech)
+* Deborah Estrin, Professor, Shuli Shwartz, EIR, and JP Pollak, Visiting Scientist, all at Cornell Tech (health tech)
+* Rosemarie Truman at [Brain Challenge](http://www.brainstartupchallenge.org) (brain tech)
 * Michael Faye, Director at GiveDirectly (social entrepreneurship)
  
 ### Week 6: Debating startup ideas
