@@ -130,7 +130,7 @@ Learning objectives:
 
 Prework:
 
-* Based on assigned team and space, prepare a seed of a startup idea to discuss with guest in that space
+* Based on assigned team and space, prepare a seed of a startup idea, using the [NewCo deck](https://github.com/cornelltech/entrepreneurial-lens/blob/master/NewCo%20Gal%20Cornell%20Tech%20EI.pdf), to discuss with guest in that space
 * Required reading:
  * Nat Turner, [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea)
  * For fintech:
@@ -145,7 +145,7 @@ Discussion (10m):
 
 Exercise (110m):
 * Each team discusses "over coffee" a seed of a startup idea in the given space with the guest (10m/team, 30m total)
-* Each team drafts a NewCo deck and pitches to guest (10m/team, 40m total)
+* Each team improves their NewCo deck and pitches to guest (10m/team, 40m total)
 * Students improve their pitch based on feedback (20m)
 * As a group, share “best” idea from each space (5m/team, 20m total)
 
