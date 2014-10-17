@@ -133,12 +133,17 @@ Prework:
 * Based on assigned team and space, prepare a seed of a startup idea, using the [NewCo deck](https://github.com/cornelltech/entrepreneurial-lens/blob/master/NewCo%20Gal%20Cornell%20Tech%20EI.pdf), to discuss with guest in that space
 * Required reading:
  * Nat Turner, [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea)
- * For fintech:
+ * For FinTech:
     * [Banking 2020](http://www.accenture.com/SiteCollectionDocuments/PDF/Accenture-Banking-2020-POV.pdf)
     * [Visa's Design Lab](http://www.bloomberg.com/news/2014-10-02/visa-fends-off-usurpers-by-joining-apple-in-pay-system.html)
     * [Andreessen on Finance](http://www.bloomberg.com/news/2014-10-07/andreessen-on-finance-we-can-reinvent-the-entire-thing-.html)
     * [The Digital Wallet Revolution](http://www.nytimes.com/2014/09/11/opinion/the-digital-wallet-revolution.html?_r=1)
-
+ * For Brain:
+    * [Brain Challenge Summary](https://github.com/cornelltech/entrepreneurial-lens/blob/master/HHS%20Brain%20Challenge%20Executive%20Summary%20AUG%201%20%202014.pdf) (base your startup idea on one of these [16 inventions](http://www.neurostartupchallenge.org/inventions.html))
+ * For Health:
+    * [Rock Health Blogs](http://rockhealth.com/resources/blog/)
+    * [Rock Health Reports](http://rockhealth.com/resources/rock-reports/)
+   
 Discussion (10m):
 * Iterating on startup ideas (5m)
 * Guests introduce themselves and their spaces of interest (5m)
