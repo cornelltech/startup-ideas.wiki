@@ -158,7 +158,7 @@ Guests:
 * Mike Walsh, General Partner at Green Visor (fintech)
 * Deborah Estrin, Professor, Shuli Shwartz, EIR, and JP Pollak, Visiting Scientist, all at Cornell Tech (health tech)
 * Rosemarie Truman,Founder and CEO, The Center for Advancing Innovation, at [Brain Challenge](http://www.brainstartupchallenge.org) (brain tech)
-* Michael Faye, Director at GiveDirectly (social entrepreneurship)
+* Satwik Seshasai, VP of Engineering at Segovia (social entrepreneurship)
  
 ### Week 6: Debating startup ideas
 
