@@ -141,8 +141,11 @@ Prework:
  * For Brain:
     * [Brain Challenge Summary](https://github.com/cornelltech/entrepreneurial-lens/blob/master/HHS%20Brain%20Challenge%20Executive%20Summary%20AUG%201%20%202014.pdf) (base your startup idea on one of these [16 inventions](http://www.neurostartupchallenge.org/inventions.html))
  * For Health:
-    * [Rock Health Blogs](http://rockhealth.com/resources/blog/)
+    * [Stanford Social Innovation Review, Social Entrepreneurship: The Case for Definition](http://rockhealth.com/resources/blog/)
     * [Rock Health Reports](http://rockhealth.com/resources/rock-reports/)
+ * Social Entrepreneurship:
+    * [Stanford Social Innovation Review, Social Entrepreneurship: The Case for Definition](http://www.ssireview.org/articles/entry/social_entrepreneurship_the_case_for_definition)
+    * [David Bornstein interview](http://www.encore.org/learn/david-bornstein)
    
 Discussion (10m):
 * Iterating on startup ideas (5m)
