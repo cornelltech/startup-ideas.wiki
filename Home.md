@@ -152,11 +152,10 @@ Discussion (10m):
 * Guests introduce themselves and their spaces of interest (5m)
 
 Exercise (110m):
-* Each team discusses "over coffee" their startup idea with guest (10m/team, 30m total)
+* Each team discusses "over coffee" their startup idea with guest (10m/team, 40m total)
 * Each team improves their NewCo deck based on feedback and prepares their pitch (20m)
-* Each team pitches to guest using their NewCo deck (5m/team, 30m total)
-* Each team improves their pitch based on feedback (20m)
-* As a group, share “best” idea from each space (5m/space, 20m total)
+* Each team pitches to guest using their NewCo deck (10m/team, 40m total)
+* As a group, discuss lessons learned. (10m)
 
 Guests:
 * Mike Walsh, General Partner at Green Visor (fintech)
