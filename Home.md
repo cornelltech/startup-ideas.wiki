@@ -171,23 +171,23 @@ Learning objectives:
 
 Prework:
 
-* Each student submits a favorite startup idea, and all students endorse their favorite three ideas of other students
-* Based on endorsements, teams of advocates and challengers are assigned for a given startup idea to prepare their arguments for the debate
+* Complete survey to endorse startup ideas in the idea tracker
+* For those students participating in the debate, prepare arguments
 
 Discussion: none
 
 Exercise (120m):
-* Debate open to the Cornell Tech community, where the most endorsed ideas are debated by pre-assigned advocates and challengers (first hour)
-* Working session to improve everyone’s most endorsed idea, with pre-assigned teams (second hour)
+* Debate open to the Cornell Tech community, where the most endorsed ideas are debated (first hour)
+* Working session to connect with like-minded students and improve each others' ideas (second hour)
 
 Guests:
 * Cornell Tech community (for the open debate)
 
 Recommended Reading:
-* TBD (debate tips)
+* Jason Goldman on debate: [part 1](http://tilde.club/~goldman/index.html#10-14-14), [part 2](http://tilde.club/~goldman/index.html#10-15-14), and [part 3](http://tilde.club/~goldman/index.html#10-16-14)
 
 Homework:
-* Attend the social directly after this week’s practicum
+* Attend the campus social directly after this week’s practicum to continue connecting with like-minded students
 
 ### Week 7: Launching startup projects
 
