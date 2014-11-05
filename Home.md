@@ -177,7 +177,7 @@ Prework:
 Discussion: none
 
 Exercise (120m):
-* Debate open to the Cornell Tech community, where the most endorsed ideas are debated (first hour)
+* [Debate](https://github.com/cornelltech/entrepreneurial-lens/wiki/Debate-Format) open to the Cornell Tech community, where the most endorsed ideas are debated (first hour)
 * Working session to connect with like-minded students and improve each others' ideas (second hour)
 
 Guests:
