@@ -167,7 +167,7 @@ Readings:
 Homework:
 
 * Add at least one idea to Unicornucopia
-* Improve at least three ideas in Unicornucopia by relating it to a cutting edge technology (for help, see list of cutting edge technologies)
+* Improve at least three ideas in Unicornucopia by relating it to a cutting edge technology (for help, see list of [cutting edge technologies](https://github.com/cornelltech/entrepreneurial-lens/wiki/Cutting-edge-technologies)
 
 ### Week 5: Entrepreneurial lens
 
@@ -188,7 +188,7 @@ Discussion (20m):
 
 Exercise (100m):
 
-* [Interview](https://github.com/cornelltech/entrepreneurial-lens/wiki/Interview-questions:-experiencing-startup-ideas) each other in assigned groups to surface aspects of personal experience, then brainstorm inspired product and startup ideas (90m)
+* [Interview](https://github.com/cornelltech/entrepreneurial-lens/wiki/Interview-questions) each other in assigned groups to surface aspects of personal experience, then brainstorm inspired product and startup ideas (90m)
 * Share "best of" ideas (10m)
 
 Guests: none
