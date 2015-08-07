@@ -1,210 +1,261 @@
 ## Syllabus 
 
-### Week 1: Imagining startup ideas
+### Week 1: BYOI (bring your own ideas)
 
-Learning objectives: 
-* Practice a creative approach to imagining startup ideas
+Learning objectives:
 
-Prework: none
+* Practice methods of critiquing and improving the startup ideas you already have
 
 Discussion (30m):
-* Introduction to practicum
+
+* Introduction to the practicum
 * Why "ideas are cheap":
- * Ideas are starting points
- * Ideas aren't unique
- * Ideas grow when shared
- * Ideas are hard to defend
- * Ideas are unpredictably good and bad 
- * “It’s all about execution”
-* Approaches to startup ideation: 
- * Startup ideation as a toolkit
- * Startup ideation as a muscle
- * Individual vs networked ideation
- * Organic vs inorganic ideation
- * Multiple approaches
-* Working backwards from the future (the adjacent possible)
+    * Ideas are starting points
+    * Ideas aren't unique
+    * Ideas grow when shared
+    * Ideas come in fragments
+    * Ideas are hard to defend
+    * Ideas are unpredictably good and bad
+    * "It’s all about execution"
+* Aspects of startup ideation: 
+    * Ideation as a toolkit
+    * Ideation as a muscle
+    * Individual vs networked ideation
+    * Organic vs inorganic ideation
+    * Multiple approaches to ideation
+    * Ideation as storytelling
+        * Product narrative
+* Critiquing and Improving startup ideas:
+    * Evaluating startup potential with the [product/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Evaluating%20startup%20potential%20map.pdf)
+        * Early adopters (high value)
+    * Imagining disruptive startups with the [innovation/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Imagining%20disruptive%20startups%20map.pdf)
+        * Existing vs imagined markets
+    * "That’s a great idea, but how can it be bigger?"
+* Unicornucopia
 
 Exercise (90m):
-* "Remember when..." brainstorm in randomly-assigned teams (30m)
-* Improving startup ideas (30m):
- * Evaluating startup potential with the [product/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Evaluating%20startup%20potential%20map.pdf)
- * Early adopters and usage
-* "Remember when..." brainstorm in randomly-assigned teams (30m)
+
+* In assigned groups, practice applying the product/market and innovation/market maps to each other’s startup ideas. Also practice applying these maps to a few existing startups.
+* Add your BYOI startup ideas to Unicornucopia
+* Share "best of" ideas (10m)
 
 Guests: none
 
-Recommended reading:
-* Paul Graham, [How to Get Startup Ideas](http://www.paulgraham.com/startupideas.html)
-* Steven Johnson, [Where Good Ideas Come From](http://www.amazon.com/Where-Good-Ideas-Steven-Johnson-ebook/dp/B003ZK58TA/)
-* Geoffrey Moore, [Early Adopters: The Visionaries (p25–28)](http://498w11.pbworks.com/w/file/fetch/36354350/Crossing-The-Chasm.pdf)
+Readings:
 
-### Week 2: Discovering startup ideas
-
-Learning objectives: 
-* Practice a data-driven approach to discovering startup ideas
-
-Prework:
-* Marc Andreesen, [Product/Market Fit](http://web.stanford.edu/class/ee204/ProductMarketFit.html)
-
-Discussion (20m):
-* Demand as the driver: current demand and potential demand
-* Supply vs demand
-
-Exercise (100m):
-* Mine search query trends to discover interesting patterns of demand in randomly-assigned teams
-* Further explore interesting patterns to discover unmet or poorly met demand
-
-Guests:
-* Gerry Campbell, author of “Demand Horizon”
-
-Recommended reading:
-* Gerry Campbell, [Demand Horizon](http://www.amazon.com/Demand-Horizon-Revolutionary-Approach-Creating-ebook/dp/B00GLUPE4A/)
-
-### Week 3: Synthesizing startup ideas
-
-Learning objectives: 
-* Practice an approach to inspiring startup ideas by recombining existing startups, platforms, and use cases 
-* Gain familiarity with up-and-coming technology platforms
-
-Prework: 
-
-* [All about Watson](http://www.ibm.com/smarterplanet/us/en/ibmwatson/what-is-watson.html)
-* Watson examples:
- * [Jeopardy IBM challenge day 1](https://www.youtube.com/watch?v=uMpPT_2gADM)
- * [Jeopardy IBM challenge day 1](https://www.youtube.com/watch?v=JIuTJYQLhuQ)
- * [Oncology demo](https://www.youtube.com/watch?v=HZsPc0h_mtM)
- * [IBM’s Watson-Based Oncology Computing System Recommends Treatment with High Accuracy](http://am.asco.org/ibm%E2%80%99s-watson-based-oncology-computing-system-recommends-treatment-high-accuracy)
-* [All about Bitcoin](http://www.michaelnielsen.org/ddi/how-the-bitcoin-protocol-actually-works/):
-* More Bitcoin examples: 
- * [How Bitcoin works diagram](http://spectrum.ieee.org/img/06Bitcoin-1338412974774.jpg)
- * [Future of money](http://www.wired.com/2013/11/bitcoin-survival-guide)
-* [About MakerBot] (http://www.makerbot.com/?gclid=CjwKEAjwhqShBRDS95LciqqaonISJADj1rgawz0-g27aLpbx-Hg1Xnat8CDoGd960T9jZKxAMAzugxoCv1fw_wcB):
-* 3D printing examples
- * [Innovation in 3D printing](https://www.youtube.com/watch?v=GB5527VPfTQ&index=8&list=PLbzoR-pLrL6qmJ5_7hf64Uku-sGt5nLKs)
-https://www.youtube.com/watch?v=nRtuX-3ACxU
- * [3D printing in the educational segment (from  1:07-1:30)](http://techland.time.com/2013/11/21/time-panel-discussion-the-future-of-invention/)
-
-Discussion (10m):
-* Innovation as recombination
-* VC bait (“the X of Y”)
-
-Exercise (110m):
-* Play VC Bait in randomly-assigned teams (30m)
-* Improving startup ideas (15m):
- * Imagining disruptive startups with the [innovation/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Imagining%20disruptive%20startups%20map.pdf)
- * Crowded markets
-* Guests introduce their platforms (15m)
-* Play VC Bait in randomly-assigned teams within three groups (Watson, Bitcoin, 3D Printing), with guests as the VCs playing their given platforms as comparables (50m)
-
-Guests:
-* Dejan Radeka, Client Technical Architect at IBM Watson (Watson)
-* Ken Lang, CTO at Vringo and former CTO at Lycos and Scott Johnson, CFO of Coinometrics (Blockchain/Bitcoin)
-* Anthony Moschella, VP Product and Jonathan Cook, Senior Product Manager at MakerBot (3D Printing)
-
-### Week 4: Experiencing startup ideas
-
-Learning objectives: 
-* Practice an approach for deriving startup ideas from personal experience
-
-Prework: none
-
-Discussion (15m):
-* Approaches to deriving startup ideas from personal experience:
- * Being an expert, being on the edge, and riding the wave
- * Reducing friction, pain, effort, and ugliness
- * Fulfilling wants, plugging holes, and blowing up features
- * Doing what’s fun and interesting
- * All the above, for a friend
-
-Exercise (105m):
-* [Interview](https://github.com/cornelltech/entrepreneurial-lens/wiki/Interview-questions:-experiencing-startup-ideas) each other in randomly-assigned teams to surface aspects of personal experience, then brainstorm inspired product and startup ideas (75m)
-* Share “best of” ideas (30m)
-
-Guests: none
-
-### Week 5: Iterating startup ideas
-
-Learning objectives: 
-* Practice an approach to iterating on startup ideas based on pitching and listening
-* Gain familiarity with unfamiliar market sectors
-
-Prework:
-
-* Based on assigned team and space, prepare a seed of a startup idea, using the [NewCo deck](https://github.com/cornelltech/entrepreneurial-lens/blob/master/NewCo%20Gal%20Cornell%20Tech%20EI.pdf), to discuss with guest in that space
-* Required reading:
- * Nat Turner, [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea)
- * For FinTech:
-    * [Banking 2020](http://www.accenture.com/SiteCollectionDocuments/PDF/Accenture-Banking-2020-POV.pdf)
-    * [Visa's Design Lab](http://www.bloomberg.com/news/2014-10-02/visa-fends-off-usurpers-by-joining-apple-in-pay-system.html)
-    * [Andreessen on Finance](http://www.bloomberg.com/news/2014-10-07/andreessen-on-finance-we-can-reinvent-the-entire-thing-.html)
-    * [The Digital Wallet Revolution](http://www.nytimes.com/2014/09/11/opinion/the-digital-wallet-revolution.html?_r=1)
- * For Brain:
-    * [Brain Challenge Summary](https://github.com/cornelltech/entrepreneurial-lens/blob/master/HHS%20Brain%20Challenge%20Executive%20Summary%20AUG%201%20%202014.pdf) (base your startup idea on one of these [16 inventions](http://www.neurostartupchallenge.org/inventions.html))
- * For Health:
-    * [Rock Health Blog](http://rockhealth.com/resources/blog/)
-    * [Rock Health Reports](http://rockhealth.com/resources/rock-reports/)
- * Social Entrepreneurship:
-    * [Stanford Social Innovation Review, Social Entrepreneurship: The Case for Definition](http://www.ssireview.org/articles/entry/social_entrepreneurship_the_case_for_definition)
-    * [David Bornstein interview](http://www.encore.org/learn/david-bornstein)
-   
-Discussion (10m):
-* Iterating on startup ideas (5m)
-* Guests introduce themselves and their spaces of interest (5m)
-
-Exercise (110m):
-* Each team discusses "over coffee" their startup idea with guest (10m/team, 40m total)
-* Each team improves their NewCo deck based on feedback and prepares their pitch (20m)
-* Each team pitches to guest using their NewCo deck (10m/team, 40m total)
-* As a group, discuss lessons learned. (10m)
-
-Guests:
-* Mike Walsh, General Partner at Green Visor (fintech)
-* Deborah Estrin, Professor, Shuli Shwartz, EIR, and JP Pollak, Visiting Scientist, all at Cornell Tech (health tech)
-* Rosemarie Truman,Founder and CEO, and Jonathan Lui, Managing Consultant at The Center for Advancing Innovation, at [Brain Challenge](http://www.brainstartupchallenge.org) (brain tech)
-* Satwik Seshasai, VP of Engineering at Segovia (social entrepreneurship)
- 
-### Week 6: Debating startup ideas
-
-Learning objectives: 
-* Practice debating the promise of startup ideas
-* Practice helping each other improve startup ideas
-
-Prework:
-
-* Complete survey to endorse startup ideas in the idea tracker
-* For those students participating in the debate, prepare arguments
-
-Discussion: none
-
-Exercise (120m):
-* [Debate](https://github.com/cornelltech/entrepreneurial-lens/wiki/Debate-Format) open to the Cornell Tech community, where the most endorsed ideas are debated (first hour)
-* Working session to connect with like-minded students and improve each others' ideas (second hour)
-
-Guests:
-* Cornell Tech community (for the open debate)
-
-Recommended Reading:
-* Jason Goldman on debate: [part 1](http://tilde.club/~goldman/index.html#10-14-14), [part 2](http://tilde.club/~goldman/index.html#10-15-14), and [part 3](http://tilde.club/~goldman/index.html#10-16-14)
+* Paul Graham, "[How to Get Startup Ideas](http://www.paulgraham.com/startupideas.html)"
+* Geoffrey Moore, "[Early Adopters: The Visionaries](http://498w11.pbworks.com/w/file/fetch/36354350/Crossing-The-Chasm.pdf)" (p25–28)
+* Jason Goldman on debate: [part 1](http://tilde.club/%7Egoldman/index.html#10-14-14), [part 2](http://tilde.club/%7Egoldman/index.html#10-15-14), and [part 3](http://tilde.club/%7Egoldman/index.html#10-16-14)
+* Michael Arrington, "[Odeo Releases Twttr](http://techcrunch.com/2006/07/15/is-twttr-interesting/)"
+* Ryan Glasgow, "[Every startup needs a story](https://medium.com/@ryanglasgow/every-startup-needs-a-story-3e224d9c6cd9)"
 
 Homework:
-* Attend the campus social directly after this week’s practicum to continue connecting with like-minded students
 
-### Week 7: Launching startup projects
+* Add at least one idea to Unicornucopia
+* Improve at least three ideas in Unicornucopia by applying the maps used in class
+
+### Week 2: Science fiction
 
 Learning objectives: 
-* Practice creating and presenting a short-form narrative
+
+* Practice a speculative approach to imagining startup ideas
+
+Discussion (30m):
+
+* Startups and science fiction (guest lecture by Josh Wolfe)
+* Startup ideas vs science fiction
+    * Adjacent possible vs adjacent probable
+    * In a world...
+
+Exercise (90m):
+
+* "Remember when..." brainstorm in assigned teams
+* Share "best of" ideas (10m)
+
+Guests:
+
+* Josh Wolfe, Co-Founder of Lux Capital
+
+Readings:
+
+* Neil Gaiman, "[Where do you get your ideas from?](https://www.youtube.com/watch?v=-C48jAkVlI0)"
+* David Lynch, "[Where do ideas come from?](https://www.youtube.com/watch?v=Fxr-7O1Bfxg)"
+* Maria Popova, "[A 5-Step Technique for Producing Ideas circa 1939](http://www.brainpickings.org/index.php/2012/05/04/a-technique-for-producing-ideas-young/)"
+
+Homework:
+
+* Add at least one idea to Unicornucopia
+* Improve at least three ideas in Unicornucopia by thinking about adjacent probabilities
+
+### Week 3: VC Bait
+
+Learning objectives: 
+
+* Practice a gamified approach to inspiring startup ideas by recombining existing startups, platforms, and use cases 
+* Gain familiarity with up-and-coming technology platforms, markets, and investment theses
+
+Discussion (30m):
+
+* Market size (guest lecture by Thatcher Bell)
+* Innovation as confluence, recombination, bisociation, combinatory play
+    * Raw material, curiosity
+    * Open networks
+    * Connecting the dots
+* VC bait ("the X of Y")
+
+Exercise (90m):
+
+* Play VC Bait in assigned teams
+* Share "best of" ideas (10m)
+
+Guests:
+
+* Thatcher Bell, Investor-in-Residence
+
+Readings:
+
+* Marc Andreessen, [Product/Market Fit](http://web.stanford.edu/class/ee204/ProductMarketFit.html)
+* Gerry Campbell, "[Demand Horizon](http://www.amazon.com/Demand-Horizon-Revolutionary-Approach-Creating-ebook/dp/B00GLUPE4A/)"
+* Tod Francis, "[What did Billion Dollar Companies Look Like at the Series A?](https://medium.com/@todfrancis/what-did-billion-dollar-companies-look-like-at-the-series-a-e53ea8043a85)"
+* Maria Popova, "[What Is Creativity? Cultural Icons on What Ideation Is and How It Works](http://www.brainpickings.org/index.php/2013/09/06/what-is-creativity/)"
+* Michael Simmons, "[The No. 1 Predictor Of Career Success According To Network Science](http://www.forbes.com/sites/michaelsimmons/2015/01/15/this-is-the-1-predictor-of-career-success-according-to-network-science/)"
+
+Homework:
+
+* Add at least one idea to Unicornucopia
+* Improve at least three ideas in Unicornucopia by reflecting on market size
+
+### Week 4: Cutting edge
+
+Learning objectives: 
+
+* Practice developing startup ideas based on cutting edge technology and business models
+* Give students a window into what cutting edge concepts their classmates are learning about in different classes
 
 Prework:
 
-* Self-organize into teams focused on a specific startup idea and prepare a short narrative on the team’s choice of startup idea & team members and the team’s ambitions for next semester’s Startup Project.
+* Bring startup ideas sourced from or inspired by your classes (some classes will have dedicated time for this)
 
-Discussion: none
+Discussion (15m):
 
-Exercise (120m):
-* Teams unveil their team selections and startup ideas in the form of a short narrative, including their initial thoughts on what they plan to build for their Startup Project the following semester (5m/team)
+* Cutting edge
+    * Domain expertise
+    * Cutting edge vs bleeding edge
+    * Execution risk
+    * Technology in search of a problem
+    * Working backwards...
+* Timing
+    * Speed vs timing
+    * Why now?
+
+Exercise (105m):
+
+* In assigned groups, practice applying the product/market and innovation/market maps to each other’s startup ideas based on other courses (90m)
+* Share "best of" ideas (15m)
 
 Guests:
-* Cornell Tech community
 
-Recommended Readings:
-* The [Startup Projects](https://github.com/cornelltech/startup-projects) page
+* Cornell Tech faculty
+
+Readings:
+
+* Nat Turner, "[90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea)" 
+* Aileen Lee, [Welcome To The Unicorn Club](http://techcrunch.com/2015/07/18/welcome-to-the-unicorn-club-2015-learning-from-billion-dollar-companies/)
+* John Lasseter, "[Technology and The Evolution of Storytelling](https://medium.com/art-science/technology-and-the-evolution-of-storytelling-d641d4a27116)"
+* UX Launchpad, "[Steve Jobs Insult Response: An Analysis](https://medium.com/ux-launchpad-notes-on-design/steve-jobs-insult-response-cbd1d6f4d73a)"
+
+Homework:
+
+* Add at least one idea to Unicornucopia
+* Improve at least three ideas in Unicornucopia by relating it to a cutting edge technology (for help, see list of cutting edge technologies)
+
+### Week 5: Entrepreneurial lens
+
+Learning objectives:
+
+* Practice an interrogative approach for deriving startup ideas from personal experience
+* Learn about the characteristics of effective startup teams
+
+Discussion (20m):
+
+* What makes a good team (lecture by Aaron Holiday)
+* Approaches to deriving startup ideas from personal experience:
+    * Being an expert, being on the edge, and riding the wave
+    * Reducing friction, pain, effort, and ugliness
+    * Fulfilling wants, plugging holes, and blowing up features
+    * Doing what’s fun and interesting
+    * All the above, for a friend
+
+Exercise (100m):
+
+* [Interview](https://github.com/cornelltech/entrepreneurial-lens/wiki/Interview-questions:-experiencing-startup-ideas) each other in assigned groups to surface aspects of personal experience, then brainstorm inspired product and startup ideas (90m)
+* Share "best of" ideas (10m)
+
+Guests: none
+
+Readings:
+
+* Claire McGregor, "[The Perfect Co-founder Checklist](https://medium.com/next-to-launch/the-perfect-cofounder-checklist-7e9a3c8d611c)"
+
+Homework:
+
+* Add at least one idea to Unicornucopia
+* Improve at least three ideas in Unicornucopia by relating them to personal experiences
+
+### Week 6: Improving ideas
+
+Learning objectives: 
+
+* Practice constructing a product narrative, and responding to critique
+
+Prework:
+
+* Self-organize into teams focused on a specific startup idea and prepare a short product narrative
+
+Exercise (120m):
+
+* Teams present their startup ideas, team members, and product narratives (5m/team). Instructors and peers provide critique.
+
+Guests:
+
+* David Tisch, Head of Startup Studio
+* Thatcher Bell, Investor-in-Residence
+
+Readings:
+
+* Ben Wiener, "[Does Your Startup Give You Goose Bumps?](https://medium.com/@beninjlm/does-your-startup-give-you-goose-bumps-2f049f28bb0)"
+* Andy Raskin, "[Storytelling for Startups: ‘What do you guys do?’](https://medium.com/firm-narrative/storytelling-for-startups-what-do-you-guys-do-646786e89267)"
+
+Homework:
+
+* Improve at least five ideas in Unicornucopia by rewriting their product narratives
+
+### Week 7: Launching startups
+
+Learning objectives: 
+
+* Practice constructing a product narrative, building a pretotype, and responding to critique
+* Rally your team for Startup Studio
+
+Prework:
+
+* Self-organize into teams focused on a specific startup idea, and prepare:
+    * A short product narrative
+    * A pretotype of the startup idea
+    * Where the idea came from
+    * Why this team
+    * A statement about the team’s ambitions for next semester’s Startup Studio
+
+Exercise (120m):
+
+* Teams unveil their team selections and startup ideas, including a product narrative, pretotype, and initial thoughts on what they plan to build in Startup Studio the following semester (5m/team)
+
+Guests:
+
+* David Tisch, Head of Startup Studio
+
+Readings:
+
+* [Startup Studio wiki](https://github.com/cornelltech/startup-studio)
+
+Homework: none
