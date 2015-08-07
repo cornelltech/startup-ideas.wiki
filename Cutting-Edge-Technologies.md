@@ -1,4 +1,4 @@
-# Cutting Edge Technologies
+# Cutting edge technologies
 
 * cloud computing
 * cryptography
