@@ -167,7 +167,7 @@ Readings:
 Homework:
 
 * Add at least one idea to Unicornucopia
-* Improve at least three ideas in Unicornucopia by relating it to a cutting edge technology (for help, see list of [cutting edge technologies](https://github.com/cornelltech/entrepreneurial-lens/wiki/Cutting-edge-technologies)
+* Improve at least three ideas in Unicornucopia by relating it to a cutting edge technology (for help, see list of [cutting edge technologies](https://github.com/cornelltech/entrepreneurial-lens/wiki/Cutting-edge-technologies))
 
 ### Week 5: Entrepreneurial lens
 
