@@ -196,8 +196,8 @@ Guests: none
 Readings:
 
 * Claire McGregor, "[The Perfect Co-founder Checklist](https://medium.com/next-to-launch/the-perfect-cofounder-checklist-7e9a3c8d611c)"
-* First Round Capital, "[First Round 10 Year Project - Data on Founders](http://10years.firstround.com/?utm_medium=email&utm_source=cb_daily&utm_campaign=email)"
-* Startup Gnome Project, "[Startup Gnome Report](https://s3.amazonaws.com/startupcompass-public/StartupGenomeReport1_Why_Startups_Succeed_v2.pdf)"
+* First Round Capital, "[First Round 10 Year Project](http://10years.firstround.com/?utm_medium=email&utm_source=cb_daily&utm_campaign=email)"
+* Startup Genome Project, "[Startup Genome Report: A new framework for understanding why startups succeed](https://s3.amazonaws.com/startupcompass-public/StartupGenomeReport1_Why_Startups_Succeed_v2.pdf)"
 
 Homework:
 
