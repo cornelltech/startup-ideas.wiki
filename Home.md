@@ -221,7 +221,6 @@ Exercise (120m):
 Guests:
 
 * David Tisch, Head of Startup Studio
-* Thatcher Bell, Investor-in-Residence
 
 Readings:
 
@@ -254,7 +253,7 @@ Exercise (120m):
 
 Guests:
 
-* David Tisch, Head of Startup Studio
+* Thatcher Bell, Investor-in-Residence
 
 Readings:
 
