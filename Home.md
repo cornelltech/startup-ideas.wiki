@@ -32,6 +32,7 @@ Discussion (30m):
         * Existing vs imagined markets
     * "That’s a great idea, but how can it be bigger?"
 * Unicornucopia
+    * Demo (Adrian Vatchinsky)
 
 Exercise (90m):
 
