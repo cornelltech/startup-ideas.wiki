@@ -17,7 +17,7 @@ Discussion (30m):
     * Ideas are hard to defend
     * Ideas are unpredictably good and bad
     * "It’s all about execution"
-* Aspects of startup ideation: 
+* Where ideas come from: 
     * Ideation as a toolkit
     * Ideation as a muscle
     * Individual vs networked ideation
@@ -37,7 +37,6 @@ Discussion (30m):
 Exercise (90m):
 
 * In assigned groups, practice applying the product/market and innovation/market maps to each other’s startup ideas. Also practice applying these maps to a few existing startups.
-* Add your BYOI startup ideas to Unicornucopia
 * Share "best of" ideas (10m)
 
 Guests: none
