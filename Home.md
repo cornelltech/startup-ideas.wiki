@@ -41,7 +41,7 @@ Discussion (45m):
 * Unicornucopia
     * Demo (Adrian Vatchinsky)
 
-Exercise (90m):
+Exercise (75m):
 
 * In assigned groups, practice applying the product/market and innovation/market maps to each other’s startup ideas. Also practice applying these maps to a few existing startups.
 * Share "best of" ideas (10m)
