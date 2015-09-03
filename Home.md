@@ -30,6 +30,8 @@ Discussion (45m):
     * Individual vs networked ideation
     * Ideation is personal
 * Our idea culture
+* Unicornucopia
+    * Demo (Adrian Vatchinsky)
 * Critiquing and Improving startup ideas:
     * Evaluating startup potential with the [product/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Evaluating%20startup%20potential%20map.pdf)
         * Early adopters (high value)
@@ -38,8 +40,6 @@ Discussion (45m):
     * "That’s a great idea, but how can it be bigger?"
     * How to critique
         * Threat vs embrace
-* Unicornucopia
-    * Demo (Adrian Vatchinsky)
 
 Exercise (75m):
 
