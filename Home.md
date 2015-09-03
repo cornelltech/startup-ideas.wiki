@@ -20,11 +20,15 @@ Discussion (30m):
 * Where ideas come from: 
     * Ideation as a toolkit
     * Ideation as a muscle
-    * Individual vs networked ideation
-    * Organic vs inorganic ideation
-    * Multiple approaches to ideation
     * Ideation as storytelling
-        * Product narrative
+    * Ideation as speculation
+    * Ideation as combinatory play
+    * Ideation as inspiration
+    * Ideation as expertise
+    * Ideation as problem solving
+    * Organic vs inorganic ideation
+    * Individual vs networked ideation
+    * Ideation is personal
 * Our idea culture
 * Critiquing and Improving startup ideas:
     * Evaluating startup potential with the [product/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Evaluating%20startup%20potential%20map.pdf)
