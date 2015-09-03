@@ -6,7 +6,7 @@ Learning objectives:
 
 * Practice methods of critiquing and improving the startup ideas you already have
 
-Discussion (30m):
+Discussion (45m):
 
 * Introduction to the practicum
 * Why "ideas are cheap":
@@ -36,6 +36,8 @@ Discussion (30m):
     * Imagining disruptive startups with the [innovation/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Imagining%20disruptive%20startups%20map.pdf)
         * Existing vs imagined markets
     * "That’s a great idea, but how can it be bigger?"
+    * How to critique
+        * Threat vs embrace
 * Unicornucopia
     * Demo (Adrian Vatchinsky)
 
