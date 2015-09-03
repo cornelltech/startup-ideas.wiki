@@ -25,6 +25,7 @@ Discussion (30m):
     * Multiple approaches to ideation
     * Ideation as storytelling
         * Product narrative
+* Our idea culture
 * Critiquing and Improving startup ideas:
     * Evaluating startup potential with the [product/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Evaluating%20startup%20potential%20map.pdf)
         * Early adopters (high value)
