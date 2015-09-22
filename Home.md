@@ -55,6 +55,7 @@ Readings:
 * Jason Goldman on debate: [part 1](http://tilde.club/%7Egoldman/index.html#10-14-14), [part 2](http://tilde.club/%7Egoldman/index.html#10-15-14), and [part 3](http://tilde.club/%7Egoldman/index.html#10-16-14)
 * Michael Arrington, "[Odeo Releases Twttr](http://techcrunch.com/2006/07/15/is-twttr-interesting/)"
 * Ryan Glasgow, "[Every startup needs a story](https://medium.com/@ryanglasgow/every-startup-needs-a-story-3e224d9c6cd9)"
+* Karen Cheng, "[How to Survive Critique: A Guide to Giving and Receiving Feedback](http://arcadenw.org/article/how-to-survive-critique)"
 
 Homework:
 
