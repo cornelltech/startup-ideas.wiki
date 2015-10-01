@@ -131,7 +131,7 @@ Readings:
 Homework:
 
 * Add at least one idea to Unicornucopia
-* Improve at least three ideas in Unicornucopia by reflecting on market size
+* Improve at least three ideas in Unicornucopia by estimating their market size (per Thatcher's lecture)
 
 ### Week 4: Cutting edge
 
