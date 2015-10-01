@@ -107,7 +107,7 @@ Discussion (30m):
 * Market size (guest lecture by Thatcher Bell)
 * Innovation as confluence, recombination, bisociation, combinatory play
     * Raw material, curiosity
-    * Open networks
+    * Open, horizontal networks
     * Connecting the dots
 * VC bait ("the X of Y")
 
