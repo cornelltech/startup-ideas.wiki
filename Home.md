@@ -133,7 +133,42 @@ Homework:
 * Add at least one idea to Unicornucopia
 * Improve at least three ideas in Unicornucopia by estimating their market size (per Thatcher's lecture)
 
-### Week 4: Cutting edge
+### Week 4: Entrepreneurial lens
+
+Learning objectives:
+
+* Practice an interrogative approach for deriving startup ideas from personal experience
+* Learn about the characteristics of effective startup teams
+
+Discussion (20m):
+
+* What makes a good team (lecture by Aaron Holiday)
+* Approaches to deriving startup ideas from personal experience:
+    * Being an expert, being on the edge, and riding the wave
+    * Reducing friction, pain, effort, and ugliness
+    * Fulfilling wants, plugging holes, and blowing up features
+    * Doing what’s fun and interesting
+    * All the above, for a friend
+
+Exercise (100m):
+
+* [Interview](https://github.com/cornelltech/entrepreneurial-lens/wiki/Interview-questions) each other in assigned groups to surface aspects of personal experience, then brainstorm inspired product and startup ideas (80m)
+* Share "best of" ideas (20m)
+
+Guests: none
+
+Readings:
+
+* Claire McGregor, "[The Perfect Co-founder Checklist](https://medium.com/next-to-launch/the-perfect-cofounder-checklist-7e9a3c8d611c)"
+* First Round Capital, "[First Round 10 Year Project](http://10years.firstround.com/?utm_medium=email&utm_source=cb_daily&utm_campaign=email)"
+* Startup Genome Project, "[Startup Genome Report: A new framework for understanding why startups succeed](https://s3.amazonaws.com/startupcompass-public/StartupGenomeReport1_Why_Startups_Succeed_v2.pdf)"
+
+Homework:
+
+* Add at least one idea to Unicornucopia
+* Improve at least three ideas in Unicornucopia by relating them to personal experiences
+
+### Week 5: Cutting edge
 
 Learning objectives: 
 
@@ -176,41 +211,6 @@ Homework:
 
 * Add at least one idea to Unicornucopia
 * Improve at least three ideas in Unicornucopia by relating it to a cutting edge technology (for help, see list of [cutting edge technologies](https://github.com/cornelltech/entrepreneurial-lens/wiki/Cutting-edge-technologies))
-
-### Week 5: Entrepreneurial lens
-
-Learning objectives:
-
-* Practice an interrogative approach for deriving startup ideas from personal experience
-* Learn about the characteristics of effective startup teams
-
-Discussion (20m):
-
-* What makes a good team (lecture by Aaron Holiday)
-* Approaches to deriving startup ideas from personal experience:
-    * Being an expert, being on the edge, and riding the wave
-    * Reducing friction, pain, effort, and ugliness
-    * Fulfilling wants, plugging holes, and blowing up features
-    * Doing what’s fun and interesting
-    * All the above, for a friend
-
-Exercise (100m):
-
-* [Interview](https://github.com/cornelltech/entrepreneurial-lens/wiki/Interview-questions) each other in assigned groups to surface aspects of personal experience, then brainstorm inspired product and startup ideas (90m)
-* Share "best of" ideas (10m)
-
-Guests: none
-
-Readings:
-
-* Claire McGregor, "[The Perfect Co-founder Checklist](https://medium.com/next-to-launch/the-perfect-cofounder-checklist-7e9a3c8d611c)"
-* First Round Capital, "[First Round 10 Year Project](http://10years.firstround.com/?utm_medium=email&utm_source=cb_daily&utm_campaign=email)"
-* Startup Genome Project, "[Startup Genome Report: A new framework for understanding why startups succeed](https://s3.amazonaws.com/startupcompass-public/StartupGenomeReport1_Why_Startups_Succeed_v2.pdf)"
-
-Homework:
-
-* Add at least one idea to Unicornucopia
-* Improve at least three ideas in Unicornucopia by relating them to personal experiences
 
 ### Week 6: Improving ideas
 
