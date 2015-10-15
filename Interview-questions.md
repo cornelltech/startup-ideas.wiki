@@ -11,6 +11,7 @@ Use these questions to brainstorm and develop startup ideas that are based on fi
 7. Is there some aspect of the future that you can predict particularly well?
 8. What is your secrete sauce?
 9. What hobbies influence your professional life?
+10. What is your most unique ability?
 
 **Reducing friction, pain, effort, and ugliness**
 
