@@ -62,7 +62,7 @@ Homework:
 * Add at least one idea to Unicornucopia
 * Improve at least three ideas in Unicornucopia by applying the maps used in class
 
-### Week 2: Science fiction
+### Week 2: Remember when
 
 Learning objectives: 
 
@@ -134,7 +134,7 @@ Homework:
 * Add at least one idea to Unicornucopia
 * Improve at least three ideas in Unicornucopia by estimating their market size (per Thatcher's lecture)
 
-### Week 4: Entrepreneurial lens
+### Week 4: Get personal
 
 Learning objectives:
 
@@ -169,16 +169,17 @@ Homework:
 * Add at least one idea to Unicornucopia
 * Improve at least three ideas in Unicornucopia by relating them to personal experiences
 
-### Week 5: Cutting edge
+### Week 5: LAU (Live Action Unicornucopia)
 
 Learning objectives: 
 
+* Practice improving each others ideas and using each other's ideas as seeds of new ideas
 * Practice developing startup ideas based on cutting edge technology and business models
 * Give students a window into what cutting edge concepts their classmates are learning about in different classes
 
 Prework:
 
-* Bring startup ideas sourced from or inspired by your classes (some classes will have dedicated time for this)
+* Make sure you are active in Unicornucopia: your ideas, unicorns, and comments will determine your working teams for this session
 
 Discussion (15m):
 
@@ -191,15 +192,16 @@ Discussion (15m):
 * Timing
     * Speed vs timing
     * Why now?
+* Coming soon:
+    * Teaming
+    * Critique
 
 Exercise (105m):
 
-* In assigned groups, practice applying the product/market and innovation/market maps to each other’s startup ideas based on other courses (90m)
+* In assigned groups, practice critique of each other’s startup ideas (90m)
 * Share "best of" ideas (15m)
 
-Guests:
-
-* Cornell Tech faculty
+Guests: none
 
 Readings:
 
@@ -211,21 +213,22 @@ Readings:
 Homework:
 
 * Add at least one idea to Unicornucopia
-* Improve at least three ideas in Unicornucopia by relating it to a cutting edge technology (for help, see list of [cutting edge technologies](https://github.com/cornelltech/entrepreneurial-lens/wiki/Cutting-edge-technologies))
+* Improve at least three ideas in Unicornucopia by relating them to a cutting edge technology (for help, see list of [cutting edge technologies](https://github.com/cornelltech/entrepreneurial-lens/wiki/Cutting-edge-technologies))
+* In assigned pairs (that will be mailed to you), have coffee with your pair and start the conversation by discussing a cutting edge technology you are learning about in class
 
-### Week 6: Improving ideas
+### Week 6: Rapid fire critique
 
 Learning objectives: 
 
-* Practice constructing a product narrative, and responding to critique
+* Practice constructing a product narrative and responding to critique
 
 Prework:
 
-* Self-organize into teams focused on a specific startup idea and prepare a short product narrative
+* Come to class prepared to pitch a short product narrative for a startup idea you are seriously considering working on in Startup Studio (**NOTE** this is an individual not a team pitch)
 
 Exercise (120m):
 
-* Teams present their startup ideas, team members, and product narratives (5m/team). Instructors and peers provide critique.
+* Students pitch their startup ideas and product narratives, instructors and peers provide critique
 
 Guests:
 
@@ -240,7 +243,7 @@ Homework:
 
 * Improve at least five ideas in Unicornucopia by rewriting their product narratives
 
-### Week 7: Launching startups
+### Week 7: Teaming
 
 Learning objectives: 
 
