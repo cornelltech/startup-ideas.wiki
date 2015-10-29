@@ -209,6 +209,7 @@ Readings:
 * Aileen Lee, [Welcome To The Unicorn Club](http://techcrunch.com/2015/07/18/welcome-to-the-unicorn-club-2015-learning-from-billion-dollar-companies/)
 * John Lasseter, "[Technology and The Evolution of Storytelling](https://medium.com/art-science/technology-and-the-evolution-of-storytelling-d641d4a27116)"
 * UX Launchpad, "[Steve Jobs Insult Response: An Analysis](https://medium.com/ux-launchpad-notes-on-design/steve-jobs-insult-response-cbd1d6f4d73a)"
+* Startup Studio wiki on [team formation and startup idea rules](https://github.com/cornelltech/startup-studio/wiki/Team-Formation-and-Startup-Idea-Rules)
 
 Homework:
 
