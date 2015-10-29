@@ -183,18 +183,11 @@ Prework:
 
 Discussion (15m):
 
-* Cutting edge
-    * Domain expertise
-    * Cutting edge vs bleeding edge
+* Review of team formation and startup idea rules
+* Aspects of cutting edge technology startups
     * Execution risk
     * Technology in search of a problem
-    * Working backwards...
-* Timing
-    * Speed vs timing
-    * Why now?
-* Coming soon:
-    * Teaming
-    * Critique
+    * Timing—why now?
 
 Exercise (105m):
 
