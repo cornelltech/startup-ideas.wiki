@@ -50,12 +50,12 @@ Guests: none
 
 Readings:
 
-* Paul Graham, "[How to Get Startup Ideas](http://www.paulgraham.com/startupideas.html)"
-* Geoffrey Moore, "[Early Adopters: The Visionaries](http://498w11.pbworks.com/w/file/fetch/36354350/Crossing-The-Chasm.pdf)" (p25–28)
+* Paul Graham, [How to Get Startup Ideas](http://www.paulgraham.com/startupideas.html)
+* Geoffrey Moore, [Early Adopters: The Visionaries](http://498w11.pbworks.com/w/file/fetch/36354350/Crossing-The-Chasm.pdf) (p25–28)
 * Jason Goldman on debate: [part 1](http://tilde.club/%7Egoldman/index.html#10-14-14), [part 2](http://tilde.club/%7Egoldman/index.html#10-15-14), and [part 3](http://tilde.club/%7Egoldman/index.html#10-16-14)
-* Michael Arrington, "[Odeo Releases Twttr](http://techcrunch.com/2006/07/15/is-twttr-interesting/)"
-* Ryan Glasgow, "[Every startup needs a story](https://medium.com/@ryanglasgow/every-startup-needs-a-story-3e224d9c6cd9)"
-* Karen Cheng, "[How to Survive Critique: A Guide to Giving and Receiving Feedback](http://arcadenw.org/article/how-to-survive-critique)"
+* Michael Arrington, [Odeo Releases Twttr](http://techcrunch.com/2006/07/15/is-twttr-interesting/)
+* Ryan Glasgow, [Every startup needs a story](https://medium.com/@ryanglasgow/every-startup-needs-a-story-3e224d9c6cd9)
+* Karen Cheng, [How to Survive Critique: A Guide to Giving and Receiving Feedback](http://arcadenw.org/article/how-to-survive-critique)
 
 Homework:
 
@@ -86,9 +86,9 @@ Guests:
 
 Readings:
 
-* Neil Gaiman, "[Where do you get your ideas from?](https://www.youtube.com/watch?v=-C48jAkVlI0)"
-* David Lynch, "[Where do ideas come from?](https://www.youtube.com/watch?v=Fxr-7O1Bfxg)"
-* Maria Popova, "[A 5-Step Technique for Producing Ideas circa 1939](http://www.brainpickings.org/index.php/2012/05/04/a-technique-for-producing-ideas-young/)"
+* Neil Gaiman, [Where do you get your ideas from?](https://www.youtube.com/watch?v=-C48jAkVlI0)
+* David Lynch, [Where do ideas come from?](https://www.youtube.com/watch?v=Fxr-7O1Bfxg)
+* Maria Popova, [A 5-Step Technique for Producing Ideas circa 1939](http://www.brainpickings.org/index.php/2012/05/04/a-technique-for-producing-ideas-young/)
 
 Homework:
 
@@ -123,11 +123,12 @@ Guests:
 Readings:
 
 * Marc Andreessen, [Product/Market Fit](http://web.stanford.edu/class/ee204/ProductMarketFit.html)
-* Gerry Campbell, "[Demand Horizon](http://www.amazon.com/Demand-Horizon-Revolutionary-Approach-Creating-ebook/dp/B00GLUPE4A/)"
-* Tod Francis, "[What did Billion Dollar Companies Look Like at the Series A?](https://medium.com/@todfrancis/what-did-billion-dollar-companies-look-like-at-the-series-a-e53ea8043a85)"
-* Maria Popova, "[What Is Creativity? Cultural Icons on What Ideation Is and How It Works](http://www.brainpickings.org/index.php/2013/09/06/what-is-creativity/)"
-* Michael Simmons, "[The No. 1 Predictor Of Career Success According To Network Science](http://www.forbes.com/sites/michaelsimmons/2015/01/15/this-is-the-1-predictor-of-career-success-according-to-network-science/)"
+* Gerry Campbell, [Demand Horizon](http://www.amazon.com/Demand-Horizon-Revolutionary-Approach-Creating-ebook/dp/B00GLUPE4A/)
+* Tod Francis, [What did Billion Dollar Companies Look Like at the Series A?](https://medium.com/@todfrancis/what-did-billion-dollar-companies-look-like-at-the-series-a-e53ea8043a85)
+* Maria Popova, [What Is Creativity? Cultural Icons on What Ideation Is and How It Works](http://www.brainpickings.org/index.php/2013/09/06/what-is-creativity/)
+* Michael Simmons, [The No. 1 Predictor Of Career Success According To Network Science](http://www.forbes.com/sites/michaelsimmons/2015/01/15/this-is-the-1-predictor-of-career-success-according-to-network-science/)
 * The Colbert Report interview with Vint Cerf, [Part 1](http://www.cc.com/video-clips/08a2dg/the-colbert-report-vint-cerf-pt--1) and [Part 2](http://www.cc.com/video-clips/x9hnxr/the-colbert-report-vint-cerf-pt--2)
+* Micah Rosenbloom, [Wary Of The “Next Warby”](http://techcrunch.com/2015/11/16/wary-of-the-next-warby/#.l50kvt:OeHw)
 
 Homework:
 
@@ -160,9 +161,9 @@ Guests: none
 
 Readings:
 
-* Claire McGregor, "[The Perfect Co-founder Checklist](https://medium.com/next-to-launch/the-perfect-cofounder-checklist-7e9a3c8d611c)"
-* First Round Capital, "[First Round 10 Year Project](http://10years.firstround.com/?utm_medium=email&utm_source=cb_daily&utm_campaign=email)"
-* Startup Genome Project, "[Startup Genome Report: A new framework for understanding why startups succeed](https://s3.amazonaws.com/startupcompass-public/StartupGenomeReport1_Why_Startups_Succeed_v2.pdf)"
+* Claire McGregor, [The Perfect Co-founder Checklist](https://medium.com/next-to-launch/the-perfect-cofounder-checklist-7e9a3c8d611c)
+* First Round Capital, [First Round 10 Year Project](http://10years.firstround.com/?utm_medium=email&utm_source=cb_daily&utm_campaign=email)
+* Startup Genome Project, [Startup Genome Report: A new framework for understanding why startups succeed](https://s3.amazonaws.com/startupcompass-public/StartupGenomeReport1_Why_Startups_Succeed_v2.pdf)
 
 Homework:
 
@@ -198,10 +199,10 @@ Guests: none
 
 Readings:
 
-* Nat Turner, "[90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea)" 
+* Nat Turner, [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea)
 * Aileen Lee, [Welcome To The Unicorn Club](http://techcrunch.com/2015/07/18/welcome-to-the-unicorn-club-2015-learning-from-billion-dollar-companies/)
-* John Lasseter, "[Technology and The Evolution of Storytelling](https://medium.com/art-science/technology-and-the-evolution-of-storytelling-d641d4a27116)"
-* UX Launchpad, "[Steve Jobs Insult Response: An Analysis](https://medium.com/ux-launchpad-notes-on-design/steve-jobs-insult-response-cbd1d6f4d73a)"
+* John Lasseter, [Technology and The Evolution of Storytelling](https://medium.com/art-science/technology-and-the-evolution-of-storytelling-d641d4a27116)
+* UX Launchpad, [Steve Jobs Insult Response: An Analysis](https://medium.com/ux-launchpad-notes-on-design/steve-jobs-insult-response-cbd1d6f4d73a)
 * Startup Studio wiki on [team formation and startup idea rules](https://github.com/cornelltech/startup-studio/wiki/Team-Formation-and-Startup-Idea-Rules)
 
 Homework:
@@ -230,8 +231,8 @@ Guests:
 
 Readings:
 
-* Ben Wiener, "[Does Your Startup Give You Goose Bumps?](https://medium.com/@beninjlm/does-your-startup-give-you-goose-bumps-2f049f28bb0)"
-* Andy Raskin, "[Storytelling for Startups: ‘What do you guys do?’](https://medium.com/firm-narrative/storytelling-for-startups-what-do-you-guys-do-646786e89267)"
+* Ben Wiener, [Does Your Startup Give You Goose Bumps?](https://medium.com/@beninjlm/does-your-startup-give-you-goose-bumps-2f049f28bb0)
+* Andy Raskin, [Storytelling for Startups: ‘What do you guys do?’](https://medium.com/firm-narrative/storytelling-for-startups-what-do-you-guys-do-646786e89267)
 
 Homework:
 
