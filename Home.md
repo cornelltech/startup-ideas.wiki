@@ -249,10 +249,10 @@ Prework:
 
 * Self-organize into teams focused on a specific startup idea, and prepare:
     * A short product narrative
-    * A pretotype of the startup idea
     * Where the idea came from
     * Why this team
     * A statement about the team’s ambitions for next semester’s Startup Studio
+    * A plan to pretotype the startup idea ASAP
 
 Exercise (120m):
 
