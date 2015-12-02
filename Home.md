@@ -256,7 +256,7 @@ Prework:
 
 Exercise (120m):
 
-* Teams unveil their team selections and startup ideas, including a product narrative, pretotype, and initial thoughts on what they plan to build in Startup Studio the following semester (5m/team)
+* Teams unveil their team selections and startup ideas, including a product narrative and initial thoughts on what they plan to build in Startup Studio the following semester (5m/team)
 
 Guests:
 
