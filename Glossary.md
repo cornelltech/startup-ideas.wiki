@@ -2,53 +2,50 @@ This is a glossary of all tags that appear in the syllabus.
 
 ###Ideation methods
 
-1. #combo
-1. #expertise
-1. #faculty
-1. #featureinsearchofaproduct
-1. #friction
-1. #ineedthis
-1. #modernity
-1. #redefine
-1. #relate
-1. #rememberwhen
-1. #remove
-1. #replace
-1. #rfs
-1. #technologyinsearchofaproblem
-1. #userresearch
+1. **#combo**: An idea that combines two or more existing ideas in a novel way.
+1. **#expertise**: An idea that leverages your domain expertise in a technology, market, etc.
+1. **#faculty**: An initial idea from a faculty member that you can wing.
+1. **#featureinsearchofaproduct**: An idea that turns one feature of an existing product into its own product.
+1. **#friction**: An idea that reduces the friction of an existing product or process.
+1. **#ineedthis**: An idea that you need in your own life.
+1. **#modernity**: An idea based on your understanding of contemporary culture.
+1. **#redefine**: An idea that redefines the use of one or more features of an existing product.
+1. **#relate**: An idea that arbitrarily relates two features of an existing product.
+1. **#rememberwhen**: An idea that predicts the adjacent probable or possible future.
+1. **#remove**: An idea that removes one or more features from an existing product.
+1. **#replace**: An idea that replaces one or more features of an existing product.
+1. **#rfs**: An initial idea from an investor's "request for startups" that students can wing.
+1. **#technologyinsearchofaproblem**: An idea that leverages a new [technology](https://github.com/cornelltech/startup-ideas/wiki/Technologies) whose application is still unknown.
+1. **#thisistheone**: An idea that a student team wants to execute on in Startup Studio.
+1. **#userresearch**: An idea based on insights gained from doing user research. 
 
 ###Ideation scenes
 
-1. #havingcoffee
-1. #intheshower
-1. #publicart
-1. #somewhereconfined
-1. #somewhereexpansive
-1. #somewherenew
-1. #songonrepeat
-1. #takingawalk
+1. **#havingcoffee**: Ideate while having coffee or tea or tisane or hot water. 
+1. **#intheshower**: Ideate while taking a shower.
+1. **#somewhereconfined**: Ideate while in a small or narrow place, such as an interior stairwell or an alley.
+1. **#somewhereexpansive**: Ideate while being able to see a long way in the distance, such as from a roof or high foor. 
+1. **#somewherenew**: Ideate while somewhere you've never been before, such as walking down an unfamiliar street or sitting on a newfound bench.
+1. **#songonrepeat**: Ideate while listening to a song on repeat.
+1. **#takingawalk**: Ideate while taking a walk.
+1. **#viewingart**: Ideate while viewing public art or art in a gallery or museum.
 
 ###Ideation critiques
 
-1. #bigger
-2. #earlyadopters
-3. #executionrisk
-4. #innovate
-5. #marketsize
-6. #narrative
-7. #potential
-8. #whynow
-
-###Internal use
-
-1. #thisistheone
+1. **#bigger**: How can this idea have more users, usage, or value?
+2. **#earlyadopters**: Who are the early adopters of this idea?
+3. **#executionrisk**: What are the risks to this idea being successful?
+4. **#innovate**: How can this idea be more novel, either through novel technology, novel business model, or otherwise?
+5. **#marketsize**: What is the total addressable market for this idea?
+6. **#narrative**: What is the product narrative for this idea?
+7. **#potential**: How big is this idea in terms of users, usage, and value?
+8. **#whynow**: Why is now the best time to execute on this idea?
 
 ###Graduation plans
 
-1. #definitelyspinningout
-1. #hopingtospinout
-1. #opentospinningout
-1. #noplansyet
-1. #gettingajob
-1. #gotajob
+1. **#definitelyspinningout**: I am definitely planning to spin out my Startup Studio project as a real venture after graduation.
+1. **#hopingtospinout**: Assuming Startup Studio goes well, I'm excited to spin out my Startup Studio project as a real venture after graduation.
+1. **#opentospinningout**: If things go well in Startup Studio, and based on what job offers I'm getting, I would consider spinning out my Startup Studio project as a real venture after graduation. 
+1. **#noplansyet**: I really don't know what I'm going to do!
+1. **#gettingajob**: I am planning on interviewing and lining a job during the school year and starting after graduation.
+1. **#gotajob**: I already have a job lined up but am stoked for Startup Studio!
