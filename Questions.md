@@ -12,6 +12,7 @@ For the following ideation methods, you can use these questions to help brainsto
 1. What is your secret sauce?
 1. What hobbies influence your professional life?
 1. What is your most unique ability?
+1. What is a cutting edge technology you are learning about in class?
 
 ###\#featureinsearchofaproduct
 
