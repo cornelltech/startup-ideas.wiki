@@ -1,3 +1,5 @@
+A list of contemporary technologies:
+
 * cloud computing
 * cryptography
 * internet of things
