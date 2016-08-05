@@ -1,5 +1,3 @@
-# Cutting edge technologies
-
 * cloud computing
 * cryptography
 * internet of things
