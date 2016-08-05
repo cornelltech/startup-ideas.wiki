@@ -1,0 +1,48 @@
+For the following ideation methods, you can use these questions to help brainstorm startup ideas.
+
+###\#expertise
+
+1. The people who know you the best would say you are a master of what?
+1. What do you know that few people know or understand?
+1. What is something you understand about some area that a common enthusiast does not?
+1. What is the biggest challenge facing your area of expertise? How would you address it with unlimited resources? How can you implement that solution with limited resources?
+1. What was changing rapidly in your last place of employment?
+1. In what part of your life are you an early adopter?
+1. Is there some aspect of the future that you can predict particularly well?
+1. What is your secret sauce?
+1. What hobbies influence your professional life?
+1. What is your most unique ability?
+
+###\#featureinsearchofaproduct
+
+1. What are the best features of the apps or applications that you use the most? What would it means for each of those features to be a standalone product?
+1. List the most utilized features on your phone's, tablet's, or desktop's operating system. What would it means for each of those features to be a standalone product?
+
+###\#friction
+
+1. What are unnecessary or arduous processes that exist today that could be replaced or relieved by software?
+1. Complete the following sentence. People of the future will not have to deal with _________.
+1. What was the most time consuming task you experienced last week?
+1. What is a responsibility that you have been putting off for weeks. Why haven’t you done it yet?
+1. What was the most inefficient process or workflow that you experienced in your last job?
+1. What was a common process or experience (e.g. handwritten thank you notes) that you remember from the past that no longer exists? What replaced it (e.g. emailing thank you notes)? What can replace the replacement? 
+
+###\#ineedthis
+
+1. What was the most time consuming task you experienced last week?
+1. Name 5 of the most repetitive and trivial tasks that you complete from week-to-week.
+1. What is a responsibility that you have been putting off for weeks. Why haven’t you done it yet?
+1. Complete the following sentence. If I had endless resources, I would pay someone to _________.
+1. What is the most urgent and important task on your to-do list right now?
+1. What is the most mundane assignment you completed within the last month?
+1. What is something you want to learn to do, but don’t have enough time to dedicate to it?
+1. Think about a community that you identify with; what is one pressing need of the community and how would you solve it?
+1. What idea, problem, or opportunity keeps you up at night?
+1. What product do you wish existed?
+1. What do you do for fun?
+1. What do you do on vacation?
+1. What is fun to you, but weird to others?
+1. What do you think about before going to bed?
+1. Complete the following sentence. When I am with friends, I really enjoy _________.
+1. What motivates you more than anything else?
+1. Complete the following sentence. The most joyful time in my life was _________; I wish I could repeat the experience over and over again.
