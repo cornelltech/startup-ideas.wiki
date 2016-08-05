@@ -41,13 +41,13 @@ Lecture (Greg, slides):
 Homework:
 
 1. Add any ideas you already have to Unicornucopia—let’s do this!
-2. As an individual, while #intheshower, review your recent life experiences and desires, and add at least one #ineedthis idea to Unicornucopia
-3. As an individual, investigate an area of interest, and add at least one #userresearch idea to Unicornucopia
-4. As an individual, relive your recent engagements with products, services, activities, etc., and add at least one #friction idea to Unicornucopia
-5. In a team of your choosing, study an existing product together, and add at least one #remove or #replace or #redefine or #relate idea to Unicornucopia
-6. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
-7. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
-8. Read the readings and listen to the track for this class and the next class
+1. As an individual, while #intheshower, review your recent life experiences and desires, and add at least one #ineedthis idea to Unicornucopia
+1. As an individual, investigate an area of interest, and add at least one #userresearch idea to Unicornucopia
+1. As an individual, relive your recent engagements with products, services, activities, etc., and add at least one #friction idea to Unicornucopia
+1. In a team of your choosing, study an existing product together, and add at least one #remove or #replace or #redefine or #relate idea to Unicornucopia
+1. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
+1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
+1. Read the readings and listen to the track for this class and the next class
 
 ## Class 2: Where more ideas come from, and how to improve ideas
 
@@ -88,13 +88,13 @@ Lecture (Greg, slides):
 Homework:
 
 1. As an individual, consider your areas of #expertise, and add at least one #technologyinsearchofaproblem idea to Unicornucopia
-2. As an individual, while listening to the first class’s #songonrepeat at least five times in a row, project yourself into the nearish future and add at least one #rememberwhen idea to Unicornucopia.
-3. In a team of your choosing, reflect on contemporary culture, products, services, etc., and add at least one #modernity idea to Unicornucopia
-4. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
-5. As an individual, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
-6. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on a way to further #innovate the idea
-7. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
-8. Read the readings and listen to the track for the next class
+1. As an individual, while listening to the first class’s #songonrepeat at least five times in a row, project yourself into the nearish future and add at least one #rememberwhen idea to Unicornucopia.
+1. In a team of your choosing, reflect on contemporary culture, products, services, etc., and add at least one #modernity idea to Unicornucopia
+1. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
+1. As an individual, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
+1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on a way to further #innovate the idea
+1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
+1. Read the readings and listen to the track for the next class
 
 ## Class 3: How to further improve ideas, where even more ideas come from, and shall we play a game?
 
@@ -128,13 +128,13 @@ Lecture (Greg, slides):
 Homework:
 
 1. Add any compelling #combo ideas you created while playing VC Bait to Unicornucopia
-2. As an individual, consider individual features of products and services you commonly use, and add at least one #featureinsearchofaproduct idea to Unicornucopia
-3. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
-4. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on prospective #earlyadopters for the idea
-5. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on the #executionrisk of the idea
-6. Either individually or with others, for at least ten ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
-7. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
-8. Read the readings and listen to the track for the next class
+1. As an individual, consider individual features of products and services you commonly use, and add at least one #featureinsearchofaproduct idea to Unicornucopia
+1. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
+1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on prospective #earlyadopters for the idea
+1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on the #executionrisk of the idea
+1. Either individually or with others, for at least ten ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
+1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
+1. Read the readings and listen to the track for the next class
 
 ## Class 4: Our most promising ideas so far, and requests for startups
 
@@ -159,12 +159,12 @@ Lecture (David, slides):
 Homework:
 
 1. Either individually or with others, Wing at least three #rfs ideas in Unicornucopia and add your new ideas
-2. Either individually or with others, Wing at least three #faculty ideas in Unicornucopia and add your new ideas
-3. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on #whynow is or is not the best time for the idea
-4. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
-5. Either individually or with others, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
-6. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
-7. Read the readings and listen to the track for the next class
+1. Either individually or with others, Wing at least three #faculty ideas in Unicornucopia and add your new ideas
+1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on #whynow is or is not the best time for the idea
+1. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
+1. Either individually or with others, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
+1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
+1. Read the readings and listen to the track for the next class
 
 ## Class 5: How to pull together a great team
 
@@ -189,11 +189,11 @@ Lecture (Aaron, slides):
 Homework:
 
 1. As an individual, using whatever information you know or have about your classmates, and independent of any specific startup idea, choose two other classmates who you believe, together with you, would create an ideal founding team for a startup. Send an email addressed to both of the two classmates explaining what you believe each of them adds to the team, what you yourself add to the team, and why you three are an ideal founding team. Since this is an individual exercise, it is possible that some students may be chosen multiple times—that’s OK! Also record your teammate selections in the spreadsheet that will be emailed to you.
-2. Either individually or with others, Wing at least two #rfs ideas in Unicornucopia and add your new ideas
-3. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
-4. Either individually or with others, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
-5. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
-6. Read the readings and listen to the track for the next class
+1. Either individually or with others, Wing at least two #rfs ideas in Unicornucopia and add your new ideas
+1. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
+1. Either individually or with others, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
+1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
+1. Read the readings and listen to the track for the next class
 
 ## Class 6: How to estimate market sizes
 
@@ -224,9 +224,9 @@ Lecture (Thatcher, slides):
 Homework:
 
 1. As an individual, for at least two ideas in Unicornucopia that are not your own, using a bottoms-up approach, estimate and comment on the #marketsize of the idea and suggest a way to make the idea #bigger. (If someone has already commented on the #marketsize of an idea, choose another idea to comment on!)
-2. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
-3. Read the readings and listen to the track for the next class
-4. Add #thisistheone idea you want to work on in Startup Studio next semester to Unicornucopia, making sure that all teammates are added to the idea, and refining the idea narrative to be as clear as possible. Each teammate must add a comment to the idea that highlights what they add to the team, including a tag that describes their graduation plans (see these tags in the glossary). David and Greg will respond to all #thisistheone ideas added to Unicornucopia, and will both unicorn the ideas they affirm for Startup Studio or moon the ideas they don’t. If your idea is mooned, wing an improved #thisistheone idea off the mooned #thisistheone idea in order for David and Greg to review it. Before the last class, all students **MUST** be on one team, and every team’s #thisistheone idea **MUST** have been unicorned by David and Greg.
+1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
+1. Read the readings and listen to the track for the next class
+1. Add #thisistheone idea you want to work on in Startup Studio next semester to Unicornucopia, making sure that all teammates are added to the idea, and refining the idea narrative to be as clear as possible. Each teammate must add a comment to the idea that highlights what they add to the team, including a tag that describes their graduation plans (see these tags in the glossary). David and Greg will respond to all #thisistheone ideas added to Unicornucopia, and will both unicorn the ideas they affirm for Startup Studio or moon the ideas they don’t. If your idea is mooned, wing an improved #thisistheone idea off the mooned #thisistheone idea in order for David and Greg to review it. Before the last class, all students **MUST** be on one team, and every team’s #thisistheone idea **MUST** have been unicorned by David and Greg.
 
 ## Class 7: Our most promising ideas and teams, and the beginning
 
