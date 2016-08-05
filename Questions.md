@@ -12,7 +12,6 @@ For the following ideation methods, you can use these questions to help brainsto
 1. What is your secret sauce?
 1. What hobbies influence your professional life?
 1. What is your most unique ability?
-1. What is a cutting edge technology you are learning about in class?
 
 ###\#featureinsearchofaproduct
 
@@ -47,3 +46,15 @@ For the following ideation methods, you can use these questions to help brainsto
 1. Complete the following sentence. When I am with friends, I really enjoy _________.
 1. What motivates you more than anything else?
 1. Complete the following sentence. The most joyful time in my life was _________; I wish I could repeat the experience over and over again.
+
+###\#modernity
+
+1. What is the latest meme?
+1. What are the most popular apps in the app store right now?
+1. What new user experience of an app or application confuses you?
+1. What behavior surprises you about your younger generation?
+
+###\#technologyinsearchofaproblem
+
+1. What is a cutting edge technology you are learning about in class?
+1. Consider how any of these [technologies](https://github.com/cornelltech/startup-ideas/wiki/Technologies) could be applied to any answers from any other questions.
