@@ -1,6 +1,4 @@
-# Class 1: Where ideas come from
 ## Class 1: Where ideas come from
-### Class 1: Where ideas come from
 
 Readings:
 * [Where do you get your ideas from?](https://www.youtube.com/watch?v=-C48jAkVlI0), Neil Gaiman
@@ -41,7 +39,6 @@ Lecture (Greg, slides):
 * Questions
 
 Homework:
-
 1. Add any ideas you already have to Unicornucopia—let’s do this!
 2. As an individual, while #intheshower, review your recent life experiences and desires, and add at least one #ineedthis idea to Unicornucopia
 3. As an individual, investigate an area of interest, and add at least one #userresearch idea to Unicornucopia
@@ -51,332 +48,197 @@ Homework:
 7. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
 8. Read the readings and listen to the track for this class and the next class
 
-### Class 2: Where more ideas come from, and how to improve ideas
+## Class 2: Where more ideas come from, and how to improve ideas
 
 Readings:
-
 * [The Promise of Entrepreneurship as a Field of Research](http://www.unife.it/economia/lm.economia/insegnamenti/politiche-dellinnovazione/materiale-didattico/aa-2013-2014/aa-2012-2013/articoli/shane%20venkataraman%202000.pdf), Scott Shane and S. Venkataraman
-
 * [Technology and The Evolution of Storytelling](https://medium.com/art-science/technology-and-the-evolution-of-storytelling-d641d4a27116), John Lasseter
-
 * [Steve Jobs Insult Response: An Analysis](https://medium.com/ux-launchpad-notes-on-design/steve-jobs-insult-response-cbd1d6f4d73a), UX Launchpad
-
 * [Every startup needs a story](https://medium.com/@ryanglasgow/every-startup-needs-a-story-3e224d9c6cd9), Ryan Glasgow
-
 * [How to Survive Critique: A Guide to Giving and Receiving Feedback](http://arcadenw.org/article/how-to-survive-critique), Karen Cheng
-
 * [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea), Nat Turner
-
 * [How to Debate Part 1](http://tilde.club/%7Egoldman/index.html#10-14-14), [Part 2](http://tilde.club/%7Egoldman/index.html#10-15-14), and [Part 3](http://tilde.club/%7Egoldman/index.html#10-16-14), Jason Goldman
-
 * [Odeo Releases Twttr](http://techcrunch.com/2006/07/15/is-twttr-interesting/), Michael Arrington
 
 Track:
-
 * [Computer Age (Push the Button)](https://open.spotify.com/track/7GcmFkbj1BteH8tlkqRehS), Newcleus, [Jam on Revenge](https://open.spotify.com/album/06IJFUuCwW3iokYxgXjCYe), 1984. *"Are we under their control, or are they under our control, or what?"*
 
 Lecture (Greg, slides):
-
 * Where ideas come from
-
     * Last class: existing products and markets
-
     * This class: imaginary products and markets
-
         * #expertise
-
         * #modernity
-
         * #rememberwhen
-
         * #technologyinsearchofaproblem
-
         * #featureinsearchofaproduct
-
 * Critiquing and improving startup ideas
-
     * Forms of critique
-
         * This class: going big
-
             * #potential ([product/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Evaluating%20startup%20potential%20map.pdf))
-
             * #bigger
-
             * #innovate ([innovation/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Imagining%20disruptive%20startups%20map.pdf))
-
         * Next class: going small
-
     * How to critique
-
         * Threat vs embrace
-
         * Mooning in Unicornucopia
-
 * Questions
 
 Homework:
-
 1. As an individual, consider your areas of #expertise, and add at least one #technologyinsearchofaproblem idea to Unicornucopia
-
 2. As an individual, while listening to the first class’s #songonrepeat at least five times in a row, project yourself into the nearish future and add at least one #rememberwhen idea to Unicornucopia.
-
 3. In a team of your choosing, reflect on contemporary culture, products, services, etc., and add at least one #modernity idea to Unicornucopia
-
 4. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
-
 5. As an individual, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
-
 6. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on a way to further #innovate the idea
-
 7. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
-
 8. Read the readings and listen to the track for the next class
 
-#### Class 3: How to further improve ideas, where even more ideas come from, and shall we play a game?
+## Class 3: How to further improve ideas, where even more ideas come from, and shall we play a game?
 
 Readings:
-
 * [Product/Market Fit](http://web.stanford.edu/class/ee204/ProductMarketFit.html), Marc Andreessen
-
 * [What did Billion Dollar Companies Look Like at the Series A?, ](https://medium.com/@todfrancis/what-did-billion-dollar-companies-look-like-at-the-series-a-e53ea8043a85)Tod Francis
-
 * [What Is Creativity? Cultural Icons on What Ideation Is and How It Works](http://www.brainpickings.org/index.php/2013/09/06/what-is-creativity/), Maria Popova
-
 * [The No. 1 Predictor Of Career Success According To Network Science](http://www.forbes.com/sites/michaelsimmons/2015/01/15/this-is-the-1-predictor-of-career-success-according-to-network-science/), Michael Simmons
-
 * [Interview with Vint Cerf Part 1](http://www.cc.com/video-clips/08a2dg/the-colbert-report-vint-cerf-pt--1) and [Part 2,](http://www.cc.com/video-clips/x9hnxr/the-colbert-report-vint-cerf-pt--2) The Colbert Report
-
 * [Interview with Maurice Sendak Part 1](http://www.cc.com/video-clips/gzi3ec/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--1) and [Part 2](http://www.cc.com/video-clips/2uwi0i/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--2), The Colbert Report
-
 * [Wary Of The "Next Warby"](http://techcrunch.com/2015/11/16/wary-of-the-next-warby/#.l50kvt:OeHw), Micah Rosenbloom
 
 Track:
-
 * [New Feeling](https://open.spotify.com/track/2pmytOddxLVaASHQqTH9LO), Talking Heads, [77](https://open.spotify.com/album/5eqcF7pWzHgWpGdEmHgeSN), 1977. *"It's not...yesterday...anymore"*
 
 Lecture (Greg, slides):
-
 * Critiquing and improving startup ideas
-
     * Forms of critique
-
         * Last class: going big
-
         * This class: going small
-
             * #earlyadopters
-
             * #executionrisk
-
 * Where ideas come from
-
     * Previous classes: existing and imaginary products and markets
-
     * This class: combinations thereof
-
         * #combo
-
         * VC bait ("the X of Y")
-
 * Questions
-
 * Let’s play VC Bait!
 
 Homework:
-
 1. Add any compelling #combo ideas you created while playing VC Bait to Unicornucopia
-
 2. As an individual, consider individual features of products and services you commonly use, and add at least one #featureinsearchofaproduct idea to Unicornucopia
-
 3. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
-
 4. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on prospective #earlyadopters for the idea
-
 5. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on the #executionrisk of the idea
-
 6. Either individually or with others, for at least ten ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
-
 7. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
-
 8. Read the readings and listen to the track for the next class
 
-#### Class 4: Our most promising ideas so far, and requests for startups
+## Class 4: Our most promising ideas so far, and requests for startups
 
 Readings:
-
 * [Requests for Startups](https://www.ycombinator.com/rfs/), Y Combinator
 
 Track:
-
 * [I Like The Way You Werk It](https://open.spotify.com/track/0OQYL4aBhl4KtGxVgOA12d), Information Society, [Synthesizer](https://open.spotify.com/album/6cRS7OF3qSuOUDMDNwY5AB), 2007. *"I, I, I like the way you werk it / and I, I, I like the way you move / You drive me crazy when you do the robot / and I, (I,) I, (I,) I like the way you groove"*
 
 Lecture (David, slides):
-
 * Idea crit
-
 * Where ideas come from
-
     * Requests for startups #rfs 
-
     * Breakthrough technologies #faculty
-
 * Critiquing and improving startup ideas
-
     * Forms of critique
-
         * Previous classes: going big and small
-
         * This class: going at the right time
-
             * #whynow
-
 * Questions
 
 Homework:
-
 1. Either individually or with others, Wing at least three #rfs ideas in Unicornucopia and add your new ideas
-
 2. Either individually or with others, Wing at least three #faculty ideas in Unicornucopia and add your new ideas
-
 3. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on #whynow is or is not the best time for the idea
-
 4. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
-
 5. Either individually or with others, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
-
 6. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
-
 7. Read the readings and listen to the track for the next class
 
-#### Class 5: How to pull together a great team
+## Class 5: How to pull together a great team
 
 Readings:
-
 * [The Perfect Co-founder Checklist](https://medium.com/next-to-launch/the-perfect-cofounder-checklist-7e9a3c8d611c), Claire McGregor
-
 * [First Round 10 Year Project](http://10years.firstround.com/?utm_medium=email&utm_source=cb_daily&utm_campaign=email), First Round Capital
-
 * [Startup Genome Report: A new framework for understanding why startups succeed](https://s3.amazonaws.com/startupcompass-public/StartupGenomeReport1_Why_Startups_Succeed_v2.pdf), Startup Genome Project
-
 * [Team formation and startup idea rules](https://github.com/cornelltech/startup-studio/wiki/Team-Formation-and-Startup-Idea-Rules), Startup Studio wiki
 
 Track:
-
 * [Binario](https://open.spotify.com/track/3Pmc1SNh6k7R5ipizxYrIH), Komeda, [What Makes It Go?](https://open.spotify.com/album/4AcpcW22HFRJqgM3rR10Eu), 1998. *"I'm human, so are you / I'm choosing / I’m losing"*
 
 Lecture (Aaron, slides):
-
 * Idea crit
-
 * How to pull together a great team
-
     * Attributes of well-composed and highly-competitive teams
-
     * What investors are looking for in great teams and founders
-
     * How to attract complementary teammates
-
 * Review of team formation and startup idea rules for Startup Studio
-
 * Questions
 
 Homework:
-
 1. As an individual, using whatever information you know or have about your classmates, and independent of any specific startup idea, choose two other classmates who you believe, together with you, would create an ideal founding team for a startup. Send an email addressed to both of the two classmates explaining what you believe each of them adds to the team, what you yourself add to the team, and why you three are an ideal founding team. Since this is an individual exercise, it is possible that some students may be chosen multiple times—that’s OK! Also record your teammate selections in the spreadsheet that will be emailed to you.
-
 2. Either individually or with others, Wing at least two #rfs ideas in Unicornucopia and add your new ideas
-
 3. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
-
 4. Either individually or with others, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
-
 5. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
-
 6. Read the readings and listen to the track for the next class
 
-#### Class 6: How to estimate market sizes
+## Class 6: How to estimate market sizes
 
 Readings:
-
 * [Calculating Market Size](http://thatcherbell.com/calculating-market-size/), Thatcher Bell
-
 * [Addressable Market: Making The Estimate](http://mpd.me/addressable-m-1/), Mark Davis
-
 * [Market Size Hypothesis](http://ultralightstartups.com/wp-content/uploads/2012/04/Steve-Blank-Market-Sizing.pdf), Steve Blank
-
 * [How to Size a Market Opportunity — Fast](http://www.slideshare.net/OpenViewVenturePartners/how-to-size-a-market-opportunity-fast), OpenView Venture Partners
-
 * [How to estimate market size: Business and marketing planning for startups](http://www.marsdd.com/mars-library/how-to-estimate-market-size-business-and-marketing-planning-for-startups/), MaRS
 
 Track:
-
 * [Can’t Get Enough of Myself](https://open.spotify.com/track/5RuKwWwNwA2URfO4btAKwZ), Santigold, [99 Cents](https://open.spotify.com/album/0DOzmXcSztIomiurOwMivk), 2016. *"Living my life in a fantasy / Living my life in my vanity"*
 
 Lecture (Thatcher, slides):
-
 * Idea crit
-
 * Market sizing
-
 * Critiquing and improving startup ideas
-
     * Forms of critique
-
         * #marketsize
-
 * Let’s size markets!
-
 * Ideas and teams for Startup Studio #thisistheone
-
     * Teaming rules
-
     * Teaming aid
-
     * Affirmation process
-
     * Entrepreneurial intentions #wanttospinout #undecided #gettingajob
-
 * Questions
 
 Homework:
-
 1. As an individual, for at least two ideas in Unicornucopia that are not your own, using a bottoms-up approach, estimate and comment on the #marketsize of the idea and suggest a way to make the idea #bigger. (If someone has already commented on the #marketsize of an idea, choose another idea to comment on!)
-
 2. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
-
 3. Read the readings and listen to the track for the next class
-
 4. Add #thisistheone idea you want to work on in Startup Studio next semester to Unicornucopia, making sure that all teammates are added to the idea, and refining the idea narrative to be as clear as possible. Each teammate must add a comment to the idea that highlights what they add to the team, including a tag that describes their graduation plans (see these tags in the glossary). David and Greg will respond to all #thisistheone ideas added to Unicornucopia, and will both unicorn the ideas they affirm for Startup Studio or moon the ideas they don’t. If your idea is mooned, wing an improved #thisistheone idea off the mooned #thisistheone idea in order for David and Greg to review it. Before the last class, all students **MUST** be on one team, and every team’s #thisistheone idea **MUST** have been unicorned by David and Greg.
 
-#### Class 7: Our most promising ideas and teams, and the beginning
+## Class 7: Our most promising ideas and teams, and the beginning
 
 Readings:
-
 * [Does Your Startup Give You Goose Bumps?](https://medium.com/@beninjlm/does-your-startup-give-you-goose-bumps-2f049f28bb0), Ben Wiener
-
 * [Storytelling for Startups: ‘What do you guys do?’](https://medium.com/firm-narrative/storytelling-for-startups-what-do-you-guys-do-646786e89267), Andy Raskin
-
 * [Dear Fred](http://avc.com/2016/07/dear-fred/), Fred Wilson
-
 * [Startup Studio wiki](https://github.com/cornelltech/startup-studio)
 
 Track:
-
 * [Everybody Knows](https://open.spotify.com/track/6KqJw7Ao4aO1sf4vQrKKuE), Men Without Hats, [Love in the Age of War](https://open.spotify.com/album/4CA9TGRjJpDrgkkP6VJ9it), 2012. *"All I want is the future / And all it drinks is the truth"*
 
 Lecture (Greg and David, slides):
-
 * Let’s angel invest!
-
 * Expectations for winter break and Startup Studio next semester
-
     * Additional expectations for committed teams
-
 * Questions
-
 * The en—beginning
 
 Homework:
-
 1. Complete survey to record where your idea came from and how your team formed
