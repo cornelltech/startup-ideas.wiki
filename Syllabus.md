@@ -77,9 +77,9 @@ Lecture (Greg, slides):
 * Critiquing and improving startup ideas
     * Forms of critique
         * This class: going big
-            * #potential ([product/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Evaluating%20startup%20potential%20map.pdf))
+            * #potential ([product/market map](https://github.com/cornelltech/startup-ideas/blob/master/maps/Evaluating%20startup%20potential%20map.pdf))
             * #bigger
-            * #innovate ([innovation/market map](https://github.com/cornelltech/entrepreneurial-lens/blob/master/Imagining%20disruptive%20startups%20map.pdf))
+            * #innovate ([innovation/market map](https://github.com/cornelltech/startup-ideas/blob/master/maps/Imagining%20disruptive%20startups%20map.pdf))
         * Next class: going small
     * How to critique
         * Threat vs embrace
