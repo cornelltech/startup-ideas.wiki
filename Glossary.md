@@ -47,5 +47,5 @@ This is a glossary of all tags that appear in the syllabus.
 1. **#hopingtospinout**: Assuming Startup Studio goes well, I'm excited to spin out my Startup Studio project as a real venture after graduation.
 1. **#opentospinningout**: If things go well in Startup Studio, and based on what job offers I'm getting, I would consider spinning out my Startup Studio project as a real venture after graduation. 
 1. **#noplansyet**: I really don't know what I'm going to do!
-1. **#gettingajob**: I am planning on interviewing and lining a job during the school year and starting after graduation.
+1. **#gettingajob**: I am planning on interviewing and lining up a job during the school year and starting after graduation.
 1. **#gotajob**: I already have a job lined up but am stoked for Startup Studio!
