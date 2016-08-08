@@ -15,7 +15,7 @@ This is a glossary of all tags that appear in the syllabus.
 1. **#remove**: An idea that removes one or more features from an existing product.
 1. **#replace**: An idea that replaces one or more features of an existing product.
 1. **#rfs**: An initial idea from an investor's "request for startups" that students can Wing.
-1. **#technologyinsearchofaproblem**: An idea that leverages a new technology whose application is still unknown.
+1. **#technologyinsearchofaproblem**: An idea that leverages a new technology whose application is unknown or uncertain.
 1. **#thisistheone**: An idea that a student team wants to execute on in Startup Studio.
 1. **#userresearch**: An idea based on insights gained from doing user research. 
 
