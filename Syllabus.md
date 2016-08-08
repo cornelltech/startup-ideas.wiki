@@ -248,4 +248,5 @@ Lecture (Greg and David, slides):
 
 Homework:
 
-1. Complete survey to record where your idea came from and how your team formed
+1. For your #thisistheone idea in Unicornucopia, add a final comment about where your idea came from and how your team formed
+2. Over winter break, read [The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers](https://www.amazon.com/Hard-Thing-About-Things-Building-ebook/dp/B00DQ845EA#nav-subnav) by Ben Horowitz (required for committed teams entering Startup Studio)
