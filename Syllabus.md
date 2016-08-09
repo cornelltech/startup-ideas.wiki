@@ -46,6 +46,7 @@ Homework:
 1. As an individual, investigate an area of interest, and add at least one #userresearch idea to Unicornucopia
 1. As an individual, relive your recent engagements with products, services, activities, etc., and add at least one #friction idea to Unicornucopia
 1. In a team of your choosing, study an existing product together, and add at least one #remove or #replace or #redefine or #relate idea to Unicornucopia
+1. Complete the Superpowers Survey you receive in email
 1. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
 1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
 1. Read the readings and listen to the track for this class and the next class
