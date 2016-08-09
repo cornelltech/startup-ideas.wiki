@@ -21,7 +21,7 @@ This is a glossary of all tags that appear in the syllabus.
 
 ###Ideation scenes
 
-1. **#artgazing**: Ideate while viewing public art or art in a gallery or museum. For local art, see the [Public Art Fund](https://www.publicartfund.org).
+1. **#artgazing**: Ideate while viewing public art or art in a gallery or museum. For local art, see the [Public Art Fund](https://www.publicartfund.org), [Artforum](http://artforum.com/guide/country=US&place=New%20York&page_id=0&show=scheduled), and follow [@artobserved](https://www.instagram.com/artobserved/).
 1. **#confinedspace**: Ideate while lingering in a small or narrow place, such as an interior stairwell or an alley or a small room with no windows.
 1. **#havingcoffee**: Ideate while having coffee or tea or tisane or hot water. 
 1. **#intheshower**: Ideate while taking a shower.
