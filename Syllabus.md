@@ -19,6 +19,7 @@ Lecture (Greg, slides):
 * Our idea culture
     * Unicornucopia, with demo by the Foundry
     * Ideation tags (see the [glossary](https://github.com/cornelltech/startup-ideas/wiki/Glossary))
+    * Problems vs solutions
     * Idea narratives: why, what, wha?
     * This funky place
 * Where ideas come from
