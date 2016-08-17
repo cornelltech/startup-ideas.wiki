@@ -149,8 +149,10 @@ Track:
 Lecture (David, slides):
 * Idea crit
 * Where ideas come from
-    * Requests for startups #rfs 
-    * Breakthrough technologies #faculty
+    * Requests for startups 
+        * #rfs
+        * #faculty
+        * #jacobs
 * Critiquing and improving startup ideas
     * Forms of critique
         * Previous classes: going big and small
@@ -161,7 +163,8 @@ Lecture (David, slides):
 Homework:
 
 1. Either individually or with others, Wing at least three #rfs ideas in Unicornucopia and add your new ideas
-1. Either individually or with others, Wing at least three #faculty ideas in Unicornucopia and add your new ideas
+1. Either individually or with others, Wing at least two #faculty ideas in Unicornucopia and add your new ideas
+1. Either individually or with others, Wing at least one #jacobs idea in Unicornucopia and add your new ideas
 1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on #whynow is or is not the best time for the idea
 1. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
 1. Either individually or with others, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
