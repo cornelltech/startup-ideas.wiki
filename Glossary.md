@@ -8,6 +8,7 @@ This is a glossary of all tags that appear in the syllabus.
 1. **#featureinsearchofaproduct**: An idea that turns a feature of an existing product into its own product.
 1. **#friction**: An idea that reduces the friction of an existing product or process.
 1. **#ineedthis**: An idea that you need in your own life.
+1. **#jacobs**: An initial idea from a Jacobs Institute student based on their specialization project that you can Wing.
 1. **#modernity**: An idea based on your understanding of contemporary culture.
 1. **#redefine**: An idea that redefines the use of one or more features of an existing product.
 1. **#relate**: An idea that arbitrarily relates two features of an existing product.
