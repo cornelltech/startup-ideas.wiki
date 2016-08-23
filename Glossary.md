@@ -4,18 +4,20 @@ This is a glossary of all tags that appear in the syllabus.
 
 1. **#combo**: An idea that combines two or more existing ideas in a novel way.
 1. **#expertise**: An idea that leverages your domain expertise in a technology, market, etc.
-1. **#faculty**: An initial idea from a faculty member that you can Wing.
+1. **#faculty**: An idea from a faculty member (that you can Wing).
 1. **#featureinsearchofaproduct**: An idea that turns a feature of an existing product into its own product.
+1. **#foundry**: An idea from the Foundry (that you can Wing).
 1. **#friction**: An idea that reduces the friction of an existing product or process.
 1. **#ineedthis**: An idea that you need in your own life.
-1. **#jacobs**: An initial idea from a Jacobs Institute student based on their specialization project that you can Wing.
+1. **#jacobs**: An idea from a Jacobs Institute student based on their specialization project (that you can Wing).
 1. **#modernity**: An idea based on your understanding of contemporary culture.
 1. **#redefine**: An idea that redefines the use of one or more features of an existing product.
 1. **#relate**: An idea that arbitrarily relates two features of an existing product.
 1. **#rememberwhen**: An idea that predicts the adjacent probable or possible future.
 1. **#remove**: An idea that removes one or more features from an existing product.
 1. **#replace**: An idea that replaces one or more features of an existing product.
-1. **#rfs**: An initial idea from an investor's "request for startups" that students can Wing.
+1. **#rfs**: A "request for startups", which is an initial idea or an area of opportunity that you can Wing.
+1. **#vc**: An idea from an investor (that you can Wing).
 1. **#technologyinsearchofaproblem**: An idea that leverages a new technology whose application is unknown or uncertain.
 1. **#thisistheone**: An idea that a student team wants to execute on in Startup Studio.
 1. **#userresearch**: An idea based on insights gained from doing user research. 
