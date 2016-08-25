@@ -16,13 +16,13 @@ Track:
 Lecture (Greg, slides):
 * Introduction
 * Our idea culture
-    * Problems vs solutions
-    * Why "ideas are cheap", and why ideas aren’t cheap
-    * Idea narratives: why, what, wha?
     * Factuality vs facticity
-    * This funky place
+    * Problems vs solutions
+    * Idea narratives: why, what, wha?
+    * Why "ideas are cheap", and why ideas aren’t cheap
     * Unicornucopia, with demo by the Foundry
     * Ideation tags (see the [glossary](https://github.com/cornelltech/startup-ideas/wiki/Glossary))
+    * This funky place
 * Where ideas come from
     * Product and markets, existing and imaginary
     * This class: existing products and markets
@@ -35,9 +35,9 @@ Lecture (Greg, slides):
         * #relate
     * Next class: imaginary products and markets
 * Red tape
-    * Time commitment
     * Homework
         * Ideation methods, scenes, and teams
+    * Time commitment
     * Grades
 * Questions
 
