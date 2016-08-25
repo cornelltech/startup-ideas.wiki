@@ -13,7 +13,7 @@ Readings:
 Track:
 * [Enter](https://open.spotify.com/track/2vFgSOHZqDy3jwIp6Gcxjv), Cybotron, [Enter](https://open.spotify.com/album/70KA2He08wKHl1ckrteuQD), 1983. *"We are just dreams and space / Stranded in this funky place"*
 
-Lecture (Greg, slides):
+Lecture (Greg, [slides](https://docs.google.com/presentation/d/1bpzTssv7u-uBHqj8VCAeZ5uElikrojYVXAdX0zn73Yw/edit?usp=sharing)):
 * Introduction
 * Our idea culture
     * Factuality vs facticity
