@@ -49,7 +49,7 @@ Homework:
 1. As an individual, relive your recent engagements with products, services, activities, etc., and add at least one #friction idea to Unicornucopia
 1. In a team of your choosing, study an existing product together, and add at least one #remove or #replace or #redefine or #relate idea to Unicornucopia
 1. Complete the Superpowers Survey you receive in email
-1. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
+1. Add at least one #dreamteam idea to Unicornucopia per the team, method, and scene assignment you receive in email
 1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
 1. Read the readings and listen to the track for this class and the next class
 
@@ -94,8 +94,9 @@ Homework:
 1. As an individual, consider your areas of #expertise, and add at least one #technologyinsearchofaproblem idea to Unicornucopia
 1. As an individual, while listening to the first class’s #songonrepeat at least five times in a row, project yourself into the adjacent future and add at least one #rememberwhen idea to Unicornucopia.
 1. In a team of your choosing, reflect on contemporary culture, products, services, etc., and add at least one #modernity idea to Unicornucopia
-1. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
+1. Add at least one #dreamteam idea to Unicornucopia per the team, method, and scene assignment you receive in email
 1. As an individual, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
+1. In a team of your choosing, for at least one idea in Unicornucopia that is not your own, suggest a way to futher #innovate the idea
 1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
 1. Read the readings and listen to the track for the next class
 
@@ -132,7 +133,7 @@ Homework:
 
 1. Add any compelling #combo ideas you created while playing VC Bait to Unicornucopia
 1. As an individual, consider individual features of products and services you commonly use, and add at least one #featureinsearchofaproduct idea to Unicornucopia
-1. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
+1. Add at least one #dreamteam idea to Unicornucopia per the team, method, and scene assignment you receive in email
 1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on prospective #earlyadopters for the idea
 1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on the #executionrisk of the idea
 1. Either individually or with others, for at least ten ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
@@ -169,7 +170,7 @@ Homework:
 1. Either individually or with others, Wing at least one #faculty #rfs ideas in Unicornucopia and add your new ideas
 1. Either individually or with others, Wing at least one #jacobs #rfs idea in Unicornucopia and add your new ideas
 1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on #whynow is or is not the best time for the idea
-1. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
+1. Add at least one #dreamteam idea to Unicornucopia per the team, method, and scene assignment you receive in email
 1. Either individually or with others, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
 1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
 1. Read the readings and listen to the track for the next class
@@ -198,7 +199,7 @@ Homework:
 
 1. As an individual, using whatever information you know or have about your classmates, and independent of any specific startup idea, choose two other classmates who you believe, together with you, would create an ideal founding team for a startup. Send an email addressed to both of the two classmates explaining what you believe each of them adds to the team, what you yourself add to the team, and why you three are an ideal founding team. Since this is an individual exercise, it is possible that some students may be chosen multiple times—that’s OK! Also record your teammate selections in the spreadsheet that will be emailed to you.
 1. Either individually or with others, Wing at least two #rfs ideas in Unicornucopia and add your new ideas
-1. Add at least one idea to Unicornucopia per the team, method, and scene assignment you receive in email
+1. Add at least one #dreamteam idea to Unicornucopia per the team, method, and scene assignment you receive in email
 1. Either individually or with others, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
 1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
 1. Read the readings and listen to the track for the next class
