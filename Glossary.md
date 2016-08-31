@@ -3,6 +3,7 @@ This is a glossary of all tags that appear in the syllabus.
 ###Ideation methods
 
 1. **#combo**: An idea that combines two or more existing ideas in a novel way.
+1. **#dreamteam**: An idea that stems from the team, method, and scene assigned via Dreamteam
 1. **#expertise**: An idea that leverages your domain expertise in a technology, market, etc. See [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#expertise) for help.
 1. **#faculty**: An idea from a faculty member (that you can Wing).
 1. **#featureinsearchofaproduct**: An idea that turns a feature of an existing product into its own product. See [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#featureinsearchofaproduct) for help.
