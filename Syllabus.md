@@ -92,7 +92,7 @@ Lecture (Greg, slides):
 Homework:
 
 1. As an individual, consider your areas of #expertise, and add at least one #technologyinsearchofaproblem idea to Unicornucopia
-1. As an individual, while listening to the first class’s #songonrepeat at least five times in a row, project yourself into the adjacent future and add at least one #rememberwhen idea to Unicornucopia.
+1. As an individual, while listening to the first class’s #songonrepeat at least five times in a row, project yourself into the adjacent future and add at least one #rememberwhen idea to Unicornucopia
 1. In a team of your choosing, reflect on contemporary culture, products, services, etc., and add at least one #modernity idea to Unicornucopia
 1. Add at least one #dreamteam idea to Unicornucopia per the team, method, and scene assignment you receive in email
 1. As an individual, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
