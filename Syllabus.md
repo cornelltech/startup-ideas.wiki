@@ -138,6 +138,7 @@ Homework:
 1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on prospective #earlyadopters for the idea
 1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on the #executionrisk of the idea
 1. Either individually or with others, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
+1. If you are a Jacobs Institute student, add at least one #jacobs #rfs idea to Unicornucopia based on your specialization project or other coursework
 1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
 1. Read the readings and listen to the track for the next class
 
