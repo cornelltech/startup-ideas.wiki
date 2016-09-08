@@ -68,7 +68,7 @@ Readings:
 Track:
 * [Computer Age (Push the Button)](https://open.spotify.com/track/7GcmFkbj1BteH8tlkqRehS), Newcleus, [Jam on Revenge](https://open.spotify.com/album/06IJFUuCwW3iokYxgXjCYe), 1984. *"Are we under their control, or are they under our control, or what?"*
 
-Lecture (Greg, slides):
+Lecture (Greg, [slides](https://docs.google.com/presentation/d/1eZ5K6kLIDwnJyf1ZVtpdsV5i7phuAt-Ce44TbvcD858/edit?usp=sharing)):
 * Where ideas come from
     * Last class: existing products and markets
     * This class: imaginary products and markets
@@ -112,7 +112,7 @@ Readings:
 Track:
 * [New Feeling](https://open.spotify.com/track/2pmytOddxLVaASHQqTH9LO), Talking Heads, [77](https://open.spotify.com/album/5eqcF7pWzHgWpGdEmHgeSN), 1977. *"It's not...yesterday...anymore"*
 
-Lecture (Greg, slides):
+Lecture (Greg, [slides](https://docs.google.com/presentation/d/1C0q21ptXsG3DJupYC8p_e-pXEJbeUqInZkKaczaSBWA/edit?usp=sharing)):
 * Where ideas come from
     * Previous classes: existing and imaginary products and markets
     * This class: combinations thereof
