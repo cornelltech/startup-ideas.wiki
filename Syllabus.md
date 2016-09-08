@@ -78,12 +78,10 @@ Lecture (Greg, slides):
         * #technologyinsearchofaproblem
         * #featureinsearchofaproduct
 * Critiquing and improving startup ideas
-    * Forms of critique
-        * This class: going big
-            * #potential ([product/market map](https://github.com/cornelltech/startup-ideas/blob/master/maps/Evaluating%20startup%20potential%20map.pdf))
-            * #bigger
-            * #innovate ([innovation/market map](https://github.com/cornelltech/startup-ideas/blob/master/maps/Imagining%20disruptive%20startups%20map.pdf))
-        * Next class: going small
+    * Forms of critique (going big)
+        * #potential ([product/market map](https://github.com/cornelltech/startup-ideas/blob/master/maps/Evaluating%20startup%20potential%20map.pdf))
+        * #bigger
+        * #innovate ([innovation/market map](https://github.com/cornelltech/startup-ideas/blob/master/maps/Imagining%20disruptive%20startups%20map.pdf))
     * How to critique
         * Threat vs embrace
         * Mooning in Unicornucopia
@@ -100,7 +98,7 @@ Homework:
 1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
 1. Read the readings and listen to the track for the next class
 
-## Class 3: How to further improve ideas, where even more ideas come from, and shall we play a game?
+## Class 3: Where even more ideas come from, and shall we play a game?
 
 Readings:
 * [Product/Market Fit](http://web.stanford.edu/class/ee204/ProductMarketFit.html), Marc Andreessen
@@ -115,12 +113,6 @@ Track:
 * [New Feeling](https://open.spotify.com/track/2pmytOddxLVaASHQqTH9LO), Talking Heads, [77](https://open.spotify.com/album/5eqcF7pWzHgWpGdEmHgeSN), 1977. *"It's not...yesterday...anymore"*
 
 Lecture (Greg, slides):
-* Critiquing and improving startup ideas
-    * Forms of critique
-        * Last class: going big
-        * This class: going small
-            * #earlyadopters
-            * #executionrisk
 * Where ideas come from
     * Previous classes: existing and imaginary products and markets
     * This class: combinations thereof
@@ -135,8 +127,6 @@ Homework:
 1. As an individual, consider individual features of products and services you commonly use, and add at least one #featureinsearchofaproduct idea to Unicornucopia
 1. Add at least one #dreamteam idea to Unicornucopia per the team, method, and scene assignment(s) you receive in email
 1. Email two of your own ideas to the class email list (including the the Unicornucopia link to that idea) that you feel have big #potential and ask for feedback; if you have any specific concerns, questions, a need for domain expertise, etc., include this in the email as well
-1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on prospective #earlyadopters for the idea
-1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on the #executionrisk of the idea
 1. Either individually or with others, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
 1. If you are a Jacobs Institute student, add at least one #jacobs #rfs idea to Unicornucopia based on your specialization project or other coursework
 1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
