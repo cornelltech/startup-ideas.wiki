@@ -131,7 +131,7 @@ Lecture (Greg, slides):
 
 Homework:
 
-1. Add any compelling #combo ideas you created while playing VC Bait to Unicornucopia
+1. Add any compelling #combo ideas you created while playing #vcbait to Unicornucopia
 1. As an individual, consider individual features of products and services you commonly use, and add at least one #featureinsearchofaproduct idea to Unicornucopia
 1. Add at least one #dreamteam idea to Unicornucopia per the team, method, and scene assignment(s) you receive in email
 1. Email two of your own ideas to the class email list (including the the Unicornucopia link to that idea) that you feel have big #potential and ask for feedback; if you have any specific concerns, questions, a need for domain expertise, etc., include this in the email as well
