@@ -255,4 +255,5 @@ Lecture (Greg and David, slides):
 Homework:
 
 1. For your #thisistheone idea in Unicornucopia, add a final comment about where your idea came from and how your team formed
-2. Over winter break, read [The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers](https://www.amazon.com/Hard-Thing-About-Things-Building-ebook/dp/B00DQ845EA#nav-subnav) by Ben Horowitz (required for committed teams entering Startup Studio)
+1. Over winter break, read [The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers](https://www.amazon.com/Hard-Thing-About-Things-Building-ebook/dp/B00DQ845EA#nav-subnav) by Ben Horowitz (required for committed teams entering Startup Studio)
+1. Keep it funky: here's the [Future Shmuture playlist](https://open.spotify.com/user/gregspass/playlist/6n6sy1weqJ1vrhnAZywzBY) for your listening pleasure
