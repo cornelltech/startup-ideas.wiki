@@ -126,7 +126,7 @@ Homework:
 1. Add any compelling #combo ideas you created while playing #vcbait to Unicornucopia
 1. As an individual, consider individual features of products and services you commonly use, and add at least one #featureinsearchofaproduct idea to Unicornucopia
 1. Add at least one #dreamteam idea to Unicornucopia per the team, method, and scene assignment(s) you receive in email
-1. Email two of your own ideas to the class email list (including the the Unicornucopia link to that idea) that you feel have big #potential and ask for feedback; if you have any specific concerns, questions, a need for domain expertise, etc., include this in the email as well
+1. Email two of your own ideas to the class email list that you feel have big #potential and ask for feedback; if you have any specific concerns, questions, a need for domain expertise, etc., include this in the email as well, one email per idea, using the subject line "[startup idea] this is the short version of the startup idea", and including the Unicornucopia link to that idea in the body
 1. Either individually or with others, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
 1. If you are a Jacobs Institute student, add at least one #jacobs #rfs idea to Unicornucopia based on your specialization project or other coursework
 1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
@@ -163,7 +163,7 @@ Homework:
 1. In yet a different team of your choosing, Wing at least one #jacobs #rfs idea in Unicornucopia and add your new ideas
 1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on #whynow is or is not the best time for the idea
 1. Add at least one #dreamteam idea to Unicornucopia per the team, method, and scene assignment(s) you receive in email
-1. Email one of your own ideas to the class email list (including the the Unicornucopia link to that idea) and ask for feedback; if you have any specific concerns, questions, a need for domain expertise, etc., include this in the email as well
+1. Email one of your own ideas to the class email list and ask for feedback; if you have any specific concerns, questions, a need for domain expertise, etc., include this in the email as well
 1. Either individually or with others, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
 1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
 1. Read the readings and listen to the track for the next class
@@ -193,7 +193,7 @@ Homework:
 1. As an individual, using whatever information you know or have about your classmates, and independent of any specific startup idea, choose two other classmates who you believe, together with you, would create an ideal founding team for a startup. Send an email addressed to both of the two classmates explaining what you believe each of them adds to the team, what you yourself add to the team, and why you three are an ideal founding team. Since this is an individual exercise, it is possible that some students may be chosen multiple times—that’s OK! Also record your teammate selections in the spreadsheet that will be emailed to you.
 1. In a team of your choosing,  Wing at least two #rfs ideas in Unicornucopia and add your new ideas
 1. Add at least one #dreamteam idea to Unicornucopia per the team, method, and scene assignment(s) you receive in email
-1. Email one of your own ideas to the class email list (including the the Unicornucopia link to that idea) and ask for feedback; if you have any specific concerns, questions, a need for domain expertise, etc., include this in the email as well
+1. Email one of your own ideas to the class email list and ask for feedback; if you have any specific concerns, questions, a need for domain expertise, etc., include this in the email as well
 1. Either individually or with others, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
 1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
 1. Read the readings and listen to the track for the next class
