@@ -136,6 +136,7 @@ Homework:
 
 Readings:
 * [Requests for Startups](https://www.ycombinator.com/rfs/), Y Combinator
+* [Why We Should Stop Grading Students on a Curve](http://www.nytimes.com/2016/09/11/opinion/sunday/why-we-should-stop-grading-students-on-a-curve.html?_r=0), New York Times
 
 Track:
 * [I Like The Way You Werk It](https://open.spotify.com/track/0OQYL4aBhl4KtGxVgOA12d), Information Society, [Synthesizer](https://open.spotify.com/album/6cRS7OF3qSuOUDMDNwY5AB), 2007. *"I, I, I like the way you werk it / and I, I, I like the way you move / You drive me crazy when you do the robot / and I, (I,) I, (I,) I like the way you groove"*
