@@ -30,6 +30,7 @@ This is a glossary of all tags that appear in the syllabus.
 1. **#confinedspace**: Ideate while lingering in a small or narrow place, such as an interior stairwell or an alley or a small room with no windows.
 1. **#havingcoffee**: Ideate while having coffee or tea or tisane or hot water. 
 1. **#intheshower**: Ideate while taking a shower.
+1. **#inthestudio**: Ideate while in the Cornell Tech Studio.
 1. **#neverbeenhere**: Ideate while somewhere you've never been before, such as walking down an unfamiliar street or sitting on a newfound bench.
 1. **#onthewater**: Ideate while walking along or sitting beside or boating upon the river.
 1. **#songonrepeat**: Ideate while listening to a song on repeat.
