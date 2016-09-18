@@ -132,7 +132,7 @@ Homework:
 1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
 1. Read the readings and listen to the track for the next class
 
-## Class 4: Our most promising ideas so far, and requests for startups
+## Class 4: Requests for startups
 
 Readings:
 * [Requests for Startups](https://www.ycombinator.com/rfs/), Y Combinator
@@ -151,17 +151,15 @@ Lecture (David, slides):
         * #jacobs
         * #foundry
 * Critiquing and improving startup ideas
-    * Forms of critique
-        * Previous classes: going big and small
-        * This class: going at the right time
-            * #whynow
+    * Forms of critique (going at the right time)
+         * #whynow
 * Questions
 
 Homework:
 
 1. In a team of your choosing, Wing at least three #vc #rfs ideas in Unicornucopia and add your new ideas
-1. In a different team of your choosing, Wing at least one #faculty #rfs ideas in Unicornucopia and add your new ideas
-1. In yet a different team of your choosing, Wing at least one #jacobs #rfs idea in Unicornucopia and add your new ideas
+1. In a different team of your choosing, Wing at least one #faculty #rfs ideas in Unicornucopia and add your new idea
+1. In yet a different team of your choosing, Wing at least one #jacobs #rfs idea or #foundry #rfs in Unicornucopia and add your new idea
 1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on #whynow is or is not the best time for the idea
 1. Add at least one #dreamteam idea to Unicornucopia per the team, method, and scene assignment(s) you receive in email
 1. Email one of your own ideas to the class email list and ask for feedback; if you have any specific concerns, questions, a need for domain expertise, etc., include this in the email as well
