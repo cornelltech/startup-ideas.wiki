@@ -117,7 +117,7 @@ Lecture (Greg, [slides](https://docs.google.com/presentation/d/1C0q21ptXsG3DJupY
     * Previous classes: existing and imaginary products and markets
     * This class: combinations thereof
         * #combo
-        * VC bait ("the X of Y")
+        * #vcbait ("the X of Y")
 * Questions
 * Let’s play VC Bait!
 
