@@ -157,7 +157,7 @@ Lecture (David, slides):
 
 Homework:
 
-1. In a team or teams of your choosing, Wing at least three #vc #rfs ideas in Unicornucopia and add your new ideas
+1. In teams of your choosing, Wing at least two #vc #rfs ideas in Unicornucopia and add your new ideas
 1. In a team of your choosing, Wing at least one #faculty #rfs, #jacobs #rfs, or #foundry #rfs idea in Unicornucopia and add your new idea
 1. Add at least one #dreamteam idea to Unicornucopia per the team, method, and scene assignment(s) you receive in email
 1. As an individual, using the Superpowers Survey and whatever other information you know or have about your classmates, identify one classmate who you believe, together with you, would create an ideal founding team for one of your ideas in Unicornucopia. Send an email to that classmate, CCing the class email list, that notes the idea, explains why you believe the classmate is an ideal co-founder for that idea, and explains why you two are an ideal founding team. Since this is an individual exercise, it is possible that some students may be chosen multiple times—that’s OK!
