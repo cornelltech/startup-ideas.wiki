@@ -157,13 +157,12 @@ Lecture (David, slides):
 
 Homework:
 
-1. In a team of your choosing, Wing at least three #vc #rfs ideas in Unicornucopia and add your new ideas
-1. In a different team of your choosing, Wing at least one #faculty #rfs ideas in Unicornucopia and add your new idea
-1. In yet a different team of your choosing, Wing at least one #jacobs #rfs idea or #foundry #rfs in Unicornucopia and add your new idea
-1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on #whynow is or is not the best time for the idea
+1. In a team or teams of your choosing, Wing at least three #vc #rfs ideas in Unicornucopia and add your new ideas
+1. In a team of your choosing, Wing at least one #faculty #rfs, #jacobs #rfs, or #foundry #rfs idea in Unicornucopia and add your new idea
 1. Add at least one #dreamteam idea to Unicornucopia per the team, method, and scene assignment(s) you receive in email
-1. Email one of your own ideas to the class email list and ask for feedback; if you have any specific concerns, questions, a need for domain expertise, etc., include this in the email as well
-1. Either individually or with others, for at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
+1. As an individual, using the Superpowers Survey and whatever other information you know or have about your classmates, identify one classmate who you believe, together with you, would create an ideal founding team for one of your ideas in Unicornucopia. Send an email to that classmate, CCing the class email list, that notes the idea, explains why you believe the classmate is an ideal co-founder for that idea, and explains why you two are an ideal founding team. Since this is an individual exercise, it is possible that some students may be chosen multiple times—that’s OK!
+1. As an individual, for at least two ideas in Unicornucopia that are not your own, comment on #whynow is or is not the best time for the idea
+1. Either individually or with others, for at least three ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
 1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
 1. Read the readings and listen to the track for the next class
 
@@ -189,7 +188,7 @@ Lecture (Aaron, slides):
 
 Homework:
 
-1. As an individual, using whatever information you know or have about your classmates, and independent of any specific startup idea, choose two other classmates who you believe, together with you, would create an ideal founding team for a startup. Send an email addressed to both of the two classmates explaining what you believe each of them adds to the team, what you yourself add to the team, and why you three are an ideal founding team. Since this is an individual exercise, it is possible that some students may be chosen multiple times—that’s OK! Also record your teammate selections in the spreadsheet that will be emailed to you.
+1. As an individual, using whatever information you know or have about your classmates, and independent of any specific startup idea, choose two other classmates who you believe, together with you, would create an ideal founding team for a startup. Send an email addressed to both of the two classmates explaining what you believe each of them adds to the team, what you yourself add to the team, and why you three are an ideal founding team. Since this is an individual exercise, it is possible that some students may be chosen multiple times—that’s OK!
 1. In a team of your choosing,  Wing at least two #rfs ideas in Unicornucopia and add your new ideas
 1. Add at least one #dreamteam idea to Unicornucopia per the team, method, and scene assignment(s) you receive in email
 1. Email one of your own ideas to the class email list and ask for feedback; if you have any specific concerns, questions, a need for domain expertise, etc., include this in the email as well
