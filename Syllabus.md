@@ -243,7 +243,7 @@ Track:
 Bonus Track:
 * [Body And Soul](https://open.spotify.com/track/43q9SYFiYHMNgUDNzxm3WI), William Onyeabor, [Who is William Onyeabor?](https://open.spotify.com/album/5TTFe3hLqkfQf0xRUponX0), 1980. *"When I play my kind of music / I’m playing for your body and soul"*
 
-Lecture (Greg and David, slides):
+Lecture (Greg, slides):
 * Let’s angel invest!
 * Expectations for winter break and Startup Studio next semester
     * Additional expectations for committed teams
