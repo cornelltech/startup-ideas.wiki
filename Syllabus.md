@@ -141,7 +141,7 @@ Readings:
 Track:
 * [I Like The Way You Werk It](https://open.spotify.com/track/0OQYL4aBhl4KtGxVgOA12d), Information Society, [Synthesizer](https://open.spotify.com/album/6cRS7OF3qSuOUDMDNwY5AB), 2007. *"I, I, I like the way you werk it / and I, I, I like the way you move / You drive me crazy when you do the robot / and I, (I,) I, (I,) I like the way you groove"*
 
-Lecture (David, slides):
+Lecture (Greg & David, [slides](https://docs.google.com/presentation/d/1AoQO68njawU_komv2HiFYknMJU0ZddR0CUVpE_yyXUA/edit?usp=sharing)):
 * Idea crit
 * Where ideas come from
     * Requests for startups 
