@@ -151,8 +151,13 @@ Lecture (Greg & David, [slides](https://docs.google.com/presentation/d/1AoQO68nj
         * #jacobs
         * #foundry
 * Critiquing and improving startup ideas
+    * Reasons why startups fail, among others
+        * Bad market
+        * Wrong product
+        * Bad product
+        * Bad timing
     * Forms of critique (going at the right time)
-         * #whynow
+        * #whynow
 * Questions
 
 Homework:
