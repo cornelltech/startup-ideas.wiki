@@ -182,7 +182,7 @@ Readings:
 Track:
 * [Binario](https://open.spotify.com/track/3Pmc1SNh6k7R5ipizxYrIH), Komeda, [What Makes It Go?](https://open.spotify.com/album/4AcpcW22HFRJqgM3rR10Eu), 1998. *"I'm human, so are you / I'm choosing / I’m losing"*
 
-Lecture (Aaron, slides):
+Lecture (Greg & Aaron, [slides](https://docs.google.com/presentation/d/18jcwjS0yTYb-gx1qbTGrEoauT6NYg8C29n0H_JnXF1Y/edit?usp=sharing)):
 * Idea crit
 * How to pull together a great team
     * Attributes of well-composed and highly-competitive teams
@@ -213,7 +213,7 @@ Readings:
 Track:
 * [Can’t Get Enough of Myself](https://open.spotify.com/track/5RuKwWwNwA2URfO4btAKwZ), Santigold, [99 Cents](https://open.spotify.com/album/0DOzmXcSztIomiurOwMivk), 2016. *"Living my life in a fantasy / Living my life in my vanity"*
 
-Lecture (Thatcher, slides):
+Lecture (Greg & Thatcher):
 * Idea crit
 * Market sizing
 * Critiquing and improving startup ideas
@@ -248,7 +248,7 @@ Track:
 Bonus Track:
 * [Body And Soul](https://open.spotify.com/track/43q9SYFiYHMNgUDNzxm3WI), William Onyeabor, [Who is William Onyeabor?](https://open.spotify.com/album/5TTFe3hLqkfQf0xRUponX0), 1980. *"When I play my kind of music / I’m playing for your body and soul"*
 
-Lecture (Greg, slides):
+Lecture (Greg):
 * Let’s angel invest!
 * Expectations for winter break and Startup Studio next semester
     * Additional expectations for committed teams
