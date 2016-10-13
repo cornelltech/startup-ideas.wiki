@@ -182,7 +182,7 @@ Readings:
 Track:
 * [Binario](https://open.spotify.com/track/3Pmc1SNh6k7R5ipizxYrIH), Komeda, [What Makes It Go?](https://open.spotify.com/album/4AcpcW22HFRJqgM3rR10Eu), 1998. *"I'm human, so are you / I'm choosing / I’m losing"*
 
-Lecture (Greg & Aaron, [slides](https://docs.google.com/presentation/d/18jcwjS0yTYb-gx1qbTGrEoauT6NYg8C29n0H_JnXF1Y/edit?usp=sharing)):
+Lecture (Greg & Aaron, [slides](https://docs.google.com/presentation/d/18jcwjS0yTYb-gx1qbTGrEoauT6NYg8C29n0H_JnXF1Y/edit?usp=sharing) & [slides](https://github.com/cornelltech/startup-ideas/blob/master/slides/Startup%20Ideas%20Class%205%20Teaming%20v2%20Aaron%20Holiday.pdf)):
 * Idea crit
 * How to pull together a great team
     * Attributes of well-composed and highly-competitive teams
