@@ -21,6 +21,6 @@ While you are putting these tips and tricks into practice, AVOID the following:
 
 * Recruiting engineers to "build the product". The entire co-founding team should contribute to the direction and vision of the company.
 
-* Recruiting friends because you get along vs. people who have specific skills that make up for the team's gaps
+* Recruiting friends because you get along vs. people who have specific skills that make up for the team's gaps.
 
-* Recruiting people to work on "your idea"
+* Recruiting people to work on "your idea".
