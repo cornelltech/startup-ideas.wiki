@@ -10,7 +10,7 @@ Below are tips that will help you recruit the right team for your startup:
 
 * Share your idea and make it clear that you are open to hearing their perspective, highlighting specifically why their perspective could evolve the idea into something great.
 
-* There are three level of dedication to be aware of when recruiting. Some people will be fully dedicated to building a company immediately following graduation. Others will warm up to the idea of being a full-time entrepreneur as the semester progresses. And there are people who know for certain they are not pursuing a startup following graduation. All of these dedication levels will work on your Startup Studio team, as long as your prospective teammate is open about them from the beginning.
+* There are three levels of dedication to be aware of when recruiting. Some people will be fully dedicated to building a company immediately following graduation. Others will warm up to the idea of being a full-time entrepreneur as the semester progresses. And there are people who know for certain they are not pursuing a startup following graduation. All of these dedication levels will work on your Startup Studio team, as long as your prospective teammate is open about them from the beginning.
 
 * Take risks and pursue people you haven’t had a chance to meet. Create a reputation of opening your mind to different perspectives, and exercising your ability to make ideas bigger (e.g. using the market map, etc.). This will attract people to you.
 
