@@ -16,6 +16,8 @@ Below are tips that will help you recruit the right team for your startup:
 
 * If any of your friends are looking for co-founders and you know someone who might be a great fit, then talk to both parties and make the warm introduction.
 
+* Identify people you will enjoy working with and getting to know.
+
 While you are putting these tips and tricks into practice, AVOID the following:
 * Recruiting an all MBA team with no technical ability to build software and technology.
 
