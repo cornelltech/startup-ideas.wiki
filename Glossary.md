@@ -21,7 +21,6 @@ This is a glossary of all tags that appear in the syllabus.
 1. **#vc**: An idea from an investor (that you can Wing).
 1. **#vcbait**: An idea from playing VC Bait.
 1. **#technologyinsearchofaproblem**: An idea that leverages a new technology whose application is unknown or uncertain. See [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#technologyinsearchofaproblem) for help.
-1. **#thisistheone**: An idea that a student team wants to execute on in Startup Studio.
 1. **#userresearch**: An idea based on insights gained from doing user research. 
 
 ###Ideation scenes
