@@ -232,7 +232,7 @@ Homework:
 1. As an individual, for at least two ideas in Unicornucopia that are not your own, using a bottoms-up approach, estimate and comment on the #marketsize of the idea and suggest a way to make the idea #bigger. (If someone has already commented on the #marketsize of an idea, choose another idea to comment on!)
 1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
 1. Read the readings and listen to the track for the next class
-1. Read the [Team Formation and Startup Idea Rules](https://github.com/cornelltech/startup-studio/wiki/Team-Formation-and-Startup-Idea-Rules) and follow the teaming process to self-organize into teams and approve your teams and ideas for Startup Studio. Before the final class of this course, all students **MUST** be on one team, and every team’s startup idea **MUST** have been approved for Startup Studio
+1. Read the [Team Formation and Startup Idea Rules](https://github.com/cornelltech/startup-studio/wiki/Team-Formation-and-Startup-Idea-Rules) and follow the teaming process to self-organize into teams and have your teams and ideas approved for Startup Studio. Before the final class of this course, all students **MUST** be on one team, and every team’s startup idea **MUST** be approved for Startup Studio
 
 ## Class 7: Our most promising ideas and teams, and the beginning
 
