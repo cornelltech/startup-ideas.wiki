@@ -232,7 +232,7 @@ Homework:
 1. As an individual, for at least two ideas in Unicornucopia that are not your own, using a bottoms-up approach, estimate and comment on the #marketsize of the idea and suggest a way to make the idea #bigger. (If someone has already commented on the #marketsize of an idea, choose another idea to comment on!)
 1. Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
 1. Read the readings and listen to the track for the next class
-1. Add #thisistheone idea you want to work on in Startup Studio next semester to Unicornucopia, making sure that all teammates are added to the idea, and refining the idea narrative to be as clear as possible. Each teammate must add a comment to the idea that highlights what they add to the team, including a tag that describes their graduation plans (see these tags in the glossary). David and Greg will respond to all #thisistheone ideas added to Unicornucopia, and will both Unicorn the ideas they affirm for Startup Studio or comment on the ideas they don’t. If your idea is not Unicorned, wing an improved #thisistheone idea off the original #thisistheone idea in order for David and Greg to review it. Heading into the last class, all students **MUST** be on one team, and every team’s #thisistheone idea **MUST** have been Unicorned by David and Greg.
+1. Read the [Team Formation and Startup Idea Rules](https://github.com/cornelltech/startup-studio/wiki/Team-Formation-and-Startup-Idea-Rules) and follow the teaming process to self-organize into teams and approve your teams and ideas for Startup Studio. Before the final class of this course, all students **MUST** be on one team, and every team’s startup idea **MUST** have been approved for Startup Studio
 
 ## Class 7: Our most promising ideas and teams, and the beginning
 
@@ -257,6 +257,5 @@ Lecture (Greg):
 
 Homework:
 
-1. For your #thisistheone idea in Unicornucopia, add a final comment about where your idea came from and how your team formed
 1. Over winter break, read [The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers](https://www.amazon.com/Hard-Thing-About-Things-Building-ebook/dp/B00DQ845EA#nav-subnav) by Ben Horowitz (required for committed teams entering Startup Studio)
 1. Keep it funky: here's the [Future Shmuture playlist](https://open.spotify.com/user/gregspass/playlist/6n6sy1weqJ1vrhnAZywzBY) for your listening pleasure
