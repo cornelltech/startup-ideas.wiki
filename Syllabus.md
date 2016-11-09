@@ -258,5 +258,5 @@ Lecture (Greg):
 Homework:
 
 1. Over winter break, read [The Hard Thing About Hard Things: Building a Business When There Are No Easy Answers](https://www.amazon.com/Hard-Thing-About-Things-Building-ebook/dp/B00DQ845EA#nav-subnav) by Ben Horowitz (required for committed teams entering Startup Studio)
-1. If you are planning to be an entrepreneur and turn your Startup Studio project into a real startup company after graduation, the time to start is now! Over winter break you should use all the tools you learned in Product Studio to start developing your PRODUCT (unpacking, sketching, standing up, validating, etc.) so that you can make the most of your Startup Studio experience.
+1. If you are planning to be an entrepreneur and turn your Startup Studio project into a real startup company after graduation, the time to start is now! Over winter break you should use all the tools you learned in Product Studio to start developing your PRODUCT (unpacking, sketching, standing up, validating, etc.) so that you can make the most of your Startup Studio experience
 1. Keep it funky: here's the [Future Shmuture playlist](https://open.spotify.com/user/gregspass/playlist/6n6sy1weqJ1vrhnAZywzBY) for your listening pleasure
