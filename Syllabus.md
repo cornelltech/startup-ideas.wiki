@@ -213,7 +213,7 @@ Readings:
 Track:
 * [Can’t Get Enough of Myself](https://open.spotify.com/track/5RuKwWwNwA2URfO4btAKwZ), Santigold, [99 Cents](https://open.spotify.com/album/0DOzmXcSztIomiurOwMivk), 2016. *"Living my life in a fantasy / Living my life in my vanity"*
 
-Lecture (Greg & Thatcher):
+Lecture (Thatcher (slides emailed to you)):
 * Idea crit
 * Market sizing
 * Critiquing and improving startup ideas
