@@ -220,11 +220,11 @@ Lecture (Greg & Thatcher):
     * Forms of critique
         * #marketsize
 * Let’s size markets!
-* Ideas and teams for Startup Studio #thisistheone
+* Ideas and teams for Startup Studio
     * Teaming rules
     * Teaming aid
-    * Affirmation process
-    * Entrepreneurial intentions #wanttospinout #undecided #gettingajob
+    * Approval process
+    * Entrepreneurial intentions
 * Questions
 
 Homework:
