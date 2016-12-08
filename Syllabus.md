@@ -248,6 +248,9 @@ Track:
 Bonus Track:
 * [Body And Soul](https://open.spotify.com/track/43q9SYFiYHMNgUDNzxm3WI), William Onyeabor, [Who is William Onyeabor?](https://open.spotify.com/album/5TTFe3hLqkfQf0xRUponX0), 1980. *"When I play my kind of music / I’m playing for your body and soul"*
 
+Hidden Track:
+* [Underdog](https://open.spotify.com/track/2VHALpy5ewC9SAZS6n1hqm), Sly & The Family Stone, [A Whole New Thing](https://open.spotify.com/album/2Qxaq1aDwgNib9fm73rRGy), 1967. *"I know how it feels when you know you're real"*
+
 Lecture (Greg & David, [slides](https://docs.google.com/presentation/d/1rGdynvNrAsCOMdvLqw25RRNiQD4VIdqp7LPDA7nmIP0/edit?usp=sharing)):
 * Elevator pitches
 * Expectations for winter break and Startup Studio next semester
