@@ -1,6 +1,6 @@
 This is a glossary of all tags that appear in the syllabus.
 
-###Ideation methods
+### Ideation methods
 
 1. **#combo**: An idea that combines two or more existing ideas in a novel way.
 1. **#dreamteam**: An idea that stems from the team, method, and scene assigned via Dreamteam
@@ -23,7 +23,7 @@ This is a glossary of all tags that appear in the syllabus.
 1. **#technologyinsearchofaproblem**: An idea that leverages a new technology whose application is unknown or uncertain. See [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#technologyinsearchofaproblem) for help.
 1. **#userresearch**: An idea based on insights gained from doing user research. 
 
-###Ideation scenes
+### Ideation scenes
 
 1. **#artgazing**: Ideate while viewing public art or art in a gallery or museum. For local art, see the [Public Art Fund](https://www.publicartfund.org), [Artforum](http://artforum.com/guide/country=US&place=New%20York&page_id=0&show=scheduled), and follow [@artobserved](https://www.instagram.com/artobserved/).
 1. **#confinedspace**: Ideate while lingering in a small or narrow place, such as an interior stairwell or an alley or a small room with no windows.
@@ -36,7 +36,7 @@ This is a glossary of all tags that appear in the syllabus.
 1. **#takingawalk**: Ideate while taking a walk.
 1. **#withaview**: Ideate while being able to see a long way in the distance, such as from a roof or a high foor with panoramic windows.
 
-###Ideation critiques
+### Ideation critiques
 
 1. **#bigger**: How can this idea have more users, usage, or value?
 2. **#earlyadopters**: Who are the early adopters of this idea?
@@ -47,7 +47,7 @@ This is a glossary of all tags that appear in the syllabus.
 7. **#potential**: How big is this idea in terms of users, usage, and value?
 8. **#whynow**: Why is now the best time to execute on this idea?
 
-###Graduation plans
+### Graduation plans
 
 1. **#definitelyspinningout**: I am definitely planning to spin out my Startup Studio project as a real venture after graduation.
 1. **#hopingtospinout**: Assuming Startup Studio goes well, I'm excited to spin out my Startup Studio project as a real venture after graduation.
