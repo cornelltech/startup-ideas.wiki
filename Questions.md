@@ -1,6 +1,6 @@
 For the following ideation methods, you can use these questions to help brainstorm startup ideas.
 
-###\#expertise
+### \#expertise
 
 1. The people who know you the best would say you are a master of what?
 1. What do you know that few people know or understand?
@@ -13,12 +13,12 @@ For the following ideation methods, you can use these questions to help brainsto
 1. What hobbies influence your professional life?
 1. What is your most unique ability?
 
-###\#featureinsearchofaproduct
+### \#featureinsearchofaproduct
 
 1. What are the best features of the apps or applications that you use the most? What would it means for each of those features to be a standalone product?
 1. List the most utilized features on your phone's, tablet's, or desktop's operating system. What would it means for each of those features to be a standalone product?
 
-###\#friction
+### \#friction
 
 1. What are unnecessary or arduous processes that exist today that could be replaced or relieved by software?
 1. Complete the following sentence. People of the future will not have to deal with _________.
@@ -27,7 +27,7 @@ For the following ideation methods, you can use these questions to help brainsto
 1. What was the most inefficient process or workflow that you experienced in your last job?
 1. What was a common process or experience (e.g. handwritten thank you notes) that you remember from the past that no longer exists? What replaced it (e.g. emailing thank you notes)? What can replace the replacement? 
 
-###\#ineedthis
+### \#ineedthis
 
 1. What was the most time consuming task you experienced last week?
 1. Name 5 of the most repetitive and trivial tasks that you complete from week-to-week.
@@ -47,14 +47,14 @@ For the following ideation methods, you can use these questions to help brainsto
 1. What motivates you more than anything else?
 1. Complete the following sentence. The most joyful time in my life was _________; I wish I could repeat the experience over and over again.
 
-###\#modernity
+### \#modernity
 
 1. What is the latest meme?
 1. What are the most popular apps in the app store right now?
 1. What new user experience of an app or application confuses you?
 1. What behavior surprises you about your younger generation?
 
-###\#technologyinsearchofaproblem
+### \#technologyinsearchofaproblem
 
 1. What is a cutting edge technology you are learning about in class?
 1. Consider how any of these [technologies](https://github.com/cornelltech/startup-ideas/wiki/Technologies) could be applied to any answers from any other questions.
