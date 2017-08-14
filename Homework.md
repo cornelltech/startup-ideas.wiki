@@ -1,4 +1,4 @@
-For a given class, there are three types of homework: readings, team homework, and individual homework. See each of the three sections below for your homework for a given class. Note that while both sections have the same readings and team homework, individual homework is different for each section.
+For a given class, there are three types of homework: readings, team homework, and individual homework. See the respective headings below for your homework. Note that while all sections of the course have the same readings and team homework, individual homework is different for each section.
 
 All homework assigned in a given class is due 24 hours before the following class.
 
