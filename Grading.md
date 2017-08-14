@@ -24,6 +24,6 @@ Your exact grade is calculated as follows:
    * If you do NOT complete all 6 in-class exercises, your final grade is one-half letter grade less than your grade above (A drops to B+, B+ drops to B-, etc.)
    * If you miss an in-class quiz *for any reason*, you can make up the quiz by completing an optional make-up assignment
    * You do not need to share why you missed class with the instructor or ask for an excused absence, just ask for and complete a make-up assignment to receive full credit for the quiz
-   * Note that the make-up assignments are more work than the in-class quizzes to make up for the class-time you missed
+   * Note that the make-up assignments are more work than the in-class quizzes to make up for the class time you missed
 
 The instructor will email you a mid-semester account of your grade so that there is no doubt about how you are doing in the course up to that point.
