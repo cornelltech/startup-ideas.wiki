@@ -19,7 +19,7 @@ Your exact grade is calculated as follows:
 
 * Your base grade is affected by completion of critical thinking quizzes:
 
-   * There are 6 critical thinking quizzes (no quiz in the first class)
+   * There are 6 in-class critical thinking quizzes (no quiz in the first class)
    * If you complete all 6 in-class quizzes, your final grade is the same as above (based on Unicornucopia)
    * If you do NOT complete all 6 in-class exercises, your final grade is one-half letter grade less than your grade above (A drops to B+, B+ drops to B-, etc.)
    * If you miss an in-class quiz *for any reason*, you can make up the quiz by completing an optional make-up assignment
