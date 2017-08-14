@@ -1,4 +1,4 @@
-For the following ideation methods, you can use these questions to help brainstorm startup ideas.
+For the following ideation methods, you can use these questions to help provoke startup ideas.
 
 ### \#expertise
 
