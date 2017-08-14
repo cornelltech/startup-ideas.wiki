@@ -1,19 +1,36 @@
-## Greg's Slides
+## Class 1
 
-* Class 1
-* Class 2
-* Class 3
-* Class 4
-* Class 5 + Aaron's slides
-* Class 6 + Thatcher's slides
-* Class 7
+* [Greg]()
+* [Rei]()
 
-## Rei's Slides
+## Class 2
 
-* Class 1
-* Class 2
-* Class 3
-* Class 4
-* Class 5 + Aaron's slides
-* Class 6 + Thatcher's slides
-* Class 7
+* [Greg]()
+* [Rei]()
+
+## Class 3
+
+* [Greg]()
+* [Rei]()
+
+## Class 4
+
+* [Greg]()
+* [Rei]()
+
+## Class 5
+
+* [Greg]()
+* [Rei]()
+* [Aaron]()
+
+## Class 6
+
+* [Greg]()
+* [Rei]()
+* [Thatcher]()
+
+## Class 7
+
+* [Greg]()
+* [Rei]()
