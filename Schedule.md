@@ -1,6 +1,6 @@
 The 7 classes meet on:
 
-1. Thurs, Sep 7
+1. Thurs, Sep 7. Class 1. [Syllabus](https://github.com/cornelltech/startup-ideas/wiki/Syllabus#class-1) [Slides](https://github.com/cornelltech/startup-ideas/wiki/Slides#class-1) [Homework](https://github.com/cornelltech/startup-ideas/wiki/Homework#class-1)
 1. Thurs, Sep 21
 1. Thurs, Oct 5
 1. Thurs, Oct 19
