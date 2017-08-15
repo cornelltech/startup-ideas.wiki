@@ -90,7 +90,7 @@
 
 * Market sizing
 * Critiquing and improving startup ideas
-    * This week: timing
+    * This week: sizing
         * #marketsize
 * Exercise: #marketsize critique
 
