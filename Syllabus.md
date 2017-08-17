@@ -15,6 +15,8 @@
         * #userresearch
         * #friction
 * Exercise: #friction ideation
+* Critical thinking
+    * Quizzes
 * Red tape
     * Course wiki
     * Homework
