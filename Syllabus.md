@@ -12,7 +12,7 @@
     * Product and markets, existing and speculative
     * This class: existing markets
         * #ineedthis
-        * #userresearch
+        * #youneedthis
         * #friction
 * Exercise: #friction ideation
 * Critical thinking
