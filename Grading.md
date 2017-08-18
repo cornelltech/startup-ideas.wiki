@@ -6,7 +6,7 @@ In order to earn an A in Startup Ideas, each student must:
 
 Your exact grade is calculated as follows:
 
-* Your Unicornucopia contributions determine your base grade according to this chart:
+* Your Unicornucopia contributions determine your base grade according to this chart, i.e., to earn a given grade, you need at least X ideas AND at least Y comments:
 
      |Grade    |Min # Ideas    |Min # Comments|
      |---------|---------------|--------------|
