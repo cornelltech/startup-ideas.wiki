@@ -1,27 +1,27 @@
-In order to earn an A in Startup Ideas, each student must:
+In order to earn an A in Startup Ideas, you must:
 
-* Add at least 23 startup ideas to Unicornucopia
-* Constructively comment on at least 69 startup ideas of other students in Unicornucopia
+* Add at least 50 startup ideas to Unicornucopia
+* Receive at least 10 thanks for comments made in Unicornucopia on the startup ideas of other students
 * Complete all 6 critical thinking quizzes
 
 Your exact grade is calculated as follows:
 
-* Your Unicornucopia contributions determine your base grade according to this chart, i.e., to earn a given grade, you need at least X ideas AND at least Y comments:
+* Your Unicornucopia contributions determine your base grade according to this chart, i.e., to earn a given base grade, you need at least X ideas AND at least Y thanks:
 
-     |Grade    |Min # Ideas    |Min # Comments|
-     |---------|---------------|--------------|
-     |A+       |46             |138|
-     |A        |23             |69|
-     |B+       |16             |46|
-     |B        |12             |35|
-     |B-       |8              |13|
-     |C        |0              |0|
+     |Grade|Min # Ideas|Min # Thanks|
+     |-----|-----------|------------|
+     |A+   |100        |20|
+     |A    |50         |10|
+     |B    |30         |5|
+     |C    |10         |0|
+     |D    |5          |0|
+     |F    |0          |0|
 
-* Your base grade is affected by completion of critical thinking quizzes:
+* Your base grade is adjusted by completion of critical thinking quizzes:
 
    * There are 6 in-class critical thinking quizzes (no quiz in the first class)
-   * If you complete all 6 in-class quizzes, your final grade is the same as above (based on Unicornucopia)
-   * If you do NOT complete all 6 in-class exercises, your final grade is one-half letter grade less than your grade above (A drops to B+, B+ drops to B-, etc.)
+   * If you complete all 6 in-class quizzes, your final grade is the same as above (based on Unicornucopia contributions)
+   * If you do NOT complete all 6 in-class exercises, your final grade is one-half letter grade less than your grade above (A drops to B+, B drops to C+, etc.)
    * If you miss an in-class quiz *for any reason*, you can make up the quiz by completing an optional make-up assignment
    * You do not need to share why you missed class with the instructor or ask for an excused absence, just ask for and complete a make-up assignment to receive full credit for the quiz
    * Note that the make-up assignments are more work than the in-class quizzes to make up for the class time you missed
