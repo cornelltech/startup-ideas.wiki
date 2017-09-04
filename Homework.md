@@ -6,8 +6,8 @@ All homework assigned in a given class is due at noon on the Wednesday before th
 
 * Readings
 
-  * [Where do ideas come from?](https://www.youtube.com/watch?v=Fxr-7O1Bfxg) (video), David Lynch
-  * [Where do you get your ideas from?](https://www.youtube.com/watch?v=-C48jAkVlI0) (video), Neil Gaiman
+  * [Where do ideas come from?](https://www.youtube.com/watch?v=Fxr-7O1Bfxg), David Lynch (video)
+  * [Where do you get your ideas from?](https://www.youtube.com/watch?v=-C48jAkVlI0), Neil Gaiman (video)
   * [How to Get Startup Ideas](http://www.paulgraham.com/startupideas.html), Paul Graham
   * [Early Adopters: The Visionaries](http://498w11.pbworks.com/w/file/fetch/36354350/Crossing-The-Chasm.pdf) (p25–28), Geoffrey Moore
   * [Welcome To The Unicorn Club](http://techcrunch.com/2015/07/18/welcome-to-the-unicorn-club-2015-learning-from-billion-dollar-companies/), Aileen Lee
@@ -39,9 +39,9 @@ All homework assigned in a given class is due at noon on the Wednesday before th
 ## Class 3
 
 * Readings
-  * [Interview with Vint Cerf, Part 1](http://www.cc.com/video-clips/08a2dg/the-colbert-report-vint-cerf-pt--1) and [Part 2](http://www.cc.com/video-clips/x9hnxr/the-colbert-report-vint-cerf-pt--2) (videos), The Colbert Report
-  * [Interview with Maurice Sendak, Part 1](http://www.cc.com/video-clips/gzi3ec/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--1) and [Part 2](http://www.cc.com/video-clips/2uwi0i/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--2) (videos), The Colbert Report
-  * [Steve Jobs Insult Response: An Analysis](https://medium.com/ux-launchpad-notes-on-design/steve-jobs-insult-response-cbd1d6f4d73a), UX Launchpad
+  * [Interview with Vint Cerf, Part 1](http://www.cc.com/video-clips/08a2dg/the-colbert-report-vint-cerf-pt--1) and [Part 2](http://www.cc.com/video-clips/x9hnxr/the-colbert-report-vint-cerf-pt--2), The Colbert Report (videos)
+  * [Interview with Maurice Sendak, Part 1](http://www.cc.com/video-clips/gzi3ec/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--1) and [Part 2](http://www.cc.com/video-clips/2uwi0i/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--2), The Colbert Report (videos)
+  * [20 Years Ago, Steve Jobs Demonstrated the Perfect Way to Respond to an Insult](https://www.inc.com/justin-bariso/20-years-ago-steve-jobs-demonstrated-the-perfect-w.html), Inc. (video)
   * [Why We Should Stop Grading Students on a Curve](http://www.nytimes.com/2016/09/11/opinion/sunday/why-we-should-stop-grading-students-on-a-curve.html?_r=0), New York Times
 
 * Team Homework
