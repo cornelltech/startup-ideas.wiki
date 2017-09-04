@@ -39,8 +39,8 @@ All homework assigned in a given class is due at noon on the Wednesday before th
 ## Class 3
 
 * Readings
-  * [Interview with Vint Cerf, Part 1](http://www.cc.com/video-clips/08a2dg/the-colbert-report-vint-cerf-pt--1) and [Part 2](http://www.cc.com/video-clips/x9hnxr/the-colbert-report-vint-cerf-pt--2), The Colbert Report (videos)
-  * [Interview with Maurice Sendak, Part 1](http://www.cc.com/video-clips/gzi3ec/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--1) and [Part 2](http://www.cc.com/video-clips/2uwi0i/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--2), The Colbert Report (videos)
+  * [Interview with Vint Cerf, Part 1](http://www.cc.com/video-clips/08a2dg/the-colbert-report-vint-cerf-pt--1) and [Part 2](http://www.cc.com/video-clips/x9hnxr/the-colbert-report-vint-cerf-pt--2), The Colbert Report (video)
+  * [Interview with Maurice Sendak, Part 1](http://www.cc.com/video-clips/gzi3ec/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--1) and [Part 2](http://www.cc.com/video-clips/2uwi0i/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--2), The Colbert Report (video)
   * [20 Years Ago, Steve Jobs Demonstrated the Perfect Way to Respond to an Insult](https://www.inc.com/justin-bariso/20-years-ago-steve-jobs-demonstrated-the-perfect-w.html), Inc. (video)
   * [Why We Should Stop Grading Students on a Curve](http://www.nytimes.com/2016/09/11/opinion/sunday/why-we-should-stop-grading-students-on-a-curve.html?_r=0), New York Times
 
