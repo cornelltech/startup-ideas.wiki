@@ -1,99 +1,179 @@
-For a given class, there are three types of homework: readings, team homework, and individual homework. Note that while all sections of the course have the same readings and team homework, individual homework is different for each section.
+For a given class, there are three types of homework: team homework (completed as a team), individual homework (completed by yourself), and section homework (completed by yourself). Note that while all sections of the course have the same team and individual homework, section homework is different for each section.
 
 All homework assigned in a given class is due at noon on the Wednesday before that class.
 
 ## Class 1
 
-* Readings
-
-  * [Where do ideas come from?](https://www.youtube.com/watch?v=Fxr-7O1Bfxg), David Lynch (video)
-  * [Where do you get your ideas from?](https://www.youtube.com/watch?v=-C48jAkVlI0), Neil Gaiman (video)
-  * [How to Get Startup Ideas](http://www.paulgraham.com/startupideas.html), Paul Graham
-  * [Early Adopters: The Visionaries](http://498w11.pbworks.com/w/file/fetch/36354350/Crossing-The-Chasm.pdf) (p25–28), Geoffrey Moore
-  * [Welcome To The Unicorn Club](http://techcrunch.com/2015/07/18/welcome-to-the-unicorn-club-2015-learning-from-billion-dollar-companies/), Aileen Lee
-  * [Requests for Startups](https://www.ycombinator.com/rfs/), Y Combinator
-  * [How to Survive Critique: A Guide to Giving and Receiving Feedback](http://arcadenw.org/article/how-to-survive-critique), Karen Cheng
-  * [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea), Nat Turner
-  * [How to Debate Part 1](http://tilde.club/%7Egoldman/index.html#10-14-14), [Part 2](http://tilde.club/%7Egoldman/index.html#10-15-14), and [Part 3](http://tilde.club/%7Egoldman/index.html#10-16-14), Jason Goldman
-
 * Team Homework
-* Individual Homework (Greg's section)
-* Individual Homework (Rei's section)
+   * Get together with your assigned Dreamteam team. Using #friction, work together with your team to add to Unicornucopia at least as many ideas as your team size. Tag the ideas with #dreamteam and #friction, and include all members of the team as contributors to the idea.
+
+* Individual Homework
+   * Buy required books:
+      * [The Design of Everyday Things](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654/), Don Norman
+      * [The Tipping Point](https://www.amazon.com/Tipping-Point-Little-Things-Difference/dp/0316346624/), Malcolm Gladwell
+   * Add any ideas you already have to Unicornucopia—let’s do this!
+   * Choose any #method covered in Class 1, and add as many ideas as you can to Unicornucopia. Tag the ideas with the #method.
+   * Complete the Superpowers Survey you receive in email
+   * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
+   * Readings
+      * [Where do ideas come from?](https://www.youtube.com/watch?v=Fxr-7O1Bfxg), David Lynch (video)
+      * [Where do you get your ideas from?](https://www.youtube.com/watch?v=-C48jAkVlI0), Neil Gaiman (video)
+      * [How to Get Startup Ideas](http://www.paulgraham.com/startupideas.html), Paul Graham
+      * [Early Adopters: The Visionaries](http://498w11.pbworks.com/w/file/fetch/36354350/Crossing-The-Chasm.pdf) (p25–28), Geoffrey Moore
+      * [Welcome To The Unicorn Club](http://techcrunch.com/2015/07/18/welcome-to-the-unicorn-club-2015-learning-from-billion-dollar-companies/), Aileen Lee
+      * [Requests for Startups](https://www.ycombinator.com/rfs/), Y Combinator
+      * [How to Survive Critique: A Guide to Giving and Receiving Feedback](http://arcadenw.org/article/how-to-survive-critique), Karen Cheng
+      * [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea), Nat Turner
+      * [How to Debate Part 1](http://tilde.club/%7Egoldman/index.html#10-14-14), [Part 2](http://tilde.club/%7Egoldman/index.html#10-15-14), and [Part 3](http://tilde.club/%7Egoldman/index.html#10-16-14), Jason Goldman
+      * [Law of Simplicity](http://lawsofsimplicity.com/), John Maeda (read just the chapter summaries)
+      * *The Design of Everyday Things*, Chapter 1: Psychology of Everyday Things (~30 pages)
+
+* Section Homework
+   * Greg
+      * Recommended reading: [Funk: The Music, The People, and The Rhythm of The One](https://www.amazon.com/Funk-Music-People-Rhythm-One/dp/0312134991/ref=sr_1_1?ie=UTF8&qid=1504640637&sr=8-1&keywords=Funk%3A+The+Music%2C+The+People%2C+and+The+Rhythm+of+The+One), Rickey Vincent, 1996. All the critical thinking quizzes quote and are provoked by this work
+      * Here's the [Funkpreneurship playlist](https://open.spotify.com/user/gregspass/playlist/5OnhMT9MyVzrALK1pkzP3j) that contains all your listening homework for the semester; individual songs are assigned on a given week per below
+      * [I Feel All Right](https://open.spotify.com/track/75mG12dL70wp48R0wkLyGj), James Brown & The Famous Flames, *Live At The Apollo Vol II*, 1968. (song) *"And then we get together and do it together"* (no lyrics available)
+      * [Computer Age (Push The Button)](https://open.spotify.com/track/7GcmFkbj1BteH8tlkqRehS), Newcleus, *Jam On Revenge*, 1984. (song) *"Are we under their control, or are they under our control, or what?"* ([lyrics](https://genius.com/Newcleus-computer-age-lyrics))
+      * [Enter](https://open.spotify.com/track/2vFgSOHZqDy3jwIp6Gcxjv), Cybotron, *Enter*, 1983. (song) *"We are just dreams and space / Stranded in this funky place"* ([lyrics](https://genius.com/Cybotron-enter-lyrics))
+   * Rei
+      * [We choose to go to the moon](https://www.youtube.com/watch?v=ouRbkBAOGEw), John F. Kennedy (video)
 
 ## Class 2
 
-* Readings
-
-  * [The Promise of Entrepreneurship as a Field of Research](http://www.unife.it/economia/lm.economia/insegnamenti/politiche-dellinnovazione/materiale-didattico/aa-2013-2014/aa-2012-2013/articoli/shane%20venkataraman%202000.pdf), Scott Shane and S. Venkataraman
-  * [What Is Creativity? Cultural Icons on What Ideation Is and How It Works](http://www.brainpickings.org/index.php/2013/09/06/what-is-creativity/), Maria Popova
-  * [A 5-Step Technique for Producing Ideas circa 1939](http://www.brainpickings.org/index.php/2012/05/04/a-technique-for-producing-ideas-young/), Maria Popova
-  * [Systematic Creativity: Four Templates for New Product Ideation, Innovation and Invention](http://www.creativedistraction.com/downloads/systematic-creativity-four-templates-for-new-product-ideation-innovation-and-invention/), Jonathan C. Hall
-  * [Systematic inventive thinking](https://en.wikipedia.org/wiki/Systematic_inventive_thinking), Wikipedia
-  * [Wary Of The "Next Warby"](http://techcrunch.com/2015/11/16/wary-of-the-next-warby/#.l50kvt:OeHw), Micah Rosenbloom
-  * [The No. 1 Predictor Of Career Success According To Network Science](http://www.forbes.com/sites/michaelsimmons/2015/01/15/this-is-the-1-predictor-of-career-success-according-to-network-science/), Michael Simmons
-
 * Team Homework
-* Individual Homework (Greg's section)
-* Individual Homework (Rei's section)
+   * Get together with your assigned Dreamteam team. Using #rememberwhen, work together with your team to add to Unicornucopia at least as many ideas as your team size. Tag the ideas with #dreamteam and #rememberwhen, and include all members of the team as contributors to the idea. Next, for each of the new #rememberwhen ideas, ask #whatif as team to Twist it into a new idea in Unicornucopia.
+
+* Individual Homework
+   * Choose any #method covered in Class 2, and add as many ideas as you can to Unicornucopia. Tag the ideas with the #method.
+   * For at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
+   * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
+   * Readings
+      * [The Promise of Entrepreneurship as a Field of Research](http://www.unife.it/economia/lm.economia/insegnamenti/politiche-dellinnovazione/materiale-didattico/aa-2013-2014/aa-2012-2013/articoli/shane%20venkataraman%202000.pdf), Scott Shane and S. Venkataraman
+      * [What Is Creativity? Cultural Icons on What Ideation Is and How It Works](http://www.brainpickings.org/index.php/2013/09/06/what-is-creativity/), Maria Popova
+      * [A 5-Step Technique for Producing Ideas circa 1939](http://www.brainpickings.org/index.php/2012/05/04/a-technique-for-producing-ideas-young/), Maria Popova
+      * [Systematic Creativity: Four Templates for New Product Ideation, Innovation and Invention](http://www.creativedistraction.com/downloads/systematic-creativity-four-templates-for-new-product-ideation-innovation-and-invention/), Jonathan C. Hall
+      * [Systematic inventive thinking](https://en.wikipedia.org/wiki/Systematic_inventive_thinking), Wikipedia
+      * [Wary Of The "Next Warby"](http://techcrunch.com/2015/11/16/wary-of-the-next-warby/#.l50kvt:OeHw), Micah Rosenbloom
+      * [The No. 1 Predictor Of Career Success According To Network Science](http://www.forbes.com/sites/michaelsimmons/2015/01/15/this-is-the-1-predictor-of-career-success-according-to-network-science/), Michael Simmons
+      * *The Tipping Point*, Chapter 1: Three Rules of Epidemics (~15 pages)
+
+* Section Homework
+   * Greg
+      * [Damn Right I Am Somebody](https://open.spotify.com/track/2kFgVGcgMylvBXTY0yDq1L), Fred Wesley & The J.B.'s, *Damn Right I Am Somebody*, 1974. (song) *"What do you say when I say are you somebody?"*
+      * [Binario](https://open.spotify.com/track/3Pmc1SNh6k7R5ipizxYrIH), Komeda, *What Makes It Go?*, 1998. (song) *"I'm human, so are you / I'm choosing / I’m losing"* ([lyrics](https://genius.com/Komeda-binario-lyrics))
+      * [Jam-Master Jay](https://open.spotify.com/track/7fjxc2JxSx51qrydS7jXTU), Run-D.M.C., *RUN-D.M.C.*, 1984. (song) *"He gets better cause he knows he has to / In '84 he'll be a little faster"* ([lyrics](https://genius.com/Run-dmc-jam-master-jay-lyrics))
+   * Rei
+      * [How to overcome 3 fears every creative faces](https://www.youtube.com/watch?v=dG-ZXiYtLy8), Christoph Niemann (video)
 
 ## Class 3
 
-* Readings
-  * [Interview with Vint Cerf, Part 1](http://www.cc.com/video-clips/08a2dg/the-colbert-report-vint-cerf-pt--1) and [Part 2](http://www.cc.com/video-clips/x9hnxr/the-colbert-report-vint-cerf-pt--2), The Colbert Report (video)
-  * [Interview with Maurice Sendak, Part 1](http://www.cc.com/video-clips/gzi3ec/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--1) and [Part 2](http://www.cc.com/video-clips/2uwi0i/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--2), The Colbert Report (video)
-  * [20 Years Ago, Steve Jobs Demonstrated the Perfect Way to Respond to an Insult](https://www.inc.com/justin-bariso/20-years-ago-steve-jobs-demonstrated-the-perfect-w.html), Inc. (video)
-  * [Why We Should Stop Grading Students on a Curve](http://www.nytimes.com/2016/09/11/opinion/sunday/why-we-should-stop-grading-students-on-a-curve.html?_r=0), New York Times
-
 * Team Homework
-* Individual Homework (Greg's section)
-* Individual Homework (Rei's section)
+   * Get together with your assigned Dreamteam team. For a calendaring application of your choice, use all of #remove, #replace, #redefine, and #relate to add to Unicornucopia at least as many ideas as your team size. Tag the ideas with #dreamteam and #remove, #replace, #redefine, or #relate, and include all members of the team as contributors to the idea. Next, for each of the new ideas, assign #angel and #devil roles to each team member, and comment on each of the new ideas in Unicornucopia.
+
+* Individual Homework
+   * Add any compelling ideas you created while playing #vcbait to Unicornucopia, tagging the ideas with #vcbait
+   * Choose any #method covered in Class 3 and add at least one idea to Unicornucopia that improves an existing product. Tag the ideas with the #method.
+   * Review and update your superpowers in the Superpowers Survey
+   * For one of your own ideas in Unicornucopia that you feel has big #potential, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on your idea by @mentioning them in a comment on your idea in Unicornucopia. If you are @mentioned by a classmate to provide feedback, do so!
+   * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
+   * Readings
+      * [Interview with Vint Cerf, Part 1](http://www.cc.com/video-clips/08a2dg/the-colbert-report-vint-cerf-pt--1) and [Part 2](http://www.cc.com/video-clips/x9hnxr/the-colbert-report-vint-cerf-pt--2), The Colbert Report (video)
+      * [Interview with Maurice Sendak, Part 1](http://www.cc.com/video-clips/gzi3ec/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--1) and [Part 2](http://www.cc.com/video-clips/2uwi0i/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--2), The Colbert Report (video)
+      * [20 Years Ago, Steve Jobs Demonstrated the Perfect Way to Respond to an Insult](https://www.inc.com/justin-bariso/20-years-ago-steve-jobs-demonstrated-the-perfect-w.html), Inc. (video)
+      * [Why We Should Stop Grading Students on a Curve](http://www.nytimes.com/2016/09/11/opinion/sunday/why-we-should-stop-grading-students-on-a-curve.html?_r=0), New York Times
+      * *The Design of Everyday Things*, Chapter 5: To Err is Human (~35 pages)
+
+* Section Homework
+   * Greg
+      * [Renegades Of Funk](https://open.spotify.com/track/5EhxfnBrIfTkyqBBqw1xlA), Afrika Bambaataa & the Soulsonic Force, *Planet Rock: The Album, 1986. (song) *"Now renegades are people with their own philosophy / They change the course of history"* ([lyrics](https://genius.com/Afrika-bambaataa-and-soulsonic-force-renegades-of-funk-lyrics))
+      * [New Feeling](https://open.spotify.com/track/2pmytOddxLVaASHQqTH9LO), Talking Heads, *77*, 1977. (song) *"It's not...yesterday...anymore"* ([lyrics](https://genius.com/Talking-heads-new-feeling-lyrics))
+      * [Underdog](https://open.spotify.com/track/2VHALpy5ewC9SAZS6n1hqm), Sly & The Family Stone, *A Whole New Thing*, 1967. (song) *"I know how it feels when you know you're real"* ([lyrics](https://genius.com/Sly-and-the-family-stone-underdog-lyrics))
+   * Rei
+      * [Using design to make ideas new](https://www.youtube.com/watch?v=tWmJcR-x_hc), Milton Glaser (video)
+      * [How not to pitch a billionaire](https://gimletmedia.com/episode/1-how-not-to-pitch-a-billionaire/), Alex Blumberg (podcast)
 
 ## Class 4
 
-* Readings
-
-  * [Technology and The Evolution of Storytelling](https://medium.com/art-science/technology-and-the-evolution-of-storytelling-d641d4a27116), John Lasseter
-  * [Every startup needs a story](https://medium.com/@ryanglasgow/every-startup-needs-a-story-3e224d9c6cd9), Ryan Glasgow
-  * [Product/Market Fit](http://web.stanford.edu/class/ee204/ProductMarketFit.html), Marc Andreessen
-  * [What did Billion Dollar Companies Look Like at the Series A?, ](https://medium.com/@todfrancis/what-did-billion-dollar-companies-look-like-at-the-series-a-e53ea8043a85), Tod Francis
-  * [The Perfect Co-founder Checklist](https://medium.com/next-to-launch/the-perfect-cofounder-checklist-7e9a3c8d611c), Claire McGregor
-  * [First Round 10 Year Project](http://10years.firstround.com/?utm_medium=email&utm_source=cb_daily&utm_campaign=email), First Round Capital
-
 * Team Homework
-* Individual Homework (Greg's section)
-* Individual Homework (Rei's section)
+   * TBD
+
+* Individual Homework
+   * TBD
+   * Readings
+      * [Technology and The Evolution of Storytelling](https://medium.com/art-science/technology-and-the-evolution-of-storytelling-d641d4a27116), John Lasseter
+      * [Every startup needs a story](https://medium.com/@ryanglasgow/every-startup-needs-a-story-3e224d9c6cd9), Ryan Glasgow
+      * [Product/Market Fit](http://web.stanford.edu/class/ee204/ProductMarketFit.html), Marc Andreessen
+      * [What did Billion Dollar Companies Look Like at the Series A?, ](https://medium.com/@todfrancis/what-did-billion-dollar-companies-look-like-at-the-series-a-e53ea8043a85), Tod Francis
+      * [The Perfect Co-founder Checklist](https://medium.com/next-to-launch/the-perfect-cofounder-checklist-7e9a3c8d611c), Claire McGregor
+      * [First Round 10 Year Project](http://10years.firstround.com/?utm_medium=email&utm_source=cb_daily&utm_campaign=email), First Round Capital
+      * *The Tipping Point*, Chapter 3: The Stickiness Factor (~40 pages)
+
+* Section Homework
+   * Greg
+      * [I Like The Way You Werk It](https://open.spotify.com/track/0OQYL4aBhl4KtGxVgOA12d), Information Society, *Synthesizer*, 2007. (song) *"I, I, I like the way you werk it / and I, I, I like the way you move / You drive me crazy when you do the robot / and I, (I,) I, (I,) I like the way you groove"* ([lyrics](https://genius.com/Information-society-i-like-the-way-you-werk-it-lyrics))
+      * [More Bounce To The Ounce](https://open.spotify.com/track/1LiwqqaafXkNQuWGW3HeId), Zapp, *Zapp*, 1980. (song) *"More bounce / More bounce / More bounce / Much more bounce"* ([lyrics](https://genius.com/Zapp-more-bounce-to-the-ounce-lyrics))
+   * Rei
+      * [Start with why](https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action), Simon Sinek (video)
+      * [Follow your passion is bad advice](https://www.youtube.com/watch?v=IIMu1PGbG-0), Cal Newport (video)
 
 ## Class 5
 
-* Readings
-
-  * [Calculating Market Size](http://thatcherbell.com/calculating-market-size/), Thatcher Bell
-  * [Addressable Market: Making The Estimate](http://mpd.me/addressable-m-1/), Mark Davis
-  * [Market Size Hypothesis](http://ultralightstartups.com/wp-content/uploads/2012/04/Steve-Blank-Market-Sizing.pdf), Steve Blank
-  * [How to Size a Market Opportunity — Fast](http://www.slideshare.net/OpenViewVenturePartners/how-to-size-a-market-opportunity-fast), OpenView Venture Partners
-  * [How to estimate market size: Business and marketing planning for startups](http://www.marsdd.com/mars-library/how-to-estimate-market-size-business-and-marketing-planning-for-startups/), MaRS
-
 * Team Homework
-* Individual Homework (Greg's section)
-* Individual Homework (Rei's section)
+   * TBD
+
+* Individual Homework
+   * TBD  
+   * Readings
+      * [Calculating Market Size](http://thatcherbell.com/calculating-market-size/), Thatcher Bell
+      * [Addressable Market: Making The Estimate](http://mpd.me/addressable-m-1/), Mark Davis
+      * [Market Size Hypothesis](http://ultralightstartups.com/wp-content/uploads/2012/04/Steve-Blank-Market-Sizing.pdf), Steve Blank
+      * [How to Size a Market Opportunity — Fast](http://www.slideshare.net/OpenViewVenturePartners/how-to-size-a-market-opportunity-fast), OpenView Venture Partners
+      * [How to estimate market size: Business and marketing planning for startups](http://www.marsdd.com/mars-library/how-to-estimate-market-size-business-and-marketing-planning-for-startups/), MaRS
+      * *The Design of Everyday Things*, Chapter 3: Knowledge in the Head and in the World (~25 pages)
+
+* Section Homework
+   * Greg
+      * [Can’t Get Enough Of Myself](https://open.spotify.com/track/5RuKwWwNwA2URfO4btAKwZ), Santigold, *99 Cents*, 2016. (song) *"Living my life in a fantasy / Living my life in my vanity"* ([lyrics](https://genius.com/Santigold-cant-get-enough-of-myself-lyrics))
+      * [Groove In In The Heart](https://open.spotify.com/track/2He3NOyqtLNE3RQPpeDdSb), Deee-Lite, *World Clique*, 1990. (song) *"Playing Pied Piper / Follow what's true / Baby just sing about the groove (sing it)"* ([lyrics](https://genius.com/Deee-lite-groove-is-in-the-heart-lyrics))
+   * Rei
+      * [Art of reduction](https://www.youtube.com/watch?v=eM4TW9rknF8), Marcelo Serpa (video)
+      * [Startups are a risky business](https://gimletmedia.com/episode/4-startups-are-a-risky-business/), Alex Blumberg (podcast)
 
 ## Class 6
 
-* Readings
-
-  * [Does Your Startup Give You Goose Bumps?](https://medium.com/@beninjlm/does-your-startup-give-you-goose-bumps-2f049f28bb0), Ben Wiener
-  * [Storytelling for Startups: ‘What do you guys do?’](https://medium.com/firm-narrative/storytelling-for-startups-what-do-you-guys-do-646786e89267), Andy Raskin
-  * [Startup Genome Report: A new framework for understanding why startups succeed](https://s3.amazonaws.com/startupcompass-public/StartupGenomeReport1_Why_Startups_Succeed_v2.pdf), Startup Genome Project
-  * [Odeo Releases Twttr](http://techcrunch.com/2006/07/15/is-twttr-interesting/), Michael Arrington
-  * [Dear Fred](http://avc.com/2016/07/dear-fred/), Fred Wilson
-
 * Team Homework
-* Individual Homework (Greg's section)
-* Individual Homework (Rei's section)
+   * TBD
+
+* Individual Homework
+   * TBD
+   * Readings
+      * [Does Your Startup Give You Goose Bumps?](https://medium.com/@beninjlm/does-your-startup-give-you-goose-bumps-2f049f28bb0), Ben Wiener
+      * [Storytelling for Startups: ‘What do you guys do?’](https://medium.com/firm-narrative/storytelling-for-startups-what-do-you-guys-do-646786e89267), Andy Raskin
+      * [Startup Genome Report: A new framework for understanding why startups succeed](https://s3.amazonaws.com/startupcompass-public/StartupGenomeReport1_Why_Startups_Succeed_v2.pdf), Startup Genome Project
+      * [Odeo Releases Twttr](http://techcrunch.com/2006/07/15/is-twttr-interesting/), Michael Arrington
+      * [Dear Fred](http://avc.com/2016/07/dear-fred/), Fred Wilson
+      * *The Tipping Point*, Conclusion (~7 pages)
+
+* Section Homework
+   * Greg
+      * [Everybody Knows](https://open.spotify.com/track/6KqJw7Ao4aO1sf4vQrKKuE), Men Without Hats, *Love In The Age Of War*, 2012. (song) *"All I want is the future / And all it drinks is the truth"* ([lyrics](https://genius.com/Men-without-hats-everybody-knows-lyrics))
+      * [Everything Is On The One](https://open.spotify.com/track/22a5c33kjzCBeV1c3024xH), Parliament, *Clones of Dr Funkenstein*, 1974. (song) *"Everything is on the one today y'all, now get to that"* ([lyrics](https://genius.com/Parliament-everything-is-on-the-one-lyrics))
+   * Rei
+      * [Happiness by Design](https://www.youtube.com/watch?v=eZp-H9g_jeY), Stefan Sagmeister
 
 ## Class 7
 
-* Readings
 * Team Homework
-* Individual Homework (Greg's section)
-* Individual Homework (Rei's section)
+   * TBD
+
+* Individual Homework
+   * TBD
+   * Readings
+      * *The Design of Everyday Things*, Chapter 7: User-Centered Challenge (~30 pages)
+
+* Section Homework
+   * Greg
+      * [Body And Soul](https://open.spotify.com/track/43q9SYFiYHMNgUDNzxm3WI), William Onyeabor, *Who Is William Onyeabor?*, 1980. (song) *"When I play my kind of music / I’m playing for your body and soul"* ([lyrics](https://genius.com/William-onyeabor-body-and-soul-lyrics)) (BONUS track for the course!)
+      * Follow the [Funkpreneurship playlist](https://open.spotify.com/user/gregspass/playlist/5OnhMT9MyVzrALK1pkzP3j)—keep it funky!
+   * Rei
+      * [How to name your business](https://gimletmedia.com/episode/5-how-to-name-your-company/), Alex Blumberg (podcast)
