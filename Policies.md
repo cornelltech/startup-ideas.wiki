@@ -4,4 +4,4 @@ As a studio-based course, all [Cornell Tech Studio Policies]() apply, with the f
 
 * **Punctuality**. If you are late to class and miss the in-class quiz, you will be considered absent for that class.
 
-* **Device Use**. Always bring your laptop to class to use for quizzes and in-class exercises.
+* **Device Use**. Always bring your laptop to class to use only for quizzes and in-class exercises.
