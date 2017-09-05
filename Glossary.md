@@ -29,7 +29,7 @@ This is a glossary of all tags that appear in the syllabus.
 1. **#executionrisk**: What are the risks to this idea being successful?
 1. **#incremental**: This idea is only incrementally better than what exists today and may take a small market share
 1. **#isitpossible**: Can this idea actually be executed?
-1. **#makeithappen**:
+1. **#makeithappen**: What is the quickest way to get started on executing this idea?
 1. **#marketsize**: What is the total addressable market for this idea?
 1. **#potential**: How big is this idea in terms of users, usage, and value?
 1. **#superior**: The idea is significantly better than what exists today and could take a large market share
