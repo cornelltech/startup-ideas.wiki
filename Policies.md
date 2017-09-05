@@ -1,4 +1,4 @@
-As a studio-based course, all [Cornell Tech Studio Policies]() apply, with the following additional specifics:
+As a studio-based course, all [Cornell Tech Studio Policies](https://github.com/cornelltech/studio/wiki/Studio-Policies) apply, with the following additional specifics:
 
 * **Attendance**. Your attendance in this course is counted through completion of in-class quizzes. See [[Grading]] for more information.
 
