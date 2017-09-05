@@ -159,6 +159,7 @@ All homework assigned in a given class is due at noon on the Wednesday before th
       * [Everybody Knows](https://open.spotify.com/track/6KqJw7Ao4aO1sf4vQrKKuE), Men Without Hats, *Love In The Age Of War*, 2012. (song) *"All I want is the future / And all it drinks is the truth"* ([lyrics](https://genius.com/Men-without-hats-everybody-knows-lyrics))
       * [Everything Is On The One](https://open.spotify.com/track/22a5c33kjzCBeV1c3024xH), Parliament, *Clones of Dr Funkenstein*, 1974. (song) *"Everything is on the one today y'all, now get to that"* ([lyrics](https://genius.com/Parliament-everything-is-on-the-one-lyrics))
    * Rei
+      * [How to name your business](https://gimletmedia.com/episode/5-how-to-name-your-company/), Alex Blumberg (podcast)
       * [Happiness by Design](https://www.youtube.com/watch?v=eZp-H9g_jeY), Stefan Sagmeister
 
 ## Class 7
@@ -176,4 +177,4 @@ All homework assigned in a given class is due at noon on the Wednesday before th
       * [Body And Soul](https://open.spotify.com/track/43q9SYFiYHMNgUDNzxm3WI), William Onyeabor, *Who Is William Onyeabor?*, 1980. (song) *"When I play my kind of music / I’m playing for your body and soul"* ([lyrics](https://genius.com/William-onyeabor-body-and-soul-lyrics)) (BONUS track for the course!)
       * Follow the [Funkpreneurship playlist](https://open.spotify.com/user/gregspass/playlist/5OnhMT9MyVzrALK1pkzP3j)—keep it funky!
    * Rei
-      * [How to name your business](https://gimletmedia.com/episode/5-how-to-name-your-company/), Alex Blumberg (podcast)
+      * [Happiness by Design](https://www.youtube.com/watch?v=eZp-H9g_jeY), Stefan Sagmeister
