@@ -35,7 +35,7 @@
         * #rememberwhen
 * Critiquing and improving startup ideas
     * This class: bigness
-        * #potential ([REDOING THIS product/market map](https://github.com/cornelltech/startup-ideas/blob/master/maps/Evaluating%20startup%20potential%20map.pdf))
+        * #potential ([product/market map](https://github.com/cornelltech/startup-ideas/blob/master/maps/Evaluating%20startup%20potential%20map.pdf)—new version coming soon!)
         * #bigger
         * #whatif
     * How to critique
@@ -62,7 +62,7 @@
         * #technologyinsearchofaproblem
         * #featureinsearchofaproduct
 * Critiquing and improving startup ideas
-    * This week: novelty ([REDOING THIS innovation/market map](https://github.com/cornelltech/startup-ideas/blob/master/maps/Imagining%20disruptive%20startups%20map.pdf))
+    * This week: novelty ([innovation/market map](https://github.com/cornelltech/startup-ideas/blob/master/maps/Imagining%20disruptive%20startups%20map.pdf)—new version coming soon!)
        * #gimmick
        * #incremental
        * #superior
