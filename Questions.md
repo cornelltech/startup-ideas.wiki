@@ -1,5 +1,11 @@
 For the following ideation methods, you can use these questions to help provoke startup ideas.
 
+### \#antifragile
+
+1. What is an old technology that's been around a long time? How can it be made more invisible?
+1. What is an old technology that's been around a long time? How can it be made more human?
+1. What is an old technology that's been around a long time? How can it be made more natural?
+
 ### \#expertise
 
 1. The people who know you the best would say you are a master of what?
