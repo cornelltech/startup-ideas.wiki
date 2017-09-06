@@ -11,7 +11,8 @@ All homework assigned in a given class is due at noon on the Wednesday before th
    * Buy required books:
       * [The Design of Everyday Things](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654/), Don Norman
       * [The Tipping Point](https://www.amazon.com/Tipping-Point-Little-Things-Difference/dp/0316346624/), Malcolm Gladwell
-   * Add any ideas you already have to Unicornucopia—let’s do this!
+   * Accept email invite to Unicornucopia (that you will receive shortly after the first class)
+   * Add any ideas you already have to Unicornucopia, including any ideas from the class exercise—let’s do this!
    * Choose any #method covered in Class 1, and add as many ideas as you can to Unicornucopia. Tag the ideas with the #method.
    * Complete the Superpowers Survey you receive in email
    * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
