@@ -1,36 +1,36 @@
 ## Class 1
 
-* [Greg]()
+* [Greg](https://docs.google.com/presentation/d/1TzxXWmV3sDssm4lDs9cKowSrK4BCW8nkOM5VHqmo71U/edit?usp=sharing)
 * [Rei]()
 
 ## Class 2
 
-* [Greg]()
-* [Rei]()
+* Greg
+* Rei
 
 ## Class 3
 
-* [Greg]()
-* [Rei]()
+* Greg
+* Rei
 
 ## Class 4
 
-* [Greg]()
-* [Rei]()
+* Greg
+* Rei
 
 ## Class 5
 
-* [Greg]()
-* [Rei]()
-* [Aaron]()
+* Greg
+* Rei
+* Aaron
 
 ## Class 6
 
-* [Greg]()
-* [Rei]()
-* [Thatcher]()
+* Greg
+* Rei
+* Thatcher
 
 ## Class 7
 
-* [Greg]()
-* [Rei]()
+* Greg
+* Rei
