@@ -169,8 +169,6 @@ All homework assigned in a given class is due at noon on the Wednesday before th
 
 * Individual Homework
    * TBD
-   * Readings
-      * *The Design of Everyday Things*, Chapter 7: User-Centered Challenge (~30 pages)
 
 * Section Homework
    * Greg
