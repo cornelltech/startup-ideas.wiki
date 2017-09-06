@@ -25,7 +25,7 @@ All homework assigned in a given class is due at noon on the Wednesday before th
       * [How to Survive Critique: A Guide to Giving and Receiving Feedback](http://arcadenw.org/article/how-to-survive-critique), Karen Cheng
       * [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea), Nat Turner
       * [How to Debate Part 1](http://tilde.club/%7Egoldman/index.html#10-14-14), [Part 2](http://tilde.club/%7Egoldman/index.html#10-15-14), and [Part 3](http://tilde.club/%7Egoldman/index.html#10-16-14), Jason Goldman
-      * [Law of Simplicity](http://lawsofsimplicity.com/), John Maeda (read just the chapter summaries)
+      * [Law of Simplicity](http://lawsofsimplicity.com/), John Maeda (reading chapter summaries would suffice; more than welcome to read the entire book during the semester)
       * *The Design of Everyday Things*, Chapter 1: Psychology of Everyday Things (~30 pages)
 
 * Section Homework
