@@ -19,8 +19,6 @@
     * Quizzes
 * Red tape
     * Course wiki
-    * Homework
-        * Dreamteam
     * Time commitment
     * Grades
     * Policies
