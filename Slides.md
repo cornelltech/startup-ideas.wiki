@@ -1,7 +1,7 @@
 ## Class 1
 
 * [Greg](https://docs.google.com/presentation/d/1TzxXWmV3sDssm4lDs9cKowSrK4BCW8nkOM5VHqmo71U/edit?usp=sharing)
-* [Rei]()
+* [Rei](https://drive.google.com/file/d/0B8A3nLBoqrpBLTN1NkEwajhJTGM/view?usp=sharing)
 
 ## Class 2
 
