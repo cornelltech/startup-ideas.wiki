@@ -27,7 +27,7 @@ All homework assigned in a given class is due at noon on the Wednesday before th
       * [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea), Nat Turner
       * [How to Debate Part 1](http://tilde.club/%7Egoldman/index.html#10-14-14), [Part 2](http://tilde.club/%7Egoldman/index.html#10-15-14), and [Part 3](http://tilde.club/%7Egoldman/index.html#10-16-14), Jason Goldman
       * [Law of Simplicity](http://lawsofsimplicity.com/), John Maeda (reading chapter summaries would suffice; reading the entire book during the semester is highly encouraged)
-      * *The Design of Everyday Things*, Chapter 1: Psychology of Everyday Things (~30 pages)
+      * *The Design of Everyday Things*, Chapter 1: Psychology of Everyday Things
 
 * Section Homework
    * Greg
@@ -56,7 +56,7 @@ All homework assigned in a given class is due at noon on the Wednesday before th
       * [Systematic inventive thinking](https://en.wikipedia.org/wiki/Systematic_inventive_thinking), Wikipedia
       * [Wary Of The "Next Warby"](http://techcrunch.com/2015/11/16/wary-of-the-next-warby/#.l50kvt:OeHw), Micah Rosenbloom
       * [The No. 1 Predictor Of Career Success According To Network Science](http://www.forbes.com/sites/michaelsimmons/2015/01/15/this-is-the-1-predictor-of-career-success-according-to-network-science/), Michael Simmons
-      * *The Tipping Point*, Chapter 1: Three Rules of Epidemics (~15 pages)
+      * *The Tipping Point*, Chapter 1: Three Rules of Epidemics
 
 * Section Homework
    * Greg
@@ -82,7 +82,7 @@ All homework assigned in a given class is due at noon on the Wednesday before th
       * [Interview with Maurice Sendak, Part 1](http://www.cc.com/video-clips/gzi3ec/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--1) and [Part 2](http://www.cc.com/video-clips/2uwi0i/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--2), The Colbert Report (video)
       * [20 Years Ago, Steve Jobs Demonstrated the Perfect Way to Respond to an Insult](https://www.inc.com/justin-bariso/20-years-ago-steve-jobs-demonstrated-the-perfect-w.html), Inc. (video)
       * [Why We Should Stop Grading Students on a Curve](http://www.nytimes.com/2016/09/11/opinion/sunday/why-we-should-stop-grading-students-on-a-curve.html?_r=0), New York Times
-      * *The Design of Everyday Things*, Chapter 5: To Err is Human (~35 pages)
+      * *The Design of Everyday Things*, Chapter 5: Human Error? No, Bad Design
 
 * Section Homework
    * Greg
@@ -107,7 +107,7 @@ All homework assigned in a given class is due at noon on the Wednesday before th
       * [What did Billion Dollar Companies Look Like at the Series A?, ](https://medium.com/@todfrancis/what-did-billion-dollar-companies-look-like-at-the-series-a-e53ea8043a85), Tod Francis
       * [The Perfect Co-founder Checklist](https://medium.com/next-to-launch/the-perfect-cofounder-checklist-7e9a3c8d611c), Claire McGregor
       * [First Round 10 Year Project](http://10years.firstround.com/?utm_medium=email&utm_source=cb_daily&utm_campaign=email), First Round Capital
-      * *The Tipping Point*, Chapter 3: The Stickiness Factor (~40 pages)
+      * *The Tipping Point*, Chapter 3: The Stickiness Factor
 
 * Section Homework
    * Greg
@@ -130,7 +130,7 @@ All homework assigned in a given class is due at noon on the Wednesday before th
       * [Market Size Hypothesis](http://ultralightstartups.com/wp-content/uploads/2012/04/Steve-Blank-Market-Sizing.pdf), Steve Blank
       * [How to Size a Market Opportunity — Fast](http://www.slideshare.net/OpenViewVenturePartners/how-to-size-a-market-opportunity-fast), OpenView Venture Partners
       * [How to estimate market size: Business and marketing planning for startups](http://www.marsdd.com/mars-library/how-to-estimate-market-size-business-and-marketing-planning-for-startups/), MaRS
-      * *The Design of Everyday Things*, Chapter 3: Knowledge in the Head and in the World (~25 pages)
+      * *The Design of Everyday Things*, Chapter 3: Knowledge in the Head and in the World
 
 * Section Homework
    * Greg
@@ -153,7 +153,7 @@ All homework assigned in a given class is due at noon on the Wednesday before th
       * [Startup Genome Report: A new framework for understanding why startups succeed](https://s3.amazonaws.com/startupcompass-public/StartupGenomeReport1_Why_Startups_Succeed_v2.pdf), Startup Genome Project
       * [Odeo Releases Twttr](http://techcrunch.com/2006/07/15/is-twttr-interesting/), Michael Arrington
       * [Dear Fred](http://avc.com/2016/07/dear-fred/), Fred Wilson
-      * *The Tipping Point*, Conclusion (~7 pages)
+      * *The Tipping Point*, Conclusion
 
 * Section Homework
    * Greg
