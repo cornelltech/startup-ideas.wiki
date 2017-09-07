@@ -9,7 +9,7 @@ All homework assigned in a given class is due at noon on the Wednesday before th
 
 * Individual Homework
    * Buy required books:
-      * [The Design of Everyday Things](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654/), Don Norman
+      * [The Design of Everyday Things, Revised and Expanded Edition 2013](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654/), Don Norman
       * [The Tipping Point](https://www.amazon.com/Tipping-Point-Little-Things-Difference/dp/0316346624/), Malcolm Gladwell
    * Accept email invite to Unicornucopia (that you will receive shortly after the first class)
    * Add any ideas you already have to Unicornucopia, including any ideas from the class exercise—let’s do this!
