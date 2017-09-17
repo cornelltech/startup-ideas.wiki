@@ -14,6 +14,8 @@ Your exact grade is calculated as follows:
      |A    |50         |10|
      |B    |30         |5|
      |C    |10         |0|
+
+I should not be able to edit this page.  Security flaw???
      |D    |5          |0|
      |F    |0          |0|
 
