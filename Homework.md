@@ -96,10 +96,14 @@ All homework assigned in a given class is due at noon on the Wednesday before th
 ## Class 4
 
 * Team Homework
-   * TBD
+   * Get together with your assigned Dreamteam team. As a team, review which digital products (apps, applications, devices, etc.) you all use most often. For three of these products, use the #featureinsearchofaproduct method to add to Unicornucopia at least as many ideas as your team size. Tag the ideas with #dreamteam and #featureinsearchofaproduct, and include all members of the team as contributors to the idea.
 
 * Individual Homework
-   * TBD
+   * Add any compelling ideas you created during the in-class exercise to Unicornucopia, tagging the ideas with #gimmick, #incremental, #superior, and #disruptive as appropriate
+   * Use #technologyinsearchofaproblem to add at least one idea to Unicornucopia. Tag the ideas with #technologyinsearchofaproblem. Refer to this [list of contemporary technologies](https://github.com/cornelltech/startup-ideas/wiki/Technologies) for help.
+   * Twist at least two Inklings in Unicornucopia, tagging the ideas as appropriate.
+   * For one of your own ideas in Unicornucopia that you feel is #incremental, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on how to make your idea #disruptive by @mentioning them in a comment on your idea in Unicornucopia. If you are @mentioned by a classmate to provide feedback, do so!
+   * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
    * Readings
       * [Technology and The Evolution of Storytelling](https://medium.com/art-science/technology-and-the-evolution-of-storytelling-d641d4a27116), John Lasseter
       * [Every startup needs a story](https://medium.com/@ryanglasgow/every-startup-needs-a-story-3e224d9c6cd9), Ryan Glasgow
