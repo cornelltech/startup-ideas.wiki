@@ -33,7 +33,7 @@
         * #rememberwhen
 * Critiquing and improving startup ideas
     * This class: bigness
-        * #potential ([product/market map](https://github.com/cornelltech/startup-ideas/blob/master/maps/Evaluating%20startup%20potential%20map.pdf)—new version coming soon!)
+        * #potential ([product potential radar graph](https://github.com/cornelltech/startup-ideas/blob/master/graphs/Product%20potential%20radar%20graph.pdf)
         * #bigger
         * #whatif
     * How to critique
