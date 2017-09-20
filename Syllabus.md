@@ -35,11 +35,11 @@
     * This class: bigness
         * #potential ([product potential radar graph](https://github.com/cornelltech/startup-ideas/blob/master/graphs/Product%20potential%20radar%20graph.pdf))
         * #bigger
-        * #whatif
     * How to critique
         * Threat vs embrace
         * #angel
         * #devil
+        * #whatif
 * Exercise: #angel and #devil critique
 
 ## Class 3
