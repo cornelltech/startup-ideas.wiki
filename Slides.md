@@ -5,7 +5,7 @@
 
 ## Class 2
 
-* Greg
+* [Greg](https://docs.google.com/presentation/d/1GPVRgr9KZtVRfLTTwm9de7qiTxy5I8lYSX30Q9LW2HM/edit?usp=sharing)
 * Rei
 
 ## Class 3
