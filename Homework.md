@@ -2,6 +2,8 @@ For a given class, there are three types of homework: team homework (completed a
 
 All homework assigned in a given class is due at noon on the Wednesday before that class.
 
+You can find subtitled versions of several of the video-based homeworks [here](https://cornell.app.box.com/s/d2f1foivn93bevangj1essit6d8kt3d0).
+
 ## Class 1
 
 * Team Homework
