@@ -77,7 +77,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * Add any compelling ideas you created while playing #vcbait to Unicornucopia, tagging the ideas with #vcbait
    * Choose any #method covered in Class 3 and add at least one idea to Unicornucopia that improves an existing product. Tag the ideas with the #method.
    * Review and update your superpowers in the Superpowers Survey
-   * For one of your own ideas in Unicornucopia that you feel has big #potential, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on your idea by @mentioning them in a comment on your idea in Unicornucopia. If you are @mentioned by a classmate to provide feedback, do so!
+   * For one of your own ideas in Unicornucopia that you feel has big #potential, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on your idea by @mentioning them in a comment on your idea in Unicornucopia and explaining why their superpower is relevant. If you are @mentioned by a classmate to provide feedback, do so!
    * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
    * Readings
       * [Interview with Vint Cerf, Part 1](http://www.cc.com/video-clips/08a2dg/the-colbert-report-vint-cerf-pt--1) and [Part 2](http://www.cc.com/video-clips/x9hnxr/the-colbert-report-vint-cerf-pt--2), The Colbert Report (video)
