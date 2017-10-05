@@ -93,7 +93,9 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [Underdog](https://open.spotify.com/track/2VHALpy5ewC9SAZS6n1hqm), Sly & The Family Stone, *A Whole New Thing*, 1967. (song) *"I know how it feels when you know you're real"* ([lyrics](https://genius.com/Sly-and-the-family-stone-underdog-lyrics))
    * Rei
       * [Using design to make ideas new](https://www.youtube.com/watch?v=tWmJcR-x_hc), Milton Glaser (video)
+      * [Fall in love with technology through great design](https://www.youtube.com/watch?v=GBysGatB9-s), John Maeda (video)
       * [How not to pitch a billionaire](https://gimletmedia.com/episode/1-how-not-to-pitch-a-billionaire/), Alex Blumberg (podcast)
+
 
 ## Class 4
 
