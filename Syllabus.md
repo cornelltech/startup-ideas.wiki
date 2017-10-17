@@ -84,9 +84,9 @@
     * How to attract complementary teammates
     * Review of team formation and startup idea rules for Startup Studio
 * Types of startups
-    * Growth
-    * Value
-    * Purpose
+    * #growth
+    * #value
+    * #purpose
 * Exercise: teaming
 
 ## Class 6
