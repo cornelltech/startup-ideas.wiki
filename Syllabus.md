@@ -83,6 +83,10 @@
     * What investors are looking for in great teams and founders
     * How to attract complementary teammates
     * Review of team formation and startup idea rules for Startup Studio
+* Types of startups
+    * Growth
+    * Value
+    * Purpose
 * Exercise: teaming
 
 ## Class 6
