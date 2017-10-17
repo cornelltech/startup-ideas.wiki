@@ -63,4 +63,5 @@ For the following ideation methods, you can use these questions to help provoke 
 ### \#technologyinsearchofaproblem
 
 1. What is a cutting edge technology you are learning about in class?
+1. What is uniquely interesting or effective about a given technology?
 1. Consider how any of these [technologies](https://github.com/cornelltech/startup-ideas/wiki/Technologies) could be applied to any answers from any other questions.
