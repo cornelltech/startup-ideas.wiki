@@ -119,6 +119,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Section Homework
    * Greg
+      * [Love Lockdown](https://open.spotify.com/track/1kxeWHF9PrCVZHvVskv8lg), Kanye West, *808s and Heartbreakk*, 2008. (song) Note that this not a funk song and is not on the Funkpreneurship playlist; rather, pay attention to the use of [autotune](https://en.wikipedia.org/wiki/Auto-Tune) in this song ([lyrics](https://genius.com/Kanye-west-love-lockdown-lyrics))
       * [I Like The Way You Werk It](https://open.spotify.com/track/0OQYL4aBhl4KtGxVgOA12d), Information Society, *Synthesizer*, 2007. (song) *"I, I, I like the way you werk it / and I, I, I like the way you move / You drive me crazy when you do the robot / and I, (I,) I, (I,) I like the way you groove"* ([lyrics](https://genius.com/Information-society-i-like-the-way-you-werk-it-lyrics))
       * [More Bounce To The Ounce](https://open.spotify.com/track/1LiwqqaafXkNQuWGW3HeId), Zapp, *Zapp*, 1980. (song) *"More bounce / More bounce / More bounce / Much more bounce"* ([lyrics](https://genius.com/Zapp-more-bounce-to-the-ounce-lyrics))
    * Rei
