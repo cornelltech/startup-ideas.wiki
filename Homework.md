@@ -141,6 +141,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [Market Size Hypothesis](http://ultralightstartups.com/wp-content/uploads/2012/04/Steve-Blank-Market-Sizing.pdf), Steve Blank
       * [How to Size a Market Opportunity — Fast](http://www.slideshare.net/OpenViewVenturePartners/how-to-size-a-market-opportunity-fast), OpenView Venture Partners
       * [How to estimate market size: Business and marketing planning for startups](http://www.marsdd.com/mars-library/how-to-estimate-market-size-business-and-marketing-planning-for-startups/), MaRS
+      * [Demitri Martin on bathrooms](https://www.youtube.com/watch?v=GkfQ8wEgW6A) (*listen from 2:55 to 4:35*), Demitri Martin
       * *The Design of Everyday Things*, Chapter 3: Knowledge in the Head and in the World
 
 * Section Homework
