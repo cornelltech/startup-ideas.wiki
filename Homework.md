@@ -124,8 +124,9 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [I Like The Way You Werk It](https://open.spotify.com/track/0OQYL4aBhl4KtGxVgOA12d), Information Society, *Synthesizer*, 2007. (song) *"I, I, I like the way you werk it / and I, I, I like the way you move / You drive me crazy when you do the robot / and I, (I,) I, (I,) I like the way you groove"* ([lyrics](https://genius.com/Information-society-i-like-the-way-you-werk-it-lyrics))
       * [More Bounce To The Ounce](https://open.spotify.com/track/1LiwqqaafXkNQuWGW3HeId), Zapp, *Zapp*, 1980. (song) *"More bounce / More bounce / More bounce / Much more bounce"* ([lyrics](https://genius.com/Zapp-more-bounce-to-the-ounce-lyrics))
    * Rei
-      * [Start with why](https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action), Simon Sinek (video)
+      * [Art of reduction](https://www.youtube.com/watch?v=eM4TW9rknF8), Marcelo Serpa (video)
       * [Follow your passion is bad advice](https://www.youtube.com/watch?v=IIMu1PGbG-0), Cal Newport (video)
+      * [Start with why](https://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action), Simon Sinek (video)
 
 ## Class 5
 
@@ -148,7 +149,6 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [Groove In In The Heart](https://open.spotify.com/track/2He3NOyqtLNE3RQPpeDdSb), Deee-Lite, *World Clique*, 1990. (song) *"Playing Pied Piper / Follow what's true / Baby just sing about the groove (sing it)"* ([lyrics](https://genius.com/Deee-lite-groove-is-in-the-heart-lyrics))
       * Download and scrutinize Pedro Bell's [cover art for Funkadelic's Standing on the Verge of Gettin’ It On](https://github.com/cornelltech/startup-ideas/blob/master/images/Standing%20on%20the%20Verge%20of%20Gettin’%20It%20On.jpg)
    * Rei
-      * [Art of reduction](https://www.youtube.com/watch?v=eM4TW9rknF8), Marcelo Serpa (video)
       * [Startups are a risky business](https://gimletmedia.com/episode/4-startups-are-a-risky-business/), Alex Blumberg (podcast)
 
 ## Class 6
