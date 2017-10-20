@@ -16,7 +16,7 @@
 ## Class 4
 
 * [Greg](https://docs.google.com/presentation/d/11k3lvc39NK7UbG74PJbsNEdNotzcl0TyrmET3VH4wqU/edit?usp=sharing)
-* [Rei]
+* [Rei](https://drive.google.com/file/d/0B8A3nLBoqrpBVmlGR1YwcUkzcjQ/view?usp=sharing)
 
 ## Class 5
 
