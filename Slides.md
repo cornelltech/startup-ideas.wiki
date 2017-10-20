@@ -11,7 +11,7 @@
 ## Class 3
 
 * [Greg](https://docs.google.com/presentation/d/1eV802U0YQn-HQR7dYeJq4_ZCZXY-2yEN_JKjV5wc5-I/edit?usp=sharing)
-* [Rei]
+* [Greg](https://docs.google.com/presentation/d/1eV802U0YQn-HQR7dYeJq4_ZCZXY-2yEN_JKjV5wc5-I/edit?usp=sharing)
 
 ## Class 4
 
