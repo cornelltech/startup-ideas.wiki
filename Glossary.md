@@ -32,7 +32,7 @@ This is a glossary of all tags that appear in the syllabus.
 1. **#makeithappen**: What is the quickest way to get started on executing this idea?
 1. **#marketsize**: What is the total addressable market for this idea?
 1. **#potential**: How big is this idea in terms of users, usage, and value?
-1. **#superior**: The idea is significantly better than what exists today and could take a large market share
+1. **#radical**: The idea is significantly better than what exists today and could take a large market share
 1. **#whatif**: What if we changed or considered this for this idea?
 1. **#whynot**: Why not try to make something that you think is stupid or impossible? 
 1. **#whynow**: Why is now the best time to execute on this idea?
