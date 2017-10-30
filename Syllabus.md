@@ -60,10 +60,10 @@
         * #technologyinsearchofaproblem
         * #featureinsearchofaproduct
 * Critiquing and improving startup ideas
-    * This week: novelty ([innovation/market map](https://github.com/cornelltech/startup-ideas/blob/master/maps/Imagining%20disruptive%20startups%20map.pdf)—new version coming soon!)
+    * This week: novelty
        * #gimmick
        * #incremental
-       * #superior
+       * #radical
        * #disruptive
        * #isitpossible
 * Exercise: #disruptive critique
