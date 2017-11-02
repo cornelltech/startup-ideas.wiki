@@ -20,7 +20,7 @@
 
 ## Class 5
 
-* Greg
+* [Greg](https://docs.google.com/presentation/d/18AF5UfyLGvHm0EnClZSYa6ZhzgGjrULc_Qj8gLhMFM0/edit?usp=sharing)
 * Rei
 * Aaron
 
