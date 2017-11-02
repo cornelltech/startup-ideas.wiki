@@ -42,6 +42,6 @@ This is a glossary of all tags that appear in the syllabus.
 
 ### Startup paths
 
-1. **#growth**: fast-growing startups that aspire to generate substantial user adoption and significant revenue scale
+1. **#growth**: fast-growing startups with large capital requirements typically funded by VCs that aspire to generate substantial user adoption and significant revenue scale
 1. **#value**: steadily-growing startups that demonstrate a clear path to positive cash flows in a short time frame
-1. **#purpose**: mission-driven startups that reach sustainability via charitable donations, grants, or investments
+1. **#purpose**: mission-driven startups with high social and/or environmental impact that reach sustainability via charitable donations, grants, or investments
