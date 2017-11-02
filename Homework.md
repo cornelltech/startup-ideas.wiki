@@ -152,6 +152,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * Download and scrutinize Pedro Bell's [cover art for Funkadelic's Standing on the Verge of Gettin’ It On](https://github.com/cornelltech/startup-ideas/blob/master/images/Standing%20on%20the%20Verge%20of%20Gettin’%20It%20On.jpg)
    * Rei
       * [Startups are a risky business](https://gimletmedia.com/episode/4-startups-are-a-risky-business/), Alex Blumberg (podcast)
+      * [Happiness by Design](https://www.youtube.com/watch?v=eZp-H9g_jeY), Stefan Sagmeister (video)
 
 ## Class 6
 
@@ -174,7 +175,6 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [Everything Is On The One](https://open.spotify.com/track/22a5c33kjzCBeV1c3024xH), Parliament, *Clones of Dr Funkenstein*, 1974. (song) *"Everything is on the one today y'all, now get to that"* ([lyrics](https://genius.com/Parliament-everything-is-on-the-one-lyrics))
    * Rei
       * [How to name your business](https://gimletmedia.com/episode/5-how-to-name-your-company/), Alex Blumberg (podcast)
-      * [Happiness by Design](https://www.youtube.com/watch?v=eZp-H9g_jeY), Stefan Sagmeister (video)
 
 ## Class 7
 
