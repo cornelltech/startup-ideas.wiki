@@ -3,7 +3,6 @@ This is a glossary of all tags that appear in the syllabus.
 ### Ideation methods
 
 1. **#antifragile**: An idea that acknowledges what historically has stayed the same (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#antifragile) for help)
-1. **#dreamteam**: An idea created by a team assigned via Dreamteam
 1. **#expertise**: An idea that leverages your domain expertise in a technology, market, etc. (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#expertise) for help)
 1. **#featureinsearchofaproduct**: An idea that turns a feature of an existing product into its own product (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#featureinsearchofaproduct) for help)
 1. **#friction**: An idea that reduces the friction of an existing product or process (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#friction) for help)
@@ -14,7 +13,6 @@ This is a glossary of all tags that appear in the syllabus.
 1. **#rememberwhen**: An idea that predicts the adjacent probable or possible future
 1. **#remove**: An idea that removes one or more features from an existing product
 1. **#replace**: An idea that replaces one or more features of an existing product
-1. **#vcbait**: An idea while playing VC Bait
 1. **#technologyinsearchofaproblem**: An idea that leverages a new technology whose application is unknown or uncertain (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#technologyinsearchofaproblem) for help)
 1. **#youneedthis**: An idea based on insights gained from doing user research (see the #ineedthis [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#ineedthis) for help)
 
@@ -36,3 +34,8 @@ This is a glossary of all tags that appear in the syllabus.
 1. **#whatif**: What if we changed or considered this for this idea?
 1. **#whynot**: Why not try to make something that you think is stupid or impossible? 
 1. **#whynow**: Why is now the best time to execute on this idea?
+
+### Other tags
+
+1. **#dreamteam**: An idea created by a team assigned via Dreamteam
+1. **#vcbait**: An idea while playing VC Bait
