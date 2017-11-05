@@ -139,7 +139,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * Readings
       * [Calculating Market Size](http://thatcherbell.com/calculating-market-size/), Thatcher Bell
       * [Addressable Market: Making The Estimate](http://mpd.me/addressable-m-1/), Mark Davis
-      * [Market Size Hypothesis](http://ultralightstartups.com/wp-content/uploads/2012/04/Steve-Blank-Market-Sizing.pdf), Steve Blank
+      * [Market Size Hypothesis](https://static1.squarespace.com/static/51f6e405e4b08b0bde0fa146/t/52c5d787e4b0e8cd7198c165/1388697479918/Steve-Blank-Market-Sizing%282%29.pdf), Steve Blank
       * [How to Size a Market Opportunity — Fast](http://www.slideshare.net/OpenViewVenturePartners/how-to-size-a-market-opportunity-fast), OpenView Venture Partners
       * [How to estimate market size: Business and marketing planning for startups](http://www.marsdd.com/mars-library/how-to-estimate-market-size-business-and-marketing-planning-for-startups/), MaRS
       * [Demitri Martin on bathrooms](https://www.youtube.com/watch?v=GkfQ8wEgW6A) (*listen from 2:55 to 4:35*), Demitri Martin
