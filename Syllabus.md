@@ -91,11 +91,10 @@
 
 ## Class 6
 
-* Market sizing
 * Critiquing and improving startup ideas
     * This week: sizing
         * #marketsize
-* Exercise: #marketsize critique
+* Exercise: market sizing
 
 ## Class 7
 
