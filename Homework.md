@@ -157,10 +157,10 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 6
 
 * Team Homework
-   * TBD
+   * In whatever team or teams you choose, earn Badges for your ideas in Unicornucopia as they are announced over the next few weeks. By the next class, at least one of your ideas must be a Thing, i.e., at least one of your ideas must earn all of the Badges. We encourage you to work with your “teamination” teams from the last class to earn at least some of the Badges, but it is entirely up to you this week to collaborate with any multiple combinations of your peers you want. Tallyho!
 
 * Individual Homework
-   * TBD
+   * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
    * Readings
       * [Does Your Startup Give You Goose Bumps?](https://medium.com/@beninjlm/does-your-startup-give-you-goose-bumps-2f049f28bb0), Ben Wiener
       * [Storytelling for Startups: ‘What do you guys do?’](https://medium.com/firm-narrative/storytelling-for-startups-what-do-you-guys-do-646786e89267), Andy Raskin
