@@ -21,7 +21,7 @@
 ## Class 5
 
 * [Greg](https://docs.google.com/presentation/d/18AF5UfyLGvHm0EnClZSYa6ZhzgGjrULc_Qj8gLhMFM0/edit?usp=sharing)
-* Rei
+* [Rei](https://drive.google.com/file/d/1JlvTOvqBhymZHOyhXU9BY2KtV42suEFn/view?usp=sharing)
 * [Aaron](https://docs.google.com/presentation/d/1VQtj6Da3wQYwgg5iasAdNHdkBdiXS1q-2hokx8iSncw/edit#slide=id.p3)
 
 ## Class 6
