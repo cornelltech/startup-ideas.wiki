@@ -176,6 +176,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [George Clinton: Ultimate Liberator of Constipated Notions](https://github.com/cornelltech/startup-ideas/blob/master/images/George%20Clinton%20Ultimate%20Liberator%20of%20Constipated%20Notions.pdf), W. A. Brower, *Downbeat*, April 5, 1979, p16–18,44.
    * Rei
       * [How to name your business](https://gimletmedia.com/episode/5-how-to-name-your-company/), Alex Blumberg (podcast)
+      * [What makes great ideas?](https://www.youtube.com/watch?v=WXwT-gJhwG8), John Hegartey (video)
 
 ## Class 7
 
@@ -190,4 +191,3 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [Body And Soul](https://open.spotify.com/track/43q9SYFiYHMNgUDNzxm3WI), William Onyeabor, *Who Is William Onyeabor?*, 1980. (song) *"When I play my kind of music / I’m playing for your body and soul"* ([lyrics](https://genius.com/William-onyeabor-body-and-soul-lyrics)) (BONUS track for the course!)
       * Follow the [Funkpreneurship playlist](https://open.spotify.com/user/gregspass/playlist/5OnhMT9MyVzrALK1pkzP3j)—keep it funky!
    * Rei
-      * [What makes great ideas?](https://www.youtube.com/watch?v=WXwT-gJhwG8), John Hegartey (video)
