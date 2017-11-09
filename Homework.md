@@ -149,7 +149,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * Greg
       * [Can’t Get Enough Of Myself](https://open.spotify.com/track/5RuKwWwNwA2URfO4btAKwZ), Santigold, *99 Cents*, 2016. (song) *"Living my life in a fantasy / Living my life in my vanity"* ([lyrics](https://genius.com/Santigold-cant-get-enough-of-myself-lyrics))
       * [Groove Is In The Heart](https://open.spotify.com/track/2He3NOyqtLNE3RQPpeDdSb), Deee-Lite, *World Clique*, 1990. (song) *"Playing Pied Piper / Follow what's true / Baby just sing about the groove (sing it)"* ([lyrics](https://genius.com/Deee-lite-groove-is-in-the-heart-lyrics))
-      * Download and scrutinize Pedro Bell's [cover art for Funkadelic's Standing on the Verge of Gettin’ It On](https://github.com/cornelltech/startup-ideas/blob/master/images/Standing%20on%20the%20Verge%20of%20Gettin’%20It%20On.jpg)
+      * Download and scrutinize Pedro Bell's [cover art for Funkadelic's Standing on the Verge of Gettin’ It On](https://github.com/cornelltech/startup-ideas/blob/master/images/Standing%20on%20the%20Verge%20of%20Gettin’%20It%20On.jpg), 1974
    * Rei
       * [Startups are a risky business](https://gimletmedia.com/episode/4-startups-are-a-risky-business/), Alex Blumberg (podcast)
       * [Happiness by Design](https://www.youtube.com/watch?v=eZp-H9g_jeY), Stefan Sagmeister (video)
