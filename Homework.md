@@ -173,6 +173,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * Greg
       * [Everybody Knows](https://open.spotify.com/track/6KqJw7Ao4aO1sf4vQrKKuE), Men Without Hats, *Love In The Age Of War*, 2012. (song) *"All I want is the future / And all it drinks is the truth"* ([lyrics](https://genius.com/Men-without-hats-everybody-knows-lyrics))
       * [Everything Is On The One](https://open.spotify.com/track/22a5c33kjzCBeV1c3024xH), Parliament, *Clones of Dr Funkenstein*, 1974. (song) *"Everything is on the one today y'all, now get to that"* ([lyrics](https://genius.com/Parliament-everything-is-on-the-one-lyrics))
+      * [George Clinton: Ultimate Liberator of Constipated Notions](https://github.com/cornelltech/startup-ideas/blob/master/images/George%20Clinton%20Ultimate%20Liberator%20of%20Constipated%20Notions.pdf), W. A. Brower, *Downbeat*, April 5, 1979, p16–18,44.
    * Rei
       * [How to name your business](https://gimletmedia.com/episode/5-how-to-name-your-company/), Alex Blumberg (podcast)
 
