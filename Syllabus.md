@@ -104,5 +104,6 @@
         * #earlyadopters
         * #executionrisk
         * #makeithappen
+* Course survey
 * Exercise: TBD
 * Outro
