@@ -181,10 +181,10 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 7
 
 * Team Homework
-   * TBD
+   * None!
 
 * Individual Homework
-   * TBD
+   * None!
 
 * Section Homework
    * Greg
