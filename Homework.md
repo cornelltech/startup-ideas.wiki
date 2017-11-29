@@ -191,3 +191,6 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [Body And Soul](https://open.spotify.com/track/43q9SYFiYHMNgUDNzxm3WI), William Onyeabor, *Who Is William Onyeabor?*, 1980. (song) *"When I play my kind of music / I’m playing for your body and soul"* ([lyrics](https://genius.com/William-onyeabor-body-and-soul-lyrics)) (BONUS track for the course!)
       * Follow the [Funkpreneurship playlist](https://open.spotify.com/user/gregspass/playlist/5OnhMT9MyVzrALK1pkzP3j)—keep it funky!
    * Rei
+      * [Design is Future](https://www.youtube.com/watch?v=zodT9bCdIiI)
+      * [Design in Tech](https://designintechreport.wordpress.com/), John Maeda ([slides])
+
