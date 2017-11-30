@@ -184,7 +184,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * None!
 
 * Individual Homework
-   * None!
+   * Complete the course survey that has been emailed to you
 
 * Section Homework
    * Greg
@@ -194,5 +194,4 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [Why You're Over-Thinking Your UI/UX](https://www.youtube.com/watch?v=Is2O666qDPs), Rohan Puri (video)
       * [Design in Tech](https://designintechreport.wordpress.com/), John Maeda (slides)
       * [Decisions and Desire](https://hbr.org/2006/01/decisions-and-desire), Gardiner Morse (article)
-
 
