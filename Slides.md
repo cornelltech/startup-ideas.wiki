@@ -33,4 +33,5 @@
 ## Class 7
 
 * [Greg](https://docs.google.com/presentation/d/1NaXe9gyUBUosKgCV37_YzsEEwkPEGy3kVboJnQhWH1E/edit?usp=sharing)
-* Rei
+* [Rei] (https://drive.google.com/file/d/1B2ksU6QyQupBXjSF0dyBW-aUouBYzvo5/view?usp=sharing)
+
