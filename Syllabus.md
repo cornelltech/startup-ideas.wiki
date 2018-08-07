@@ -25,7 +25,7 @@
 
 ## Class 2
 
-* Ideation
+* Where ideas come from
     * This class: speculative markets
         * #expertise
         * #modernity
