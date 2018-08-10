@@ -1,7 +1,7 @@
 In order to earn an A in Startup Ideas, you must:
 
-* Add at least 50 startup ideas to Unicornucopia
-* Receive at least 10 thanks for comments made in Unicornucopia on the startup ideas of other students
+* Add at least 100 startup ideas to Unicornucopia
+* Receive at least 40 thanks for comments made in Unicornucopia on the startup ideas of other students
 * Complete all 6 critical thinking quizzes
 
 Your exact grade is calculated as follows:
