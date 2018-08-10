@@ -10,11 +10,10 @@ Your exact grade is calculated as follows:
 
      |Grade|Min # Ideas|Min # Thanks|
      |-----|-----------|------------|
-     |A+   |100        |20|
-     |A    |50         |10|
-     |B    |30         |5|
-     |C    |10         |0|
-     |D    |5          |0|
+     |A    |100        |40|
+     |B    |50         |20|
+     |C    |30         |10|
+     |D    |10         |3|
      |F    |0          |0|
 
 * Your base grade is adjusted by completion of critical thinking quizzes:
