@@ -1,6 +1,6 @@
 Each student in this course is expected to abide by the [Cornell University Code of Academic Integrity](https://theuniversityfaculty.cornell.edu/academic-integrity/).
 
-As a studio-based course, all [Cornell Tech Studio Policies](https://github.com/cornelltech/studio/wiki/Studio-Policies) also apply, with the following additional specifics:
+As a studio-based course, all [Cornell Tech Studio Policies](https://github.com/cornelltech/studio/wiki/Studio-Policies) also apply, with the following specifics:
 
 * **Attendance**. Your attendance in this course is counted through completion of in-class quizzes. See [[Grading]] for more information.
 
