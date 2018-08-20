@@ -17,6 +17,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * Add any ideas you already have to Unicornucopia, including any ideas from the class exercise—let’s do this!
    * Choose any #method covered in Class 1, and add as many ideas as you can to Unicornucopia. Tag the ideas with the #method.
    * Complete the Superpowers Survey you receive in email
+   * Come to the next class with an idea you like and be prepared to present and discuss it
    * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
    * Readings
       * [Where do ideas come from?](https://www.youtube.com/watch?v=Fxr-7O1Bfxg), David Lynch (video)
@@ -103,6 +104,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Individual Homework
    * Using whatever information you know or have about your classmates (e.g., their superpowers via the Superpowers Spreadsheet), choose two other classmates who you believe, together with you, would create an ideal founding team for a startup. Send an email addressed to both of the two classmates, using the subject line "[teamination] let’s get together, Person 1 and Person 2”, CCing the class email list (both sections), explaining what you believe each of them adds to the team, what you yourself add to the team, and why you three are an ideal founding team. Since this is an individual exercise, it is possible that some students may be chosen multiple times—that’s OK!
+   * Come to the next class with an idea you like and be prepared to present and discuss it
    * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
    * Readings
       * [Technology and The Evolution of Storytelling](https://medium.com/art-science/technology-and-the-evolution-of-storytelling-d641d4a27116), John Lasseter
@@ -135,6 +137,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * Twist at least two Inklings in Unicornucopia, tagging the ideas as appropriate.
    * For three ideas in Unicornucopia that you have previously Unicorned (use search to see ideas you've Unicorned), add a comment about the disruptive potential of the idea (#gimmick, #incremental, #radical, or #disruptive).
    * For one of your own ideas in Unicornucopia that you feel is #incremental, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on how to make your idea more #radical or #disruptive by @mentioning them in a comment on your idea in Unicornucopia. If you are @mentioned by a classmate to provide feedback, do so!
+   * Come to the next class with an idea you like and be prepared to present and discuss it
    * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
    * Readings
       * [Calculating Market Size](http://thatcherbell.com/calculating-market-size/), Thatcher Bell
@@ -160,6 +163,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * In whatever team or teams you choose, earn Badges for your ideas in Unicornucopia as they are announced over the next few weeks. By the next class, at least one of your ideas must be a Thing, i.e., at least one of your ideas must earn all of the Badges. We encourage you to work with your “teamination” teams from the last class to earn at least some of the Badges, but it is entirely up to you this week to collaborate with any multiple combinations of your peers you want. Tallyho!
 
 * Individual Homework
+   * Come to the next class with your favorite idea (the one you are considering working on in Studio next semester) and be prepared to present and discuss it
    * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
    * Readings
       * [Does Your Startup Give You Goose Bumps?](https://medium.com/@beninjlm/does-your-startup-give-you-goose-bumps-2f049f28bb0), Ben Wiener
@@ -194,4 +198,3 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [Why You're Over-Thinking Your UI/UX](https://www.youtube.com/watch?v=Is2O666qDPs), Rohan Puri (video)
       * [Design in Tech](https://designintechreport.wordpress.com/), John Maeda (slides)
       * [Decisions and Desire](https://hbr.org/2006/01/decisions-and-desire), Gardiner Morse (article)
-
