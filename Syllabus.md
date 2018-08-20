@@ -25,6 +25,8 @@
 
 ## Class 2
 
+* Critical thinking exercise
+* Idea highlights
 * Where ideas come from
     * This class: speculative markets
         * #expertise
@@ -44,6 +46,8 @@
 
 ## Class 3
 
+* Critical thinking exercise
+* Idea highlights
 * Where ideas come from
     * This class: existing products
         * #remove
@@ -55,6 +59,8 @@
 
 ## Class 4
 
+* Critical thinking exercise
+* Idea highlights
 * Critiquing and improving startup ideas
     * Reasons why startups fail, among others
         * Bad market
@@ -76,6 +82,8 @@
 
 ## Class 5
 
+* Critical thinking exercise
+* Idea highlights
 * Where ideas come from
     * This class: speculative products 
         * #technologyinsearchofaproblem
@@ -91,6 +99,8 @@
 
 ## Class 6
 
+* Critical thinking exercise
+* Idea highlights
 * Critiquing and improving startup ideas
     * This week: sizing
         * #marketsize
@@ -98,6 +108,8 @@
 
 ## Class 7
 
+* Critical thinking exercise
+* Idea highlights
 * Critiquing and improving startup ideas
     * This week: risk
         * #whynot
