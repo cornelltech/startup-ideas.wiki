@@ -96,18 +96,13 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [Fall in love with technology through great design](https://www.youtube.com/watch?v=GBysGatB9-s), John Maeda (video)
       * [How not to pitch a billionaire](https://gimletmedia.com/episode/1-how-not-to-pitch-a-billionaire/), Alex Blumberg (podcast)
 
-
 ## Class 4
 
 * Team Homework
-   * Get together with your assigned Dreamteam team. As a team, review which digital products (apps, applications, devices, etc.) you all use most often. For three of these products, use the #featureinsearchofaproduct method to add to Unicornucopia at least as many ideas as your team size. Tag the ideas with #dreamteam and #featureinsearchofaproduct, and include all members of the team as contributors to the idea.
+  * TBD
 
 * Individual Homework
-   * Add any compelling ideas you created during the in-class exercise to Unicornucopia, tagging the ideas with #gimmick, #incremental, #superior, and #disruptive as appropriate
-   * Use #technologyinsearchofaproblem to add at least one idea to Unicornucopia. Tag the ideas with #technologyinsearchofaproblem. Refer to this [list of contemporary technologies](https://github.com/cornelltech/startup-ideas/wiki/Technologies) for help.
-   * Twist at least two Inklings in Unicornucopia, tagging the ideas as appropriate.
-   * For three ideas in Unicornucopia that you have previously Unicorned (use search to see ideas you've Unicorned), add a comment about the disruptive potential of the idea (#gimmick, #incremental, #radical, or #disruptive).
-   * For one of your own ideas in Unicornucopia that you feel is #incremental, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on how to make your idea more #radical or #disruptive by @mentioning them in a comment on your idea in Unicornucopia. If you are @mentioned by a classmate to provide feedback, do so!
+   * Using whatever information you know or have about your classmates (e.g., their superpowers via the Superpowers Spreadsheet), choose two other classmates who you believe, together with you, would create an ideal founding team for a startup. Send an email addressed to both of the two classmates, using the subject line "[teamination] let’s get together, Person 1 and Person 2”, CCing the class email list (both sections), explaining what you believe each of them adds to the team, what you yourself add to the team, and why you three are an ideal founding team. Since this is an individual exercise, it is possible that some students may be chosen multiple times—that’s OK!
    * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
    * Readings
       * [Technology and The Evolution of Storytelling](https://medium.com/art-science/technology-and-the-evolution-of-storytelling-d641d4a27116), John Lasseter
@@ -131,10 +126,15 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 5
 
 * Team Homework
+   * Get together with your assigned Dreamteam team. As a team, review which digital products (apps, applications, devices, etc.) you all use most often. For three of these products, use the #featureinsearchofaproduct method to add to Unicornucopia at least as many ideas as your team size. Tag the ideas with #dreamteam and #featureinsearchofaproduct, and include all members of the team as contributors to the idea.
    * Get together with one other person with whom you ideate well for an idea sprint! Add at least 25 ideas to Unicornucopia, using all 13 ideation methods at least once each, and #growth, #value, and #purpose at least once each. Tag the ideas with #dreamteam, the #method (if any), and both of you as contributors to the idea. Here are the thirteen methods: #antifragile, #expertise, #featureinsearchofaproduct, #friction, #ineedthis, #modernity, #redefine, #relate, #rememberwhen, #remove, #replace, #technologyinsearchofaproblem, #youneedthis. Remember you can refer to the [[Glossay]] for help with methods.
 
 * Individual Homework
-   * Using whatever information you know or have about your classmates (e.g., their superpowers via the Superpowers Spreadsheet), choose two other classmates who you believe, together with you, would create an ideal founding team for a startup. Send an email addressed to both of the two classmates, using the subject line "[teamination] let’s get together, Person 1 and Person 2”, CCing the class email list (both sections), explaining what you believe each of them adds to the team, what you yourself add to the team, and why you three are an ideal founding team. Since this is an individual exercise, it is possible that some students may be chosen multiple times—that’s OK!
+   * Add any compelling ideas you created during the in-class exercise to Unicornucopia, tagging the ideas with #gimmick, #incremental, #superior, and #disruptive as appropriate
+   * Use #technologyinsearchofaproblem to add at least one idea to Unicornucopia. Tag the ideas with #technologyinsearchofaproblem. Refer to this [list of contemporary technologies](https://github.com/cornelltech/startup-ideas/wiki/Technologies) for help.
+   * Twist at least two Inklings in Unicornucopia, tagging the ideas as appropriate.
+   * For three ideas in Unicornucopia that you have previously Unicorned (use search to see ideas you've Unicorned), add a comment about the disruptive potential of the idea (#gimmick, #incremental, #radical, or #disruptive).
+   * For one of your own ideas in Unicornucopia that you feel is #incremental, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on how to make your idea more #radical or #disruptive by @mentioning them in a comment on your idea in Unicornucopia. If you are @mentioned by a classmate to provide feedback, do so!
    * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
    * Readings
       * [Calculating Market Size](http://thatcherbell.com/calculating-market-size/), Thatcher Bell
