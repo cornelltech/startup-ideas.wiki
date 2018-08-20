@@ -55,6 +55,24 @@
 
 ## Class 4
 
+* Critiquing and improving startup ideas
+    * Reasons why startups fail, among others
+        * Bad market
+        * Wrong product
+        * Bad product
+        * Bad timing
+    * This week: timing
+       * #whynow
+* How to pull together a great team
+    * Attributes of well-composed and highly-competitive teams
+    * What investors are looking for in great teams and founders
+    * How to attract complementary teammates
+    * Review of team formation and startup idea rules for Startup Studio
+* Types of startups
+    * #growth
+    * #value
+    * #purpose
+* Exercise: teaming
 
 ## Class 5
 
