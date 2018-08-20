@@ -15,14 +15,14 @@
 
 ## Class 4
 
-* [Greg](https://docs.google.com/presentation/d/11k3lvc39NK7UbG74PJbsNEdNotzcl0TyrmET3VH4wqU/edit?usp=sharing)
-* [Rei](https://drive.google.com/file/d/0B8A3nLBoqrpBYnQ4eWNuU1V4aDA/view?usp=sharing)
-
-## Class 5
-
 * [Greg](https://docs.google.com/presentation/d/18AF5UfyLGvHm0EnClZSYa6ZhzgGjrULc_Qj8gLhMFM0/edit?usp=sharing)
 * [Rei](https://drive.google.com/file/d/1JlvTOvqBhymZHOyhXU9BY2KtV42suEFn/view?usp=sharing)
 * [Aaron](https://docs.google.com/presentation/d/1VQtj6Da3wQYwgg5iasAdNHdkBdiXS1q-2hokx8iSncw/edit#slide=id.p3)
+
+## Class 5
+
+* [Greg](https://docs.google.com/presentation/d/11k3lvc39NK7UbG74PJbsNEdNotzcl0TyrmET3VH4wqU/edit?usp=sharing)
+* [Rei](https://drive.google.com/file/d/0B8A3nLBoqrpBYnQ4eWNuU1V4aDA/view?usp=sharing)
 
 ## Class 6
 
