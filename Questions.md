@@ -1,29 +1,5 @@
 For the following ideation methods, you can use these questions to help provoke startup ideas.
 
-### \#antifragile
-
-1. What is an old technology that's been around a long time? How can it be made more invisible?
-1. What is an old technology that's been around a long time? How can it be made more human?
-1. What is an old technology that's been around a long time? How can it be made more natural?
-
-### \#expertise
-
-1. The people who know you the best would say you are a master of what?
-1. What do you know that few people know or understand?
-1. What is something you understand about some area that a common enthusiast does not?
-1. What is the biggest challenge facing your area of expertise? How would you address it with unlimited resources? How can you implement that solution with limited resources?
-1. What was changing rapidly in your last place of employment?
-1. In what part of your life are you an early adopter?
-1. Is there some aspect of the future that you can predict particularly well?
-1. What is your secret sauce?
-1. What hobbies influence your professional life?
-1. What is your most unique ability?
-
-### \#featureinsearchofaproduct
-
-1. What are the best features of the apps or applications that you use the most? What would it means for each of those features to be a standalone product?
-1. List the most utilized features on your phone's, tablet's, or desktop's operating system. What would it means for each of those features to be a standalone product?
-
 ### \#ineedthis
 
 1. What was the most time consuming or arduous task you completed last week?
@@ -47,15 +23,38 @@ For the following ideation methods, you can use these questions to help provoke 
 1. What motivates you more than anything else?
 1. Complete the following sentence. The most joyful time in my life was _________; I wish I could repeat the experience over and over again.
 
-### \#modernity
+### \#mything
+
+1. The people who know you the best would say you are a master of what?
+1. What do you know that few people know or understand?
+1. What is something you understand about some area that a common enthusiast does not?
+1. What is the biggest challenge facing your area of expertise? How would you address it with unlimited resources? How can you implement that solution with limited resources?
+1. What was changing rapidly in your last place of employment?
+1. In what part of your life are you an early adopter?
+1. Is there some aspect of the future that you can predict particularly well?
+1. What is your secret sauce?
+1. What hobbies influence your professional life?
+1. What is your most unique ability?
+
+### \#whatsnew
 
 1. What is the latest meme?
 1. What are the most popular apps in the app store right now?
 1. What new user experience of an app or application confuses you?
 1. What behavior surprises you about your younger generation?
 
+### \#sameold
+
+1. What is an old technology that's been around a long time? How can it be made more invisible?
+1. What is an old technology that's been around a long time? How can it be made more human?
+1. What is an old technology that's been around a long time? How can it be made more natural?
+
 ### \#technologyinsearchofaproblem
 
 1. What is a cutting edge technology you are learning about in class?
 1. What is uniquely interesting or effective about a given technology?
 1. Consider how any of these [technologies](https://github.com/cornelltech/startup-ideas/wiki/Technologies) could be applied to any answers from any other questions.
+### \#featureinsearchofaproduct
+
+1. What are the best features of the apps or applications that you use the most? What would it means for each of those features to be a standalone product?
+1. List the most utilized features on your phone's, tablet's, or desktop's operating system. What would it means for each of those features to be a standalone product?
