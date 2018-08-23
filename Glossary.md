@@ -5,7 +5,6 @@ This is a glossary of all tags that appear in the syllabus.
 1. **#antifragile**: An idea that acknowledges what historically has stayed the same (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#antifragile) for help)
 1. **#expertise**: An idea that leverages your domain expertise in a technology, market, etc. (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#expertise) for help)
 1. **#featureinsearchofaproduct**: An idea that turns a feature of an existing product into its own product (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#featureinsearchofaproduct) for help)
-1. **#friction**: An idea that reduces the friction of an existing product or process (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#friction) for help)
 1. **#ineedthis**: An idea that you need in your own life (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#ineedthis) for help)
 1. **#modernity**: An idea based on your understanding of contemporary culture (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#modernity) for help)
 1. **#redefine**: An idea that redefines the use of one or more features of an existing product
