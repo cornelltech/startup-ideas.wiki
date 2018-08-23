@@ -28,9 +28,9 @@
 * Idea highlights
 * Where ideas come from
     * This class: speculative markets
-        * #expertise
-        * #modernity
-        * #antifragile
+        * #mything
+        * #whatsnew
+        * #sameold
 * Critiquing and improving startup ideas
     * This class: bigness
         * #potential ([product potential radar graph](https://github.com/cornelltech/startup-ideas/blob/master/graphs/Product%20potential%20radar%20graph.pdf))
