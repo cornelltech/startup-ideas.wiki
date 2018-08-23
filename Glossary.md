@@ -2,11 +2,11 @@ This is a glossary of all tags that appear in the syllabus.
 
 ### Ideation methods
 
-1. **#antifragile**: An idea that acknowledges what historically has stayed the same (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#antifragile) for help)
-1. **#expertise**: An idea that leverages your domain expertise in a technology, market, etc. (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#expertise) for help)
+1. **#sameold**: An idea that acknowledges what historically has stayed the same (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#sameold) for help)
+1. **#mything**: An idea that leverages your domain expertise in a technology, market, hobby, etc. (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#mything) for help)
 1. **#featureinsearchofaproduct**: An idea that turns a feature of an existing product into its own product (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#featureinsearchofaproduct) for help)
 1. **#ineedthis**: An idea that you need in your own life (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#ineedthis) for help)
-1. **#modernity**: An idea based on your understanding of contemporary culture (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#modernity) for help)
+1. **#whatsnew**: An idea based on your understanding of contemporary culture (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#whatsnew) for help)
 1. **#redefine**: An idea that redefines the use of one or more features of an existing product
 1. **#relate**: An idea that arbitrarily relates two features of an existing product
 1. **#rememberwhen**: An idea that predicts the adjacent probable or possible future
