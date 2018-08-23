@@ -14,6 +14,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [The Design of Everyday Things, Revised and Expanded Edition 2013](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654/), Don Norman
       * [The Tipping Point](https://www.amazon.com/Tipping-Point-Little-Things-Difference/dp/0316346624/), Malcolm Gladwell
    * Accept email invite to Unicornucopia (that you will receive shortly after the first class)
+   * Read the [Uni Best Practices](https://github.com/cornelltech/startup-ideas/wiki/Uni-Best-Practices) for this course
    * Add any ideas you already have to Unicornucopia, including any ideas from the class exercise—let’s do this!
    * Choose any #method covered in Class 1, and add as many ideas as you can to Unicornucopia. Tag the ideas with the #method.
    * Complete the Superpowers Survey you receive in email
