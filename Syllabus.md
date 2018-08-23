@@ -31,7 +31,6 @@
         * #expertise
         * #modernity
         * #antifragile
-        * #rememberwhen
 * Critiquing and improving startup ideas
     * This class: bigness
         * #potential ([product potential radar graph](https://github.com/cornelltech/startup-ideas/blob/master/graphs/Product%20potential%20radar%20graph.pdf))
@@ -87,6 +86,7 @@
     * This class: speculative products 
         * #technologyinsearchofaproblem
         * #featureinsearchofaproduct
+        * #rememberwhen
 * Critiquing and improving startup ideas
     * This week: novelty
        * #gimmick
