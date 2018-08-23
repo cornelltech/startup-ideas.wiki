@@ -133,7 +133,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Individual Homework
    * Add any compelling ideas you created during the in-class exercise to Unicornucopia, tagging the ideas with #gimmick, #incremental, #superior, and #disruptive as appropriate
-   * Use #technologyinsearchofaproblem to add at least one idea to Unicornucopia. Tag the ideas with #technologyinsearchofaproblem. Refer to this [list of contemporary technologies](https://github.com/cornelltech/startup-ideas/wiki/Technologies) for help.
+   * Based on a Question from a faculty member, use #technologyinsearchofaproblem to add at least one idea to Unicornucopia. Tag the ideas with #technologyinsearchofaproblem.
    * Twist at least two Inklings in Unicornucopia, tagging the ideas as appropriate.
    * For three ideas in Unicornucopia that you have previously Unicorned (use search to see ideas you've Unicorned), add a comment about the disruptive potential of the idea (#gimmick, #incremental, #radical, or #disruptive).
    * For one of your own ideas in Unicornucopia that you feel is #incremental, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on how to make your idea more #radical or #disruptive by @mentioning them in a comment on your idea in Unicornucopia. If you are @mentioned by a classmate to provide feedback, do so!
