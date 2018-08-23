@@ -13,7 +13,7 @@ This is a glossary of all tags that appear in the syllabus.
 1. **#remove**: An idea that removes one or more features from an existing product
 1. **#replace**: An idea that replaces one or more features of an existing product
 1. **#technologyinsearchofaproblem**: An idea that leverages a new technology whose application is unknown or uncertain (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#technologyinsearchofaproblem) for help)
-1. **#youneedthis**: An idea based on insights gained from doing user research (see the #ineedthis [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#ineedthis) for help)
+1. **#youneedthis**: An idea based on insights gained from doing user research (see the #ineedthis [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#ineedthis) and replace "I" with "you")
 
 ### Critique methods
 
