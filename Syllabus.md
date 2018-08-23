@@ -13,8 +13,7 @@
     * This class: existing markets
         * #ineedthis
         * #youneedthis
-        * #friction
-* Exercise: #friction ideation
+* Exercise: #ineedthis ideation
 * Critical thinking
     * Quizzes
 * Red tape
