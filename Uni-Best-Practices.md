@@ -1,6 +1,6 @@
 * When you use a specific #method for a new Idea, always tag the Idea with the #method.
 
-* When you use a specific #method for a new Idea, always "show your work" by explaining in a Genesis Follow-up how you actually used the #method to produce the idea. For example, if you use the #remove method, explain what existing product you are used as the base case and what feature you removed.
+* When you use a specific #method for a new Idea, always explain in a Show Your Work Follow-up how you actually used the #method to produce the idea. For example, if you use the #remove method, explain what existing product you used as the base case and what feature you removed.
 
 * If you would like feedback on an Idea from a specific peer or faculty member, you should ask them in a Comment on the Idea using their @name so that they receive a notification.
 
