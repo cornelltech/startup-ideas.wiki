@@ -1,25 +1,25 @@
-For a given class, there are three types of homework: team homework (completed as a team), individual homework (completed by yourself), and section homework (completed by yourself). Note that while all sections of the course have the same team and individual homework, section homework is different for each section.
+There are three types of homework: team homework (completed as a team), individual homework (completed by yourself), and section homework (completed by yourself). Note that while all sections of the course have the same team and individual homework, section homework is different for each section.
 
-All homework assigned in a given class is due at noon on the Wednesday before that class.
+All homework assigned in a given class is due at noon on the Wednesday before the next class.
 
 You can find subtitled versions of several of the video-based homeworks [here](https://cornell.app.box.com/s/d2f1foivn93bevangj1essit6d8kt3d0).
 
 ## Class 1
 
 * Team Homework
-   * Get together with your assigned Dreamteam team. Using #ineedthis and #youneedthis, work together with your team to add to Unicornucopia at least as many ideas as your team size. Tag the ideas with #dreamteam and #ineedthis/#youneedthis, and include all members of the team as contributors to the idea.
+   * Get together with your assigned Dreamteam team. For the Class 1 Question in Uni, work together with your team to add to Uni at least as many ideas as your team size using #ineedthis and #youneedthis. Tag your ideas with #dreamteam and #ineedthis or #youneedthis, and include all members of the team as contributors to the idea.
 
 * Individual Homework
    * Buy required books:
       * [The Design of Everyday Things, Revised and Expanded Edition 2013](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654/), Don Norman
       * [The Tipping Point](https://www.amazon.com/Tipping-Point-Little-Things-Difference/dp/0316346624/), Malcolm Gladwell
-   * Accept email invite to Unicornucopia (that you will receive shortly after the first class)
+   * Accept email invite to Uni [that you will receive shortly after the first class]
    * Read the [Uni Best Practices](https://github.com/cornelltech/startup-ideas/wiki/Uni-Best-Practices) for this course
-   * Add any ideas you already have to Unicornucopia, including any ideas from the class exercise—let’s do this!
-   * Choose any #method covered in Class 1, and add as many ideas as you can to Unicornucopia. Tag the ideas with the #method.
+   * Add any ideas you already have to Uni, including any ideas from the class exercise—let’s do this! Tag your ideas with the #method if applicable.
+   * Choose any #method covered in Class 1, and add as many ideas as you can to Uni. Tag the ideas with the #method.
    * Complete the Superpowers Survey you receive in email
    * Come to the next class with an idea you like and be prepared to present and discuss it
-   * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
+   * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other's ideas in Uni
    * Readings
       * [Where do ideas come from?](https://www.youtube.com/watch?v=Fxr-7O1Bfxg), David Lynch (video)
       * [Where do you get your ideas from?](https://www.youtube.com/watch?v=-C48jAkVlI0), Neil Gaiman (video)
@@ -46,12 +46,12 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 2
 
 * Team Homework
-   * Get together with your assigned Dreamteam team. Using #rememberwhen, work together with your team to add to Unicornucopia at least as many ideas as your team size. Tag the ideas with #dreamteam and #rememberwhen, and include all members of the team as contributors to the idea. Next, for each of the new #rememberwhen ideas, ask #whatif as team to Twist it into a new idea in Unicornucopia.
+   * Get together with your assigned Dreamteam team. For the Class 2 Question in Uni, work together with your team to add to Uni at least as many ideas as your team size using #rememberwhen. Tag the ideas with #dreamteam and #rememberwhen, and include all members of the team as contributors to the idea. Next, for each of the new #rememberwhen ideas, as a team complete the What If Follow-up (#whatif), and if this sparks additional new ideas add them to Uni.
 
 * Individual Homework
-   * Choose any #method covered in Class 2, and add as many ideas as you can to Unicornucopia. Tag the ideas with the #method.
-   * For at least five ideas in Unicornucopia that are not your own, comment on the #potential of the idea and suggest a way to make the idea #bigger
-   * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
+   * Choose any #method covered in Class 2, and add as many ideas as you can to Uni. Tag the ideas with the #method.
+   * For at least five ideas in Uni that are not your own, complete the Potential and Bigger Follow-ups to assess the current #potential of the idea and how to make the idea #bigger
+   * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
    * Readings
       * [The Promise of Entrepreneurship as a Field of Research](http://www.unife.it/economia/lm.economia/insegnamenti/politiche-dellinnovazione/materiale-didattico/aa-2013-2014/aa-2012-2013/articoli/shane%20venkataraman%202000.pdf), Scott Shane and S. Venkataraman
       * [What Is Creativity? Cultural Icons on What Ideation Is and How It Works](http://www.brainpickings.org/index.php/2013/09/06/what-is-creativity/), Maria Popova
@@ -73,14 +73,14 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 3
 
 * Team Homework
-   * Get together with your assigned Dreamteam team. For a calendaring application of your choice, use all of #remove, #replace, #redefine, and #relate to add to Unicornucopia at least as many ideas as your team size. Tag the ideas with #dreamteam and #remove, #replace, #redefine, or #relate, and include all members of the team as contributors to the idea. Next, for each of the new ideas, assign #angel and #devil roles to each team member, and comment on each of the new ideas in Unicornucopia.
+   * Get together with your assigned Dreamteam team. For the Class 3 Question in Uni, and for a calendaring application of your choice, use all of #remove, #replace, #redefine, and #relate to add to Uni at least as many ideas as your team size. Tag the ideas with #dreamteam and #remove, #replace, #redefine, or #relate, and include all members of the team as contributors to the idea. Next, for each of the new ideas, assign #angel and #devil roles to each team member, and complete the Angel and Devil Follow-ups.
 
 * Individual Homework
-   * Add any compelling ideas you created while playing #vcbait to Unicornucopia, tagging the ideas with #vcbait
-   * Choose any #method covered in Class 3 and add at least one idea to Unicornucopia that improves an existing product. Tag the ideas with the #method.
+   * Add any compelling ideas you created while playing #vcbait to Uni, tagging the ideas with #vcbait
+   * Choose any #method covered in Class 3 and add at least one idea to Uni that improves an existing product. Tag the ideas with the #method.
    * Review and update your superpowers in the Superpowers Survey
-   * For one of your own ideas in Unicornucopia that you feel has big #potential, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on your idea by @mentioning them in a comment on your idea in Unicornucopia and explaining why their superpower is relevant. If you are @mentioned by a classmate to provide feedback, do so!
-   * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
+   * For one of your own ideas in Uni that you feel has big #potential, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on your idea by @mentioning them in a comment on your idea in Uni and explaining why their superpower is relevant. If you are @mentioned by a classmate to provide feedback, do so by commenting and/or completing a Follow-up.
+   * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
    * Readings
       * [Interview with Vint Cerf, Part 1](http://www.cc.com/video-clips/08a2dg/the-colbert-report-vint-cerf-pt--1) and [Part 2](http://www.cc.com/video-clips/x9hnxr/the-colbert-report-vint-cerf-pt--2), The Colbert Report (video)
       * [Interview with Maurice Sendak, Part 1](http://www.cc.com/video-clips/gzi3ec/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--1) and [Part 2](http://www.cc.com/video-clips/2uwi0i/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--2), The Colbert Report (video)
@@ -106,7 +106,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 * Individual Homework
    * Using whatever information you know or have about your classmates (e.g., their superpowers via the Superpowers Spreadsheet), choose two other classmates who you believe, together with you, would create an ideal founding team for a startup. Send an email addressed to both of the two classmates, using the subject line "[teamination] let’s get together, Person 1 and Person 2”, CCing the class email list (both sections), explaining what you believe each of them adds to the team, what you yourself add to the team, and why you three are an ideal founding team. Since this is an individual exercise, it is possible that some students may be chosen multiple times—that’s OK!
    * Come to the next class with an idea you like and be prepared to present and discuss it
-   * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
+   * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
    * Readings
       * [Technology and The Evolution of Storytelling](https://medium.com/art-science/technology-and-the-evolution-of-storytelling-d641d4a27116), John Lasseter
       * [Every startup needs a story](https://medium.com/@ryanglasgow/every-startup-needs-a-story-3e224d9c6cd9), Ryan Glasgow
@@ -129,17 +129,16 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 5
 
 * Team Homework
-   * Get together with your assigned Dreamteam team. As a team, review which digital products (apps, applications, devices, etc.) you all use most often. For three of these products, use the #featureinsearchofaproduct method to add to Unicornucopia at least as many ideas as your team size. Tag the ideas with #dreamteam and #featureinsearchofaproduct, and include all members of the team as contributors to the idea.
-   * Get together with one other person with whom you ideate well for an idea sprint! Add at least 25 ideas to Unicornucopia, using all 13 ideation methods at least once each, and #growth, #value, and #purpose at least once each. Tag the ideas with #dreamteam, the #method (if any), and both of you as contributors to the idea. Here are the thirteen methods: #sameold, #mything, #featureinsearchofaproduct, #ineedthis, #whatsnew, #redefine, #relate, #rememberwhen, #remove, #replace, #technologyinsearchofaproblem, #youneedthis. Remember you can refer to the [[Glossay]] for help with methods.
+   * Get together with your assigned Dreamteam team. For the Class 5 Question in Uni, review as a team which digital products (apps, applications, devices, etc.) you all use most often. For three of these products, use the #featureinsearchofaproduct method to add to Uni at least as many ideas as your team size. Tag the ideas with #dreamteam and #featureinsearchofaproduct, and include all members of the team as contributors to the idea.
+   * Get together with one other person with whom you ideate well for an idea sprint! Add at least 25 ideas to Uni, using all 12 ideation methods at least once each, and #growth, #value, and #purpose at least once each. Tag the ideas with #dreamteam, the #method (if any), and both of you as contributors to the idea. Here are the 12 methods: #sameold, #mything, #featureinsearchofaproduct, #ineedthis, #whatsnew, #redefine, #relate, #rememberwhen, #remove, #replace, #technologyinsearchofaproblem, #youneedthis. Remember you can refer to the [[Glossay]] for help with methods.
 
 * Individual Homework
-   * Add any compelling ideas you created during the in-class exercise to Unicornucopia, tagging the ideas with #gimmick, #incremental, #superior, and #disruptive as appropriate
-   * Based on a Question from a #faculty member, use #technologyinsearchofaproblem to add at least one idea to Unicornucopia. Tag the ideas with #technologyinsearchofaproblem.
-   * Twist at least two Inklings in Unicornucopia, tagging the ideas as appropriate.
-   * For three ideas in Unicornucopia that you have previously Unicorned (use search to see ideas you've Unicorned), add a comment about the disruptive potential of the idea (#gimmick, #incremental, #radical, or #disruptive).
-   * For one of your own ideas in Unicornucopia that you feel is #incremental, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on how to make your idea more #radical or #disruptive by @mentioning them in a comment on your idea in Unicornucopia. If you are @mentioned by a classmate to provide feedback, do so!
+   * Add any compelling ideas you created during the in-class exercise to Uni, tagging the ideas with #gimmick, #incremental, #superior, and #disruptive as appropriate
+   * Based on a Question from a #faculty member, use #technologyinsearchofaproblem to add at least one idea to Uni. Tag the ideas with #technologyinsearchofaproblem.
+   * For three ideas in Uni that you have previously buzzed, complete the Disruptive Follow-up to comment on disruptive potential of the idea (#gimmick, #incremental, #radical, or #disruptive).
+   * For one of your own ideas in Uni that you feel is #incremental, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on how to make your idea more #radical or #disruptive by @mentioning them in a comment on your idea in Uni. If you are @mentioned by a classmate to provide feedback, do so by commenting and/or completing a Follow-up.
    * Come to the next class with an idea you like and be prepared to present and discuss it
-   * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
+   * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
    * Readings
       * [Calculating Market Size](http://thatcherbell.com/calculating-market-size/), Thatcher Bell
       * [Addressable Market: Making The Estimate](http://mpd.me/addressable-m-1/), Mark Davis
@@ -161,11 +160,11 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 6
 
 * Team Homework
-   * In whatever team or teams you choose, earn Badges for your ideas in Unicornucopia as they are announced over the next few weeks. By the next class, at least one of your ideas must be a Thing, i.e., at least one of your ideas must earn all of the Badges. We encourage you to work with your “teamination” teams from the last class to earn at least some of the Badges, but it is entirely up to you this week to collaborate with any multiple combinations of your peers you want. Tallyho!
+   * In whatever team or teams you choose, complete Follow-ups for your ideas in Uni as they are announced over the next few weeks. By the next class, at least one of your ideas must be complete, i.e., at least one of your ideas must have all of the Follow-ups. We encourage you to work with your “teamination” teams from the last class to complete at least some of the Follow-ups, but it is entirely up to you this week to collaborate with any multiple combinations of your peers you want. Tallyho!
 
 * Individual Homework
    * Come to the next class with your favorite idea (the one you are considering working on in Studio next semester) and be prepared to present and discuss it
-   * Throughout the semester, add any other new ideas you have to Unicornucopia, either individually or with others, and engage with other ideas in Unicornucopia
+   * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
    * Readings
       * [Does Your Startup Give You Goose Bumps?](https://medium.com/@beninjlm/does-your-startup-give-you-goose-bumps-2f049f28bb0), Ben Wiener
       * [Storytelling for Startups: ‘What do you guys do?’](https://medium.com/firm-narrative/storytelling-for-startups-what-do-you-guys-do-646786e89267), Andy Raskin
