@@ -114,6 +114,6 @@
         * #earlyadopters
         * #executionrisk
         * #makeithappen
-* Course survey
 * Exercise: Follow-up critique
+* Course survey
 * Outro
