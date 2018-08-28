@@ -56,6 +56,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [The Promise of Entrepreneurship as a Field of Research](http://www.unife.it/economia/lm.economia/insegnamenti/politiche-dellinnovazione/materiale-didattico/aa-2013-2014/aa-2012-2013/articoli/shane%20venkataraman%202000.pdf), Scott Shane and S. Venkataraman
       * [What Is Creativity? Cultural Icons on What Ideation Is and How It Works](http://www.brainpickings.org/index.php/2013/09/06/what-is-creativity/), Maria Popova
       * [A 5-Step Technique for Producing Ideas circa 1939](http://www.brainpickings.org/index.php/2012/05/04/a-technique-for-producing-ideas-young/), Maria Popova
+      * [The Future-Altering Technologies We Forgot to Invent](https://medium.com/the-polymath-project/gene-wolfe-a-science-fiction-legend-on-the-future-altering-technologies-we-forgot-to-invent-a3103572a352), Charles Chu
       * [Systematic Creativity: Four Templates for New Product Ideation, Innovation and Invention](http://www.creativedistraction.com/downloads/systematic-creativity-four-templates-for-new-product-ideation-innovation-and-invention/), Jonathan C. Hall
       * [Systematic inventive thinking](https://en.wikipedia.org/wiki/Systematic_inventive_thinking), Wikipedia
       * [Wary Of The "Next Warby"](http://techcrunch.com/2015/11/16/wary-of-the-next-warby/#.l50kvt:OeHw), Micah Rosenbloom
