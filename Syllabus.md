@@ -115,5 +115,5 @@
         * #executionrisk
         * #makeithappen
 * Course survey
-* Exercise: TBD
+* Exercise: Follow-up critique
 * Outro
