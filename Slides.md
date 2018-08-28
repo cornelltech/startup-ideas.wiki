@@ -1,6 +1,6 @@
 ## Class 1
 
-* [Greg](https://docs.google.com/presentation/d/1TzxXWmV3sDssm4lDs9cKowSrK4BCW8nkOM5VHqmo71U/edit?usp=sharing)
+* [Greg](https://drive.google.com/open?id=1ODjeQosJKijZ645xZuQ7K23IkeTHF33QinfWqOSgiAg)
 * [Rei](https://drive.google.com/file/d/0B8A3nLBoqrpBLTN1NkEwajhJTGM/view?usp=sharing)
 
 ## Class 2
@@ -34,5 +34,4 @@
 
 * [Greg](https://docs.google.com/presentation/d/1NaXe9gyUBUosKgCV37_YzsEEwkPEGy3kVboJnQhWH1E/edit?usp=sharing)
 * [Rei](https://drive.google.com/file/d/1B2ksU6QyQupBXjSF0dyBW-aUouBYzvo5/view?usp=sharing)
-
 
