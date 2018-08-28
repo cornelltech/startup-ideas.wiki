@@ -93,7 +93,7 @@
        * #radical
        * #disruptive
        * #isitpossible
-* Exercise: #disruptive critique
+* Exercise: #disruptive "new who" critique
 
 ## Class 6
 
