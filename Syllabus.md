@@ -102,7 +102,7 @@
 * Critiquing and improving startup ideas
     * This week: sizing
         * #marketsize
-* Exercise: market sizing
+* Exercise: #marketsize critique
 
 ## Class 7
 
