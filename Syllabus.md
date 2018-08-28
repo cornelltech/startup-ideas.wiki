@@ -6,8 +6,7 @@
     * Problems vs solutions
     * Idea narratives: why, what, wha?
     * Why "ideas are cheap", and why ideas aren’t cheap
-    * Unicornucopia, with demo by the Foundry
-    * Ideation and critique tags (see the [glossary](https://github.com/cornelltech/startup-ideas/wiki/Glossary))
+    * Uni and #tags (see the [glossary](https://github.com/cornelltech/startup-ideas/wiki/Glossary))
 * Where ideas come from
     * Product and markets, existing and speculative
     * This class: existing markets
