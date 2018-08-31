@@ -35,9 +35,9 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Section Homework
    * Greg
-      * Recommended reading: [Funk: The Music, The People, and The Rhythm of The One](https://www.amazon.com/Funk-Music-People-Rhythm-One/dp/0312134991/ref=sr_1_1?ie=UTF8&qid=1504640637&sr=8-1&keywords=Funk%3A+The+Music%2C+The+People%2C+and+The+Rhythm+of+The+One), Rickey Vincent, 1996. All the critical thinking quizzes quote and are provoked by this work
       * Here's the [Funkpreneurship playlist](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship) that contains all your listening homework for the semester; individual songs are assigned on a given week
       * Listen to [tracks 1–3](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-1) on the Funkpreneurship playlist
+      * All the critical thinking quizzes in this section are provoked by Rickey Vincent's book, [Funk: The Music, The People, and The Rhythm of The One](https://www.amazon.com/Funk-Music-People-Rhythm-One/dp/0312134991/ref=sr_1_1?ie=UTF8&qid=1504640637&sr=8-1&keywords=Funk%3A+The+Music%2C+The+People%2C+and+The+Rhythm+of+The+One), 1996. This is not required reading but I highly recommend it if or when you are starting to feel funky...
    * Rei
       * [We choose to go to the moon](https://www.youtube.com/watch?v=ouRbkBAOGEw), John F. Kennedy (video)
 
