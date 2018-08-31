@@ -1,4 +1,4 @@
-Here's the [Funkpreneurship playlist](https://open.spotify.com/user/gregspass/playlist/5OnhMT9MyVzrALK1pkzP3j) for your listening homework (and your listening pleasure).
+Here's the [Funkpreneurship Spotify playlist](https://open.spotify.com/user/gregspass/playlist/5OnhMT9MyVzrALK1pkzP3j) for your listening homework (and your listening pleasure).
 
 ## Class 1
 
