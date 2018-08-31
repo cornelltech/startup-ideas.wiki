@@ -37,7 +37,7 @@ Say I'm the underdog
 I say I'm the underdog
 9. [Underdog](https://open.spotify.com/track/2VHALpy5ewC9SAZS6n1hqm), Sly & The Family Stone, *A Whole New Thing*, 1967. ([lyrics](https://genius.com/Sly-and-the-family-stone-underdog-lyrics))
 
-## Class 4:
+## Class 4
 
 > It's not...yesterday...anymore
 10. [New Feeling](https://open.spotify.com/track/2pmytOddxLVaASHQqTH9LO), Talking Heads, *77*, 1977. ([lyrics](https://genius.com/Talking-heads-new-feeling-lyrics))
