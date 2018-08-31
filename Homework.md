@@ -184,7 +184,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Section Homework
    * Greg
-      * Listen to [track 19](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-7) on the Funkpreneurship playlist (BONUS track for the course!)
+      * Listen to [track 19](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-7-bonus-track) on the Funkpreneurship playlist (BONUS track for the course!)
       * Follow the [Funkpreneurship playlist](https://open.spotify.com/user/gregspass/playlist/5OnhMT9MyVzrALK1pkzP3j)—keep it funky!
    * Rei
       * [Why You're Over-Thinking Your UI/UX](https://www.youtube.com/watch?v=Is2O666qDPs), Rohan Puri (video)
