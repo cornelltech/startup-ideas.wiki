@@ -36,10 +36,8 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 * Section Homework
    * Greg
       * Recommended reading: [Funk: The Music, The People, and The Rhythm of The One](https://www.amazon.com/Funk-Music-People-Rhythm-One/dp/0312134991/ref=sr_1_1?ie=UTF8&qid=1504640637&sr=8-1&keywords=Funk%3A+The+Music%2C+The+People%2C+and+The+Rhythm+of+The+One), Rickey Vincent, 1996. All the critical thinking quizzes quote and are provoked by this work
-      * Here's the [Funkpreneurship playlist](https://open.spotify.com/user/gregspass/playlist/5OnhMT9MyVzrALK1pkzP3j) that contains all your listening homework for the semester; individual songs are assigned on a given week per below
-      * [I Feel All Right](https://open.spotify.com/track/75mG12dL70wp48R0wkLyGj), James Brown & The Famous Flames, *Live At The Apollo Vol II*, 1968. (song) *"And then we get together and do it together"* (no lyrics available)
-      * [Computer Age (Push The Button)](https://open.spotify.com/track/7GcmFkbj1BteH8tlkqRehS), Newcleus, *Jam On Revenge*, 1984. (song) *"Are we under their control, or are they under our control, or what?"* ([lyrics](https://genius.com/Newcleus-computer-age-lyrics))
-      * [Enter](https://open.spotify.com/track/2vFgSOHZqDy3jwIp6Gcxjv), Cybotron, *Enter*, 1983. (song) *"We are just dreams and space / Stranded in this funky place"* ([lyrics](https://genius.com/Cybotron-enter-lyrics))
+      * Here's the [Funkpreneurship playlist](https://open.spotify.com/user/gregspass/playlist/5OnhMT9MyVzrALK1pkzP3j) that contains all your listening homework for the semester; individual songs are assigned on a given week
+      * Listen to [tracks 1–3](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-1) on the Funkpreneurship playlist
    * Rei
       * [We choose to go to the moon](https://www.youtube.com/watch?v=ouRbkBAOGEw), John F. Kennedy (video)
 
@@ -65,9 +63,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Section Homework
    * Greg
-      * [Damn Right I Am Somebody](https://open.spotify.com/track/2kFgVGcgMylvBXTY0yDq1L), Fred Wesley & The J.B.'s, *Damn Right I Am Somebody*, 1974. (song) *"What do you say when I say are you somebody?"*
-      * [Binario](https://open.spotify.com/track/3Pmc1SNh6k7R5ipizxYrIH), Komeda, *What Makes It Go?*, 1998. (song) *"I'm human, so are you / I'm choosing / I’m losing"* ([lyrics](https://genius.com/Komeda-binario-lyrics))
-      * [Jam-Master Jay](https://open.spotify.com/track/7fjxc2JxSx51qrydS7jXTU), Run-D.M.C., *RUN-D.M.C.*, 1984. (song) *"He gets better cause he knows he has to / In '84 he'll be a little faster"* ([lyrics](https://genius.com/Run-dmc-jam-master-jay-lyrics))
+      * Listen to [tracks 4–6](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-2) on the Funkpreneurship playlist
    * Rei
       * [How to overcome 3 fears every creative faces](https://www.youtube.com/watch?v=dG-ZXiYtLy8), Christoph Niemann (video)
 
@@ -91,9 +87,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Section Homework
    * Greg
-      * [Renegades Of Funk](https://open.spotify.com/track/5EhxfnBrIfTkyqBBqw1xlA), Afrika Bambaataa & the Soulsonic Force, *Planet Rock: The Album, 1986. (song) *"Now renegades are people with their own philosophy / They change the course of history"* ([lyrics](https://genius.com/Afrika-bambaataa-and-soulsonic-force-renegades-of-funk-lyrics))
-      * [New Feeling](https://open.spotify.com/track/2pmytOddxLVaASHQqTH9LO), Talking Heads, *77*, 1977. (song) *"It's not...yesterday...anymore"* ([lyrics](https://genius.com/Talking-heads-new-feeling-lyrics))
-      * [Underdog](https://open.spotify.com/track/2VHALpy5ewC9SAZS6n1hqm), Sly & The Family Stone, *A Whole New Thing*, 1967. (song) *"I know how it feels when you know you're real"* ([lyrics](https://genius.com/Sly-and-the-family-stone-underdog-lyrics))
+      * Listen to [tracks 7–9](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-3) on the Funkpreneurship playlist
    * Rei
       * [Using design to make ideas new](https://www.youtube.com/watch?v=tWmJcR-x_hc), Milton Glaser (video)
       * [Fall in love with technology through great design](https://www.youtube.com/watch?v=GBysGatB9-s), John Maeda (video)
@@ -119,9 +113,8 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Section Homework
    * Greg
-      * [Love Lockdown](https://open.spotify.com/track/1kxeWHF9PrCVZHvVskv8lg), Kanye West, *808s and Heartbreakk*, 2008. (song) Note this not a funk song and is not on the Funkpreneurship playlist; rather, pay attention to the use of [autotune](https://en.wikipedia.org/wiki/Auto-Tune) in this song ([lyrics](https://genius.com/Kanye-west-love-lockdown-lyrics))
-      * [I Like The Way You Werk It](https://open.spotify.com/track/0OQYL4aBhl4KtGxVgOA12d), Information Society, *Synthesizer*, 2007. (song) *"I, I, I like the way you werk it / and I, I, I like the way you move / You drive me crazy when you do the robot / and I, (I,) I, (I,) I like the way you groove"* ([lyrics](https://genius.com/Information-society-i-like-the-way-you-werk-it-lyrics))
-      * [More Bounce To The Ounce](https://open.spotify.com/track/1LiwqqaafXkNQuWGW3HeId), Zapp, *Zapp*, 1980. (song) *"More bounce / More bounce / More bounce / Much more bounce"* ([lyrics](https://genius.com/Zapp-more-bounce-to-the-ounce-lyrics))
+      * Listen to [Love Lockdown](https://open.spotify.com/track/1kxeWHF9PrCVZHvVskv8lg), Kanye West, *808s and Heartbreakk*, 2008. (song) Note this not a funk song and is not on the Funkpreneurship playlist; rather, pay attention to the use of [autotune](https://en.wikipedia.org/wiki/Auto-Tune) in this song ([lyrics](https://genius.com/Kanye-west-love-lockdown-lyrics))
+      * Listen to [tracks 10–12](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-4) on the Funkpreneurship playlist   
    * Rei
       * [Art of reduction](https://www.youtube.com/watch?v=eM4TW9rknF8), Marcelo Serpa (video)
       * [Follow your passion is bad advice](https://www.youtube.com/watch?v=IIMu1PGbG-0), Cal Newport (video)
@@ -151,8 +144,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Section Homework
    * Greg
-      * [Can’t Get Enough Of Myself](https://open.spotify.com/track/5RuKwWwNwA2URfO4btAKwZ), Santigold, *99 Cents*, 2016. (song) *"Living my life in a fantasy / Living my life in my vanity"* ([lyrics](https://genius.com/Santigold-cant-get-enough-of-myself-lyrics))
-      * [Groove Is In The Heart](https://open.spotify.com/track/2He3NOyqtLNE3RQPpeDdSb), Deee-Lite, *World Clique*, 1990. (song) *"Playing Pied Piper / Follow what's true / Baby just sing about the groove (sing it)"* ([lyrics](https://genius.com/Deee-lite-groove-is-in-the-heart-lyrics))
+      * Listen to [tracks 13–15](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-5) on the Funkpreneurship playlist
       * Download and scrutinize Pedro Bell's [cover art for Funkadelic's Standing on the Verge of Gettin’ It On](https://github.com/cornelltech/startup-ideas/blob/master/images/Standing%20on%20the%20Verge%20of%20Gettin’%20It%20On.jpg), 1974
    * Rei
       * [Startups are a risky business](https://gimletmedia.com/episode/4-startups-are-a-risky-business/), Alex Blumberg (podcast)
@@ -176,9 +168,8 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Section Homework
    * Greg
-      * [Everybody Knows](https://open.spotify.com/track/6KqJw7Ao4aO1sf4vQrKKuE), Men Without Hats, *Love In The Age Of War*, 2012. (song) *"All I want is the future / And all it drinks is the truth"* ([lyrics](https://genius.com/Men-without-hats-everybody-knows-lyrics))
-      * [Everything Is On The One](https://open.spotify.com/track/22a5c33kjzCBeV1c3024xH), Parliament, *Clones of Dr Funkenstein*, 1974. (song) *"Everything is on the one today y'all, now get to that"* ([lyrics](https://genius.com/Parliament-everything-is-on-the-one-lyrics))
-      * [George Clinton: Ultimate Liberator of Constipated Notions](https://github.com/cornelltech/startup-ideas/blob/master/images/George%20Clinton%20Ultimate%20Liberator%20of%20Constipated%20Notions.pdf), W. A. Brower, *Downbeat*, April 5, 1979, p16–18,44.
+      * Listen to [tracks 16–18](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-6) on the Funkpreneurship playlist
+      * Read [George Clinton: Ultimate Liberator of Constipated Notions](https://github.com/cornelltech/startup-ideas/blob/master/images/George%20Clinton%20Ultimate%20Liberator%20of%20Constipated%20Notions.pdf), W. A. Brower, *Downbeat*, April 5, 1979, p16–18,44.
    * Rei
       * [How to name your business](https://gimletmedia.com/episode/5-how-to-name-your-company/), Alex Blumberg (podcast)
       * [What makes great ideas?](https://www.youtube.com/watch?v=WXwT-gJhwG8), John Hegartey (video)
@@ -193,7 +184,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Section Homework
    * Greg
-      * [Body And Soul](https://open.spotify.com/track/43q9SYFiYHMNgUDNzxm3WI), William Onyeabor, *Who Is William Onyeabor?*, 1980. (song) *"When I play my kind of music / I’m playing for your body and soul"* ([lyrics](https://genius.com/William-onyeabor-body-and-soul-lyrics)) (BONUS track for the course!)
+      * Listen to [track 19](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-7) on the Funkpreneurship playlist (BONUS track for the course!)
       * Follow the [Funkpreneurship playlist](https://open.spotify.com/user/gregspass/playlist/5OnhMT9MyVzrALK1pkzP3j)—keep it funky!
    * Rei
       * [Why You're Over-Thinking Your UI/UX](https://www.youtube.com/watch?v=Is2O666qDPs), Rohan Puri (video)
