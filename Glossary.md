@@ -1,6 +1,6 @@
-This is a glossary of all tags that appear in the syllabus.
+This is a glossary of all #tags and Follow-ups that appear in the syllabus.
 
-### Ideation methods
+### Ideation #tags
 
 1. **#sameold**: An idea that acknowledges what historically has stayed the same (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#sameold) for help)
 1. **#mything**: An idea that leverages your domain expertise in a technology, market, hobby, etc. (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#mything) for help)
@@ -15,32 +15,32 @@ This is a glossary of all tags that appear in the syllabus.
 1. **#technologyinsearchofaproblem**: An idea that leverages a new technology whose application is unknown or uncertain (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#technologyinsearchofaproblem) for help)
 1. **#youneedthis**: An idea based on insights gained from doing user research (see the #ineedthis [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#ineedthis) and replace "I" with "you")
 
-### Critique methods
-
-1. **#angel**: Here is what is great about this idea
-1. **#bigger**: How can this idea have more users, usage, or value?
-1. **#devil**: Here is what is NOT great about this idea
-1. **#disruptive**: This idea creates an entirely new market
-1. **#gimmick**: There's not much to this idea
-1. **#earlyadopters**: Who are the early adopters of this idea?
-1. **#executionrisk**: What are the risks to this idea being successful?
-1. **#incremental**: This idea is only incrementally better than what exists today and may take a small market share
-1. **#isitpossible**: Can this idea actually be executed?
-1. **#makeithappen**: What is the quickest way to get started on executing this idea?
-1. **#marketsize**: What is the total addressable market for this idea?
-1. **#potential**: How big is this idea in terms of users, usage, and value?
-1. **#radical**: The idea is significantly better than what exists today and could take a large market share
-1. **#whatif**: What if we changed or considered this for this idea?
-1. **#whynot**: Why not do it despite all the reasons not to, even if it seems stupid or impossible to many?
-1. **#whynow**: Why is now the best time to execute on this idea?
-
-### Other tags
-
-1. **#dreamteam**: An idea created by a team assigned via Dreamteam
-1. **#vcbait**: An idea while playing VC Bait
-
-### Startup paths
+### Startup path #tags
 
 1. **#growth**: fast-growing startups with large capital requirements typically funded by VCs that aspire to generate substantial user adoption and significant revenue scale
 1. **#value**: steadily-growing startups that demonstrate a clear path to positive cash flows in a short time frame
 1. **#purpose**: mission-driven startups with high social and/or environmental impact that reach sustainability via charitable donations, grants, or investments
+
+### Other #tags
+
+1. **#dreamteam**: An idea created by a team assigned via Dreamteam
+1. **#vcbait**: An idea while playing VC Bait
+
+### Critique Follow-ups
+
+1. **Angel**: What is great about this idea?
+1. **Bigger**: What is the potential of this idea in terms of users, usage, and value? How can this idea have more users, usage, or value?
+1. **Comparable**: Who are other competitors or players in this space?
+1. **Devil**: What is NOT great about this idea?
+1. **Disruptive**: Is this idea a gimmick, incremental, radical, or disruptive? How can this idea be more disruptive?
+1. **Early Adopter**: Who are the early adopters of this idea?
+1. **Execution Risk**: What are the risks to this idea being successful?
+1. **Is It Possible**: Can this idea actually be executed?
+1. **Love**: How does this idea capture the hearts and souls of real people?
+1. **Market Size**: What is the total addressable market for this idea in dollars or some other measure of impact?
+1. **Narrative**: Knowing everything you now know, how can you express this idea in one concise sentence?
+1. **Skateboard**: What is the quickest way to get started on executing this idea?
+1. **Show Your Work**: An explanation of how you used an ideation #method to produce a given idea.
+1. **What If**: What if we changed or considered X for this idea?
+1. **Why Not**: Why do it despite all the reasons not to, even if it seems stupid or impossible to many?
+1. **Why Now**: Why is now the best time to execute on this idea?
