@@ -89,7 +89,7 @@
     * This week: novelty
        * Disruptive Follow-up
        * Comparable Follow-up
-       * Is It Possibly Follow-up
+       * Is It Possible Follow-up
 * Exercise: Disruptive "new who" critique
 
 ## Class 6
