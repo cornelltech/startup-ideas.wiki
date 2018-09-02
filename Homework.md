@@ -10,17 +10,14 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * Get together with your assigned Dreamteam team. For the Class 1 Question in Uni, work together with your team to add to Uni at least as many ideas as your team size using #ineedthis and #youneedthis. Tag your ideas with #dreamteam and #ineedthis or #youneedthis, and include all members of the team as contributors to the idea.
 
 * Individual Homework
-   * Buy required books:
-      * [The Design of Everyday Things, Revised and Expanded Edition 2013](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654/), Don Norman
-      * [The Tipping Point](https://www.amazon.com/Tipping-Point-Little-Things-Difference/dp/0316346624/), Malcolm Gladwell
-   * Accept email invite to Uni [that you will receive shortly after the first class]
+   * Accept email invite to Uni (that you will receive shortly after the first class)
    * Read the [Uni Best Practices](https://github.com/cornelltech/startup-ideas/wiki/Uni-Best-Practices) for this course
    * Add any ideas you already have to Uni, including any ideas from the class exercise—let’s do this! Tag your ideas with the #method if applicable.
    * Choose any #method covered in Class 1, and add as many ideas as you can to Uni. Tag the ideas with the #method.
    * Complete the Superpowers Survey you receive in email
    * Come to the next class with an idea you like and be prepared to present and discuss it
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other's ideas in Uni
-   * Readings
+   * Optional readings (optional, but highly recommended)
       * [Where do ideas come from?](https://www.youtube.com/watch?v=Fxr-7O1Bfxg), David Lynch (video)
       * [Where do you get your ideas from?](https://www.youtube.com/watch?v=-C48jAkVlI0), Neil Gaiman (video)
       * [How to Get Startup Ideas](http://www.paulgraham.com/startupideas.html), Paul Graham
@@ -29,9 +26,9 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [Requests for Startups](https://www.ycombinator.com/rfs/), Y Combinator
       * [How to Survive Critique: A Guide to Giving and Receiving Feedback](http://arcadenw.org/article/how-to-survive-critique), Karen Cheng
       * [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea), Nat Turner
-      * [How to Debate Part 1](http://tilde.club/%7Egoldman/index.html#10-14-14), [Part 2](http://tilde.club/%7Egoldman/index.html#10-15-14), and [Part 3](http://tilde.club/%7Egoldman/index.html#10-16-14), Jason Goldman
       * [Law of Simplicity](http://lawsofsimplicity.com/), John Maeda (reading chapter summaries would suffice; reading the entire book during the semester is highly encouraged)
-      * *The Design of Everyday Things*, Chapter 1: Psychology of Everyday Things
+      * [The Design of Everyday Things, Revised and Expanded Edition 2013](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654/), Don Norman, Chapter 1: Psychology of Everyday Things
+      * [The Tipping Point](https://www.amazon.com/Tipping-Point-Little-Things-Difference/dp/0316346624/), Malcolm Gladwell
 
 * Section Homework
    * Greg
@@ -44,13 +41,14 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 2
 
 * Team Homework
-   * Get together with your assigned Dreamteam team. For the Class 2 Question in Uni, work together with your team to add to Uni at least as many ideas as your team size using #rememberwhen. Tag the ideas with #dreamteam and #rememberwhen, and include all members of the team as contributors to the idea. Next, for each of the new #rememberwhen ideas, as a team complete the What If Follow-up (#whatif), and if this sparks additional new ideas add them to Uni.
+   * Get together with your assigned Dreamteam team. For the Class 2 Question in Uni, work together with your team to add to Uni at least as many ideas as your team size using #sameold. Tag the ideas with #dreamteam and #sameold, and include all members of the team as contributors to the idea. Next, for each of the new ideas, as a team complete the What If Follow-up, and if this sparks additional new ideas add them to Uni.
 
 * Individual Homework
    * Choose any #method covered in Class 2, and add as many ideas as you can to Uni. Tag the ideas with the #method.
-   * For at least five ideas in Uni that are not your own, complete the Potential and Bigger Follow-ups to assess the current #potential of the idea and how to make the idea #bigger
+   * For at least three ideas in Uni that are not your own, complete the Bigger Follow-up to assess the current potential of the idea and how to make the idea bigger
+   * For at least three ideas in Uni that are not your own, complete the Angel Follow-up; and for at least three different ideas in Uni that are not your own, complete the Devil Follow-up.
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
-   * Readings
+   * Optional readings
       * [The Promise of Entrepreneurship as a Field of Research](http://www.unife.it/economia/lm.economia/insegnamenti/politiche-dellinnovazione/materiale-didattico/aa-2013-2014/aa-2012-2013/articoli/shane%20venkataraman%202000.pdf), Scott Shane and S. Venkataraman
       * [What Is Creativity? Cultural Icons on What Ideation Is and How It Works](http://www.brainpickings.org/index.php/2013/09/06/what-is-creativity/), Maria Popova
       * [A 5-Step Technique for Producing Ideas circa 1939](http://www.brainpickings.org/index.php/2012/05/04/a-technique-for-producing-ideas-young/), Maria Popova
@@ -70,15 +68,14 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 3
 
 * Team Homework
-   * Get together with your assigned Dreamteam team. For the Class 3 Question in Uni, and for a calendaring application of your choice, use all of #remove, #replace, #redefine, and #relate to add to Uni at least as many ideas as your team size. Tag the ideas with #dreamteam and #remove, #replace, #redefine, or #relate, and include all members of the team as contributors to the idea. Next, for each of the new ideas, assign #angel and #devil roles to each team member, and complete the Angel and Devil Follow-ups.
+   * Get together with your assigned Dreamteam team. For the Class 3 Question in Uni, and for a calendaring application of your choice, use all of #remove, #replace, #redefine, and #relate to add to Uni at least as many ideas as your team size. Tag the ideas with #dreamteam and #remove, #replace, #redefine, or #relate, and include all members of the team as contributors to the idea. Be sure to add a Show Your Work Follow-up to explain your process. Next, for each of the new ideas, assign angel and devil roles to each team member, and complete the Angel and Devil Follow-ups.
 
 * Individual Homework
    * Add any compelling ideas you created while playing #vcbait to Uni, tagging the ideas with #vcbait
-   * Choose any #method covered in Class 3 and add at least one idea to Uni that improves an existing product. Tag the ideas with the #method.
-   * Review and update your superpowers in the Superpowers Survey
-   * For one of your own ideas in Uni that you feel has big #potential, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on your idea by @mentioning them in a comment on your idea in Uni and explaining why their superpower is relevant. If you are @mentioned by a classmate to provide feedback, do so by commenting and/or completing a Follow-up.
+   * Choose any #method covered in Class 3 and add at least one idea to Uni that improves an existing product. Tag the ideas with the #method, and be sure to add a Show Your Work Follow-up to explain your process.
+   * For one of your own ideas in Uni that you feel has big potential, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on your idea by @mentioning them in a comment on your idea in Uni and explaining why their superpower is relevant. If you are @mentioned by a classmate to provide feedback, do so by commenting on the idea and/or completing a Follow-up.
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
-   * Readings
+   * Optional readings
       * [Interview with Vint Cerf, Part 1](http://www.cc.com/video-clips/08a2dg/the-colbert-report-vint-cerf-pt--1) and [Part 2](http://www.cc.com/video-clips/x9hnxr/the-colbert-report-vint-cerf-pt--2), The Colbert Report (video)
       * [Interview with Maurice Sendak, Part 1](http://www.cc.com/video-clips/gzi3ec/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--1) and [Part 2](http://www.cc.com/video-clips/2uwi0i/the-colbert-report-grim-colberty-tales-with-maurice-sendak-pt--2), The Colbert Report (video)
       * [20 Years Ago, Steve Jobs Demonstrated the Perfect Way to Respond to an Insult](https://www.inc.com/justin-bariso/20-years-ago-steve-jobs-demonstrated-the-perfect-w.html), Inc. (video)
@@ -96,13 +93,14 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 4
 
 * Team Homework
-  * TBD
+  * Get together with your assigned Dreamteam team. Peruse Uni, note mutually exciting ideas, buzz and otherwise engage in Uni, and and for at least as many ideas as your team size that are not your own ideas, complete a Why Now Follow-up.
 
 * Individual Homework
-   * Using whatever information you know or have about your classmates (e.g., their superpowers via the Superpowers Spreadsheet), choose two other classmates who you believe, together with you, would create an ideal founding team for a startup. Send an email addressed to both of the two classmates, using the subject line "[teamination] let’s get together, Person 1 and Person 2”, CCing the class email list (both sections), explaining what you believe each of them adds to the team, what you yourself add to the team, and why you three are an ideal founding team. Since this is an individual exercise, it is possible that some students may be chosen multiple times—that’s OK!
+   * Review and update your superpowers in the Superpowers Survey
+   * Using whatever information you know or have about your classmates (e.g., their superpowers via the Superpowers Spreadsheet), choose two other classmates who you believe, together with you, would create an ideal founding team for a startup. Send an email addressed to both of the two classmates, using the subject line "[teaming] let’s get together, Person 1 and Person 2”, CCing the class email list (all sections), explaining what you believe each of them adds to the team, what you yourself add to the team, and why you three are an ideal founding team. Since this is an individual exercise, it is possible that some students may be chosen multiple times—that’s OK!
    * Come to the next class with an idea you like and be prepared to present and discuss it
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
-   * Readings
+   * Optional readings
       * [Technology and The Evolution of Storytelling](https://medium.com/art-science/technology-and-the-evolution-of-storytelling-d641d4a27116), John Lasseter
       * [Every startup needs a story](https://medium.com/@ryanglasgow/every-startup-needs-a-story-3e224d9c6cd9), Ryan Glasgow
       * [Product/Market Fit](http://web.stanford.edu/class/ee204/ProductMarketFit.html), Marc Andreessen
@@ -123,17 +121,16 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 5
 
 * Team Homework
-   * Get together with your assigned Dreamteam team. For the Class 5 Question in Uni, review as a team which digital products (apps, applications, devices, etc.) you all use most often. For three of these products, use the #featureinsearchofaproduct method to add to Uni at least as many ideas as your team size. Tag the ideas with #dreamteam and #featureinsearchofaproduct, and include all members of the team as contributors to the idea.
-   * Get together with one other person with whom you ideate well for an idea sprint! Add at least 25 ideas to Uni, using all 12 ideation methods at least once each, and #growth, #value, and #purpose at least once each. Tag the ideas with #dreamteam, the #method (if any), and both of you as contributors to the idea. Here are the 12 methods: #sameold, #mything, #featureinsearchofaproduct, #ineedthis, #whatsnew, #redefine, #relate, #rememberwhen, #remove, #replace, #technologyinsearchofaproblem, #youneedthis. Remember you can refer to the [[Glossay]] for help with methods.
+   * Get together with your assigned Dreamteam team. For the Class 5 Question in Uni, work together with your team to add to Uni at least as many ideas as your team size using #rememberwhen. Tag the ideas with #dreamteam and #rememberwhen, and include all members of the team as contributors to the idea.
 
 * Individual Homework
-   * Add any compelling ideas you created during the in-class exercise to Uni, tagging the ideas with #gimmick, #incremental, #superior, and #disruptive as appropriate
+   * Add any compelling ideas you created during the in-class exercise to Uni, tagging the ideas as appropriate
    * Based on a Question from a #faculty member, use #technologyinsearchofaproblem to add at least one idea to Uni. Tag the ideas with #technologyinsearchofaproblem.
-   * For three ideas in Uni that you have previously buzzed, complete the Disruptive Follow-up to comment on disruptive potential of the idea (#gimmick, #incremental, #radical, or #disruptive).
-   * For one of your own ideas in Uni that you feel is #incremental, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on how to make your idea more #radical or #disruptive by @mentioning them in a comment on your idea in Uni. If you are @mentioned by a classmate to provide feedback, do so by commenting and/or completing a Follow-up.
+   * Get together with one other person with whom you ideate well for an idea sprint! Add at least 25 ideas to Uni, using all 12 ideation methods at least once each, and #growth, #value, and #purpose at least once each. Tag the ideas with #dreamteam, the #method (if any), and both of you as contributors to the idea. Here are the 12 methods: #sameold, #mything, #featureinsearchofaproduct, #ineedthis, #whatsnew, #redefine, #relate, #rememberwhen, #remove, #replace, #technologyinsearchofaproblem, #youneedthis. Remember you can refer to the [[Glossay]] for help with methods.
+   * For three ideas in Uni that you have previously buzzed, complete the Disruptive Follow-up to comment on disruptive potential of the idea and suggest a "new who" that may make the idea more disruptive
    * Come to the next class with an idea you like and be prepared to present and discuss it
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
-   * Readings
+   * Optional readings
       * [Calculating Market Size](http://thatcherbell.com/calculating-market-size/), Thatcher Bell
       * [Addressable Market: Making The Estimate](http://mpd.me/addressable-m-1/), Mark Davis
       * [Market Size Hypothesis](https://static1.squarespace.com/static/51f6e405e4b08b0bde0fa146/t/52c5d787e4b0e8cd7198c165/1388697479918/Steve-Blank-Market-Sizing%282%29.pdf), Steve Blank
@@ -144,8 +141,8 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Section Homework
    * Greg
-      * Listen to [tracks 13–15](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-5) on the Funkpreneurship playlist
       * Download and scrutinize Pedro Bell's [cover art for Funkadelic's Standing on the Verge of Gettin’ It On](https://github.com/cornelltech/startup-ideas/blob/master/images/Standing%20on%20the%20Verge%20of%20Gettin’%20It%20On.jpg), 1974
+      * Listen to [tracks 13–15](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-5) on the Funkpreneurship playlist
    * Rei
       * [Startups are a risky business](https://gimletmedia.com/episode/4-startups-are-a-risky-business/), Alex Blumberg (podcast)
       * [Happiness by Design](https://www.youtube.com/watch?v=eZp-H9g_jeY), Stefan Sagmeister (video)
@@ -153,12 +150,12 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 6
 
 * Team Homework
-   * In whatever team or teams you choose, complete Follow-ups for your ideas in Uni as they are announced over the next few weeks. By the next class, at least one of your ideas must be complete, i.e., at least one of your ideas must have all of the Follow-ups. We encourage you to work with your “teamination” teams from the last class to complete at least some of the Follow-ups, but it is entirely up to you this week to collaborate with any multiple combinations of your peers you want. Tallyho!
+   * In whatever team or teams you choose, complete Follow-ups for your favorite ideas in Uni. By the next class, at least two of your ideas must have all of the Follow-ups that appear in the [glossary](https://github.com/cornelltech/startup-ideas/wiki/Glossary). We encourage you to work with your teams from the last class exercise to complete at least some of the Follow-ups, but it is entirely up to you this week to collaborate with any multiple combinations of your peers you want. Tallyho!
 
 * Individual Homework
-   * Come to the next class with your favorite idea (the one you are considering working on in Studio next semester) and be prepared to present and discuss it
+   * Come to the next class with your favorite idea (the one you are considering working on in Studio next semester) and be prepared to present and discuss it; in particular, note any Follow-up that you had difficulty completing or feel are not strong enough
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
-   * Readings
+   * Optional readings
       * [Does Your Startup Give You Goose Bumps?](https://medium.com/@beninjlm/does-your-startup-give-you-goose-bumps-2f049f28bb0), Ben Wiener
       * [Storytelling for Startups: ‘What do you guys do?’](https://medium.com/firm-narrative/storytelling-for-startups-what-do-you-guys-do-646786e89267), Andy Raskin
       * [Startup Genome Report: A new framework for understanding why startups succeed](https://s3.amazonaws.com/startupcompass-public/StartupGenomeReport1_Why_Startups_Succeed_v2.pdf), Startup Genome Project
@@ -168,8 +165,8 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Section Homework
    * Greg
-      * Listen to [tracks 16–18](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-6) on the Funkpreneurship playlist
       * Read [George Clinton: Ultimate Liberator of Constipated Notions](https://github.com/cornelltech/startup-ideas/blob/master/images/George%20Clinton%20Ultimate%20Liberator%20of%20Constipated%20Notions.pdf), W. A. Brower, *Downbeat*, April 5, 1979, p16–18,44.
+      * Listen to [tracks 16–18](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-6) on the Funkpreneurship playlist
    * Rei
       * [How to name your business](https://gimletmedia.com/episode/5-how-to-name-your-company/), Alex Blumberg (podcast)
       * [What makes great ideas?](https://www.youtube.com/watch?v=WXwT-gJhwG8), John Hegartey (video)
@@ -180,7 +177,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * None!
 
 * Individual Homework
-   * Complete the course survey that has been emailed to you
+   * Complete the course survey emailed to you
 
 * Section Homework
    * Greg
