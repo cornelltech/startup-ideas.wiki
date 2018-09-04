@@ -1,4 +1,4 @@
-Best practices for using Uni for this course:
+Best practices for using Uni in this course:
 
 * Complete your Uni profile (photo, program name, superpowers, and anything else) to make it easier to connect with each other and potentially identify prospective co-founders.
 
