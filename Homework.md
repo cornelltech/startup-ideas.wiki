@@ -11,7 +11,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Individual Homework
    * Accept email invite to Uni (that you will receive shortly after the first class)
-   * Read the [Uni Best Practices](https://github.com/cornelltech/startup-ideas/wiki/Uni-Best-Practices) for this course
+   * Read the [Uni best practices](https://github.com/cornelltech/startup-ideas/wiki/Uni) for this course
    * Add any ideas you already have to Uni, including any ideas from the class exercise—let’s do this! Tag your ideas with the #method if applicable.
    * Choose any #method covered in Class 1, and add as many ideas as you can to Uni. Tag the ideas with the #method.
    * Complete the Superpowers Survey you receive in email
