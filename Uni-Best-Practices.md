@@ -11,3 +11,5 @@
 * If someone leaves a helpful Comment on your Idea, you should Thank them for the Comment. This helps reinforce productive critique and the collaborative spirit of this course. (Not to mention that receiving Thanks is a significant part of everyone's grades!)
 
 * Feel free to invent new #tags to help you and your classmates organize all of your ideas. These could be related to technologies (e.g., #ai) or audiences (e.g., #teens) or anything else!
+
+* If you hit a bug or a snag in Uni, or have ideas for how to make Uni better, please report your issues on the [Uni bug tracker](https://github.com/AVatch/uni-bug-tracker/issues).
