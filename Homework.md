@@ -95,7 +95,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 4
 
 * Team Homework
-  * Get together with your assigned Dreamteam team. Peruse Uni, note mutually exciting ideas, buzz and otherwise engage in Uni, and and for at least as many ideas as your team size that are not your own ideas, complete a Why Now Follow-up.
+  * Get together with your assigned Dreamteam team. Peruse Uni, note mutually exciting ideas, buzz and otherwise engage in Uni, and for at least as many ideas as your team size that are not your own ideas, complete a Why Now Follow-up.
 
 * Individual Homework
    * Review and update your superpowers in the Superpowers Survey
