@@ -110,7 +110,7 @@
     * This week: risk
         * Why Not Follow-up
         * Early Adopter Follow-up
-        * Execution Risk Follow-up
+        * Premortem Follow-up
         * Skateboard Follow-up
         * Narrative Follow-up
 * Exercise: Follow-up critique
