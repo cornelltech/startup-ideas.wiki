@@ -34,11 +34,11 @@ This is a glossary of all #tags and Follow-ups that appear in the syllabus.
 1. **Devil**: What is NOT great about this idea?
 1. **Disruptive**: Is this idea a gimmick, incremental, radical, or disruptive? How can this idea be more disruptive?
 1. **Early Adopter**: Who are the early adopters of this idea?
-1. **Execution Risk**: What are the risks to this idea being successful?
 1. **Is It Possible**: Can this idea actually be executed?
 1. **Love**: How does this idea capture the hearts and souls of real people?
 1. **Market Size**: What is the total addressable market for this idea in dollars or some other measure of impact?
 1. **Narrative**: Knowing everything you now know, how can you express this idea in one concise sentence?
+1. **Premortem**: In the future this idea has failed! Why do you think this is?
 1. **Skateboard**: What is the quickest way to get started on executing this idea?
 1. **Show Your Work**: An explanation of how you used an ideation #method to produce a given idea.
 1. **What If**: What if we changed or considered X for this idea?
