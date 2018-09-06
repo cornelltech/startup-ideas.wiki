@@ -7,7 +7,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 1
 
 * Team Homework
-   * Get together with your assigned Dreamteam team. For the Class 1 Question in Uni, work together with your team to add to Uni at least as many ideas as your team size using #ineedthis and #youneedthis. Tag your ideas with #dreamteam and #ineedthis or #youneedthis, and include all members of the team as contributors to the idea.
+   * Get together with your assigned Dreamteam team. For the Class 1 Question in Uni, work together with your team to add to Uni at least as many ideas as your team size using #ineedthis and #youneedthis. Tag your ideas with #dreamteam and #ineedthis or #youneedthis, and include all members of the team as contributors to the idea. Remember you can use these [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#ineedthis) to help grease the wheels!
 
 * Individual Homework
    * Accept email invite to Uni (that you will receive shortly after the first class)
