@@ -31,11 +31,11 @@ This is a glossary of all #tags and Follow-ups that appear in the syllabus.
 1. **Angel**: What is great about this idea?
 1. **Bigger**: What is the potential of this idea in terms of users, usage, and value? How can this idea have more users, usage, or value?
 1. **Comparable**: Who are other competitors or players in this space?
+1. **Desirable**: How does this idea capture the hearts and souls of real people?
 1. **Devil**: What is NOT great about this idea?
 1. **Disruptive**: Is this idea a gimmick, incremental, radical, or disruptive? How can this idea be more disruptive?
 1. **Early Adopter**: Who are the early adopters of this idea?
 1. **Is It Possible**: Can this idea actually be executed?
-1. **Love**: How does this idea capture the hearts and souls of real people?
 1. **Market Size**: What is the total addressable market for this idea in dollars or some other measure of impact?
 1. **Narrative**: Knowing everything you now know, how can you express this idea in one concise sentence?
 1. **Premortem**: In the future this idea has failed! Why do you think this is?
