@@ -99,7 +99,7 @@
 * Critiquing and improving startup ideas
     * This week: sizing
         * Market Size Follow-up
-        * Love Follow-up
+        * Desirable Follow-up
 * Exercise: Market Size critique
 
 ## Class 7
