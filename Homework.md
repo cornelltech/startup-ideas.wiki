@@ -37,6 +37,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * All the critical thinking quizzes in this section are provoked by Rickey Vincent's book, [Funk: The Music, The People, and The Rhythm of The One](https://www.amazon.com/Funk-Music-People-Rhythm-One/dp/0312134991/ref=sr_1_1?ie=UTF8&qid=1504640637&sr=8-1&keywords=Funk%3A+The+Music%2C+The+People%2C+and+The+Rhythm+of+The+One), 1996. This is not required reading but I highly recommend it if or when you are starting to feel funky...
    * Rei
       * [We choose to go to the moon](https://www.youtube.com/watch?v=ouRbkBAOGEw), John F. Kennedy (video)
+      * [Creativity In Management](https://www.youtube.com/watch?v=Pb5oIIPO62g), John Cleese (video)
 
 ## Class 2
 
