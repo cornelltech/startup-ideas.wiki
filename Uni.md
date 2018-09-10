@@ -1,6 +1,6 @@
 Best practices for using Uni in this course:
 
-* Complete your Uni profile (photo, program name, superpowers, and anything else) to make it easier to connect with each other and potentially identify prospective co-founders.
+* Complete your Uni profile (real name, photo, program name, superpowers, and anything else) to make it easier to connect with each other and potentially identify prospective co-founders.
 
 * Refer to the [glossary](https://github.com/cornelltech/startup-ideas/wiki/Glossary) for a list of all the #tags and Follow-ups used in the course.
 
