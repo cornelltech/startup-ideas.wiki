@@ -66,6 +66,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * Listen to [tracks 4–6](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-2) on the Funkpreneurship playlist
    * Rei
       * [How to overcome 3 fears every creative faces](https://www.youtube.com/watch?v=dG-ZXiYtLy8), Christoph Niemann (video)
+      * [The tension between his inner artist and his inner editor](https://www.youtube.com/watch?v=BQQES8EjoNo), Christoph Niemann (video)
 
 ## Class 3
 
