@@ -65,8 +65,8 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * Greg
       * Listen to [tracks 4–6](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-2) on the Funkpreneurship playlist
    * Rei
-      * [You are fluent in this language (and don't even know it)](https://www.ted.com/talks/christoph_niemann_you_are_fluent_in_this_language_and_don_t_even_know_it/up-next), Christoph Niemann (video)
       * View the work of [Christoph Niemann](http://www.christophniemann.com/) (website)
+      * [You are fluent in this language (and don't even know it)](https://www.ted.com/talks/christoph_niemann_you_are_fluent_in_this_language_and_don_t_even_know_it/up-next), Christoph Niemann (video)
 
 ## Class 3
 
