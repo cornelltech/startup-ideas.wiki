@@ -149,7 +149,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * Listen to [tracks 13–15](https://github.com/cornelltech/startup-ideas/wiki/Funkpreneurship#class-5) on the Funkpreneurship playlist
    * Rei
       * [Startups are a risky business](https://gimletmedia.com/episode/4-startups-are-a-risky-business/), Alex Blumberg (podcast)
-      * [Happiness by Design](https://www.youtube.com/watch?v=eZp-H9g_jeY), Stefan Sagmeister (video)
+      * [Happiness by Design](https://www.ted.com/talks/stefan_sagmeister_shares_happy_design?language=en), Stefan Sagmeister (video)
 
 ## Class 6
 
