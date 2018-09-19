@@ -85,6 +85,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [20 Years Ago, Steve Jobs Demonstrated the Perfect Way to Respond to an Insult](https://www.inc.com/justin-bariso/20-years-ago-steve-jobs-demonstrated-the-perfect-w.html), Inc. (video)
       * [Why We Should Stop Grading Students on a Curve](http://www.nytimes.com/2016/09/11/opinion/sunday/why-we-should-stop-grading-students-on-a-curve.html?_r=0), New York Times
       * *The Design of Everyday Things*, Chapter 5: Human Error? No, Bad Design
+      * [The Future of Design: When you come to a fork in the road, take it](https://www.jnd.org/dn.mss/the_future_of_design.html), Don Norman
 
 * Section Homework
    * Greg
