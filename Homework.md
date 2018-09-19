@@ -26,7 +26,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
       * [Requests for Startups](https://www.ycombinator.com/rfs/), Y Combinator
       * [How to Survive Critique: A Guide to Giving and Receiving Feedback](http://arcadenw.org/article/how-to-survive-critique), Karen Cheng
       * [90% of Feedback is Crap: How to Find the Next Big Startup Idea](http://firstround.com/article/90-of-feedback-is-crap-how-to-find-the-next-big-startup-idea), Nat Turner
-      * [Law of Simplicity](http://lawsofsimplicity.com/), John Maeda (reading chapter summaries would suffice; reading the entire book during the semester is highly encouraged)
+      * [Law of Simplicity](http://lawsofsimplicity.com/), John Maeda 
       * [The Design of Everyday Things, Revised and Expanded Edition 2013](https://www.amazon.com/Design-Everyday-Things-Revised-Expanded/dp/0465050654/), Don Norman, Chapter 1: Psychology of Everyday Things
       * [The Tipping Point](https://www.amazon.com/Tipping-Point-Little-Things-Difference/dp/0316346624/), Malcolm Gladwell
 
