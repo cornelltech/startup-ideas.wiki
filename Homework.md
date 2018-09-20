@@ -42,12 +42,12 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 2
 
 * Team Homework
-   * Get together with your assigned Dreamteam team. For the Class 2 Question in Uni, work together with your team to add to Uni at least as many ideas as your team size using #sameold. Tag the ideas with #dreamteam and #sameold, and include all members of the team as contributors to the idea. Next, for each of the new ideas, as a team complete the What If Follow-up, and if this sparks additional new ideas add them to Uni.
+   * Get together with your assigned Dreamteam team. For the Class 2 Question in Uni, work together with your team to add to Uni at least as many ideas as your team size using #sameold. Tag the ideas with #dreamteam and #sameold, and include all members of the team as contributors to the idea. Next, for each of the new ideas, as a team complete the What If detail, and if this sparks additional new ideas add them to Uni.
 
 * Individual Homework
    * Choose any #method covered in Class 2, and add as many ideas as you can to Uni. Tag the ideas with the #method.
-   * For at least three ideas in Uni that are not your own, complete the Bigger Follow-up to assess the current potential of the idea and how to make the idea bigger (hint: use search to help find ideas on topics you care about)
-   * For at least three ideas in Uni that are not your own, complete the Angel Follow-up; and for at least three different ideas in Uni that are not your own, complete the Devil Follow-up (hint: use search to help find ideas on topics you care about)
+   * For at least three ideas in Uni that are not your own, complete the Bigger detail to assess the current potential of the idea and how to make the idea bigger (hint: use search to help find ideas on topics you care about)
+   * For at least three ideas in Uni that are not your own, complete the Angel detail; and for at least three different ideas in Uni that are not your own, complete the Devil detail (hint: use search to help find ideas on topics you care about)
    * Come to the next class with an idea you like and be prepared to present and discuss it
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
    * Optional readings
@@ -71,12 +71,12 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 3
 
 * Team Homework
-   * Get together with your assigned Dreamteam team. For the Class 3 Question in Uni, and for a calendaring application of your choice, use all of #remove, #replace, #redefine, and #relate to add to Uni at least as many ideas as your team size. Tag the ideas with #dreamteam and #remove, #replace, #redefine, or #relate, and include all members of the team as contributors to the idea. Be sure to add a Show Your Work Follow-up to explain your process. Next, for each of the new ideas, assign angel and devil roles to each team member, and complete the Angel and Devil Follow-ups.
+   * Get together with your assigned Dreamteam team. For the Class 3 Question in Uni, and for a calendaring application of your choice, use all of #remove, #replace, #redefine, and #relate to add to Uni at least as many ideas as your team size. Tag the ideas with #dreamteam and #remove, #replace, #redefine, or #relate, and include all members of the team as contributors to the idea. Be sure to add a Show Your Work detail to explain your process. Next, for each of the new ideas, assign angel and devil roles to each team member, and complete the Angel and Devil details.
 
 * Individual Homework
    * Add any compelling ideas you created while playing #vcbait to Uni, tagging the ideas with #vcbait
-   * Choose any #method covered in Class 3 and add at least one idea to Uni that improves an existing product. Tag the ideas with the #method, and be sure to add a Show Your Work Follow-up to explain your process.
-   * For one of your own ideas in Uni that you feel has big potential, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on your idea by @mentioning them in a comment on your idea in Uni and explaining why their superpower is relevant. If you are @mentioned by a classmate to provide feedback, do so by commenting on the idea and/or completing a Follow-up.
+   * Choose any #method covered in Class 3 and add at least one idea to Uni that improves an existing product. Tag the ideas with the #method, and be sure to add a Show Your Work detail to explain your process.
+   * For one of your own ideas in Uni that you feel has big potential, identify at least one classmate from the Superpowers Survey who has a superpower relevant to your idea, and ask that person for feedback on your idea by @mentioning them in a comment on your idea in Uni and explaining why their superpower is relevant. If you are @mentioned by a classmate to provide feedback, do so by commenting on the idea and/or completing a detail.
    * Come to the next class with an idea you like and be prepared to present and discuss it
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
    * Optional readings
@@ -98,7 +98,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 4
 
 * Team Homework
-  * Get together with your assigned Dreamteam team. Peruse Uni, note mutually exciting ideas, buzz and otherwise engage in Uni, and for at least as many ideas as your team size that are not your own ideas, complete a Why Now Follow-up.
+  * Get together with your assigned Dreamteam team. Peruse Uni, note mutually exciting ideas, buzz and otherwise engage in Uni, and for at least as many ideas as your team size that are not your own ideas, complete a Why Now detail.
 
 * Individual Homework
    * Review and update your superpowers in the Superpowers Survey
@@ -132,7 +132,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * Add any compelling ideas you created during the in-class exercise to Uni, tagging the ideas as appropriate
    * Based on a Question from a #faculty member, use #technologyinsearchofaproblem to add at least one idea to Uni. Tag the ideas with #technologyinsearchofaproblem.
    * Get together with one other person with whom you ideate well for an idea sprint! Add at least 25 ideas to Uni, using all 12 ideation methods at least once each, and #growth, #value, and #purpose at least once each. Tag the ideas with #dreamteam, the #method (if any), and both of you as contributors to the idea. Here are the 12 methods: #sameold, #mything, #featureinsearchofaproduct, #ineedthis, #whatsnew, #redefine, #relate, #rememberwhen, #remove, #replace, #technologyinsearchofaproblem, #youneedthis. Remember you can refer to the [[Glossay]] for help with methods.
-   * For three ideas in Uni that you have previously buzzed, complete the Disruptive Follow-up to comment on disruptive potential of the idea and suggest a "new who" that may make the idea more disruptive
+   * For three ideas in Uni that you have previously buzzed, complete the Disruptive detail to comment on disruptive potential of the idea and suggest a "new who" that may make the idea more disruptive
    * Come to the next class with an idea you like and be prepared to present and discuss it
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
    * Optional readings
@@ -155,10 +155,10 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 6
 
 * Team Homework
-   * In whatever team or teams you choose, complete Follow-ups for your favorite ideas in Uni. By the next class, at least two of your ideas must have all of the Follow-ups that appear in the [glossary](https://github.com/cornelltech/startup-ideas/wiki/Glossary). We encourage you to work with your teams from the last class exercise to complete at least some of the Follow-ups, but it is entirely up to you this week to collaborate with any multiple combinations of your peers you want. Tallyho!
+   * In whatever team or teams you choose, complete details for your favorite ideas in Uni. By the next class, at least two of your ideas must have all of the details that appear in the [glossary](https://github.com/cornelltech/startup-ideas/wiki/Glossary). We encourage you to work with your teams from the last class exercise to complete at least some of the details, but it is entirely up to you this week to collaborate with any multiple combinations of your peers you want. Tallyho!
 
 * Individual Homework
-   * Come to the next class with your favorite idea (the one you are considering working on in Studio next semester) and be prepared to present and discuss it; in particular, note any Follow-up that you had difficulty completing or feel are not strong enough
+   * Come to the next class with your favorite idea (the one you are considering working on in Studio next semester) and be prepared to present and discuss it; in particular, note any detail that you had difficulty completing or feel are not strong enough
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
    * Optional readings
       * [Does Your Startup Give You Goose Bumps?](https://medium.com/@beninjlm/does-your-startup-give-you-goose-bumps-2f049f28bb0), Ben Wiener
