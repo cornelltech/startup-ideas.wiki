@@ -1,30 +1,30 @@
 This is a glossary of all Uni tags and details that appear in the syllabus.
 
-### Ideation #tags
+### Ideation tags
 
-1. **#sameold**: An idea that acknowledges what historically has stayed the same (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#sameold) for help)
-1. **#mything**: An idea that leverages your domain expertise in a technology, market, hobby, etc. (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#mything) for help)
-1. **#featureinsearchofaproduct**: An idea that turns a feature of an existing product into its own product (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#featureinsearchofaproduct) for help)
-1. **#ineedthis**: An idea that you need in your own life (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#ineedthis) for help)
-1. **#whatsnew**: An idea based on your understanding of contemporary culture (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#whatsnew) for help)
-1. **#redefine**: An idea that redefines the use of one or more features of an existing product
-1. **#relate**: An idea that arbitrarily relates two features of an existing product
-1. **#rememberwhen**: An idea that predicts the adjacent probable or possible future
-1. **#remove**: An idea that removes one or more features from an existing product
-1. **#replace**: An idea that replaces one or more features of an existing product
-1. **#technologyinsearchofaproblem**: An idea that leverages a new technology whose application is unknown or uncertain (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#technologyinsearchofaproblem) for help)
-1. **#youneedthis**: An idea based on insights gained from doing user research (see the #ineedthis [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#ineedthis) and replace "I" with "you")
+1. **sameold**: An idea that acknowledges what historically has stayed the same (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#sameold) for help)
+1. **mything**: An idea that leverages your domain expertise in a technology, market, hobby, etc. (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#mything) for help)
+1. **featureinsearchofaproduct**: An idea that turns a feature of an existing product into its own product (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#featureinsearchofaproduct) for help)
+1. **ineedthis**: An idea that you need in your own life (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#ineedthis) for help)
+1. **whatsnew**: An idea based on your understanding of contemporary culture (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#whatsnew) for help)
+1. **redefine**: An idea that redefines the use of one or more features of an existing product
+1. **relate**: An idea that arbitrarily relates two features of an existing product
+1. **rememberwhen**: An idea that predicts the adjacent probable or possible future
+1. **remove**: An idea that removes one or more features from an existing product
+1. **replace**: An idea that replaces one or more features of an existing product
+1. **technologyinsearchofaproblem**: An idea that leverages a new technology whose application is unknown or uncertain (see [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#technologyinsearchofaproblem) for help)
+1. **youneedthis**: An idea based on insights gained from doing user research (see the ineedthis [questions](https://github.com/cornelltech/startup-ideas/wiki/Questions#ineedthis) and replace "I" with "you")
 
-### Startup path #tags
+### Startup path tags
 
-1. **#growth**: fast-growing startups with large capital requirements typically funded by VCs that aspire to generate substantial user adoption and significant revenue scale
-1. **#value**: steadily-growing startups that demonstrate a clear path to positive cash flows in a short time frame
-1. **#purpose**: mission-driven startups with high social and/or environmental impact that reach sustainability via charitable donations, grants, or investments
+1. **growth**: fast-growing startups with large capital requirements typically funded by VCs that aspire to generate substantial user adoption and significant revenue scale
+1. **value**: steadily-growing startups that demonstrate a clear path to positive cash flows in a short time frame
+1. **purpose**: mission-driven startups with high social and/or environmental impact that reach sustainability via charitable donations, grants, or investments
 
-### Other #tags
+### Other tags
 
-1. **#dreamteam**: An idea created by a team assigned via Dreamteam
-1. **#vcbait**: An idea while playing VC Bait
+1. **dreamteam**: An idea created by a team assigned via Dreamteam
+1. **vcbait**: An idea while playing VC Bait
 
 ### Critique Details
 
