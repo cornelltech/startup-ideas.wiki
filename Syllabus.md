@@ -6,13 +6,13 @@
     * Problems vs solutions
     * Idea narratives: why, what, wha?
     * Why "ideas are cheap", and why ideas aren’t cheap
-    * Uni, #tags, and Details (see the [glossary](https://github.com/cornelltech/startup-ideas/wiki/Glossary))
+    * Uni, tags, and details (see the [glossary](https://github.com/cornelltech/startup-ideas/wiki/Glossary))
 * Where ideas come from
     * Product and markets, existing and speculative
     * This class: existing markets
-        * #ineedthis
-        * #youneedthis
-* Exercise: #ineedthis ideation
+        * ineedthis
+        * youneedthis
+* Exercise: ineedthis ideation
 * Critical thinking
     * Quizzes
 * Red tape
@@ -27,9 +27,9 @@
 * Idea highlights
 * Where ideas come from
     * This class: speculative markets
-        * #mything
-        * #whatsnew
-        * #sameold
+        * mything
+        * whatsnew
+        * sameold
 * Critiquing and improving startup ideas
     * This class: bigness
         * Bigger detail (see [product potential radar graph](https://github.com/cornelltech/startup-ideas/blob/master/graphs/Product%20potential%20radar%20graph.pdf))
@@ -46,12 +46,12 @@
 * Idea highlights
 * Where ideas come from
     * This class: existing products
-        * #remove
-        * #replace
-        * #redefine
-        * #relate
-        * #vcbait
-* Exercise: #redefine #vcbait ideation
+        * remove
+        * replace
+        * redefine
+        * relate
+        * vcbait
+* Exercise: redefine vcbait ideation
 
 ## Class 4
 
@@ -71,9 +71,9 @@
     * How to attract complementary teammates
     * Review of team formation and startup idea rules for Startup Studio
 * Types of startups
-    * #growth
-    * #value
-    * #purpose
+    * growth
+    * value
+    * purpose
 * Exercise: teaming
 
 ## Class 5
@@ -82,9 +82,9 @@
 * Idea highlights
 * Where ideas come from
     * This class: speculative products 
-        * #technologyinsearchofaproblem
-        * #featureinsearchofaproduct
-        * #rememberwhen
+        * technologyinsearchofaproblem
+        * featureinsearchofaproduct
+        * rememberwhen
 * Critiquing and improving startup ideas
     * This week: novelty
        * Disruptive detail
