@@ -46,8 +46,8 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Individual Homework
    * Choose any #method covered in Class 2, and add as many ideas as you can to Uni. Tag the ideas with the #method.
-   * For at least three ideas in Uni that are not your own, complete the Bigger Follow-up to assess the current potential of the idea and how to make the idea bigger
-   * For at least three ideas in Uni that are not your own, complete the Angel Follow-up; and for at least three different ideas in Uni that are not your own, complete the Devil Follow-up.
+   * For at least three ideas in Uni that are not your own, complete the Bigger Follow-up to assess the current potential of the idea and how to make the idea bigger (hint: use search to help find ideas on topics you care about)
+   * For at least three ideas in Uni that are not your own, complete the Angel Follow-up; and for at least three different ideas in Uni that are not your own, complete the Devil Follow-up (hint: use search to help find ideas on topics you care about)
    * Come to the next class with an idea you like and be prepared to present and discuss it
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
    * Optional readings
