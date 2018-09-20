@@ -6,7 +6,7 @@
     * Problems vs solutions
     * Idea narratives: why, what, wha?
     * Why "ideas are cheap", and why ideas aren’t cheap
-    * Uni, #tags, and Follow-ups (see the [glossary](https://github.com/cornelltech/startup-ideas/wiki/Glossary))
+    * Uni, #tags, and Details (see the [glossary](https://github.com/cornelltech/startup-ideas/wiki/Glossary))
 * Where ideas come from
     * Product and markets, existing and speculative
     * This class: existing markets
@@ -32,12 +32,12 @@
         * #sameold
 * Critiquing and improving startup ideas
     * This class: bigness
-        * Bigger Follow-up (see [product potential radar graph](https://github.com/cornelltech/startup-ideas/blob/master/graphs/Product%20potential%20radar%20graph.pdf))
+        * Bigger detail (see [product potential radar graph](https://github.com/cornelltech/startup-ideas/blob/master/graphs/Product%20potential%20radar%20graph.pdf))
     * How to critique
         * Threat vs embrace
-        * Angel Follow-up
-        * Devil Follow-up
-        * What If Follow-up
+        * Angel detail
+        * Devil detail
+        * What If detail
 * Exercise: Angel and Devil critique
 
 ## Class 3
@@ -64,7 +64,7 @@
         * Bad product
         * Bad timing
     * This week: timing
-       * Why Now Follow-up
+       * Why Now detail
 * How to pull together a great team
     * Attributes of well-composed and highly-competitive teams
     * What investors are looking for in great teams and founders
@@ -87,9 +87,9 @@
         * #rememberwhen
 * Critiquing and improving startup ideas
     * This week: novelty
-       * Disruptive Follow-up
-       * Comparable Follow-up
-       * Is It Possible Follow-up
+       * Disruptive detail
+       * Comparable detail
+       * Is It Possible detail
 * Exercise: Disruptive "new who" critique
 
 ## Class 6
@@ -98,8 +98,8 @@
 * Idea highlights
 * Critiquing and improving startup ideas
     * This week: sizing
-        * Market Size Follow-up
-        * Desirable Follow-up
+        * Market Size detail
+        * Desirable detail
 * Exercise: Market Size critique
 
 ## Class 7
@@ -108,11 +108,11 @@
 * Idea highlights
 * Critiquing and improving startup ideas
     * This week: risk
-        * Why Not Follow-up
-        * Early Adopter Follow-up
-        * Premortem Follow-up
-        * Skateboard Follow-up
-        * Narrative Follow-up
-* Exercise: Follow-up critique
+        * Why Not detail
+        * Early Adopter detail
+        * Premortem detail
+        * Skateboard detail
+        * Narrative detail
+* Exercise: Details critique
 * Course survey
 * Outro
