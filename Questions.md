@@ -54,7 +54,8 @@ For the following ideation methods, you can use these questions to help provoke 
 1. What is a cutting edge technology you are learning about in class?
 1. What is uniquely interesting or effective about a given technology?
 1. Consider how any of these [technologies](https://github.com/cornelltech/startup-ideas/wiki/Technologies) could be applied to any answers from any other questions.
-### \#featureinsearchofaproduct
+
+### featureinsearchofaproduct
 
 1. What are the best features of the apps or applications that you use the most? What would it means for each of those features to be a standalone product?
 1. List the most utilized features on your phone's, tablet's, or desktop's operating system. What would it means for each of those features to be a standalone product?
