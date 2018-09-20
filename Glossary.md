@@ -1,4 +1,4 @@
-This is a glossary of all #tags and Follow-ups that appear in the syllabus.
+This is a glossary of all Uni tags and details that appear in the syllabus.
 
 ### Ideation #tags
 
@@ -26,7 +26,7 @@ This is a glossary of all #tags and Follow-ups that appear in the syllabus.
 1. **#dreamteam**: An idea created by a team assigned via Dreamteam
 1. **#vcbait**: An idea while playing VC Bait
 
-### Critique Follow-ups
+### Critique Details
 
 1. **Angel**: What is great about this idea?
 1. **Bigger**: What is the potential of this idea in terms of users, usage, and value? How can this idea have more users, usage, or value?
