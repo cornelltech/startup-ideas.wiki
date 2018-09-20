@@ -1,6 +1,6 @@
 For the following ideation methods, you can use these questions to help provoke startup ideas.
 
-### \#ineedthis
+### ineedthis
 
 1. What was the most time consuming or arduous task you completed last week?
 1. Name 5 of the most repetitive and trivial tasks that you complete from week-to-week.
@@ -23,7 +23,7 @@ For the following ideation methods, you can use these questions to help provoke 
 1. What motivates you more than anything else?
 1. Complete the following sentence. The most joyful time in my life was _________; I wish I could repeat the experience over and over again.
 
-### \#mything
+### mything
 
 1. The people who know you the best would say you are a master of what?
 1. What do you know that few people know or understand?
@@ -36,20 +36,20 @@ For the following ideation methods, you can use these questions to help provoke 
 1. What hobbies influence your professional life?
 1. What is your most unique ability?
 
-### \#whatsnew
+### whatsnew
 
 1. What is the latest meme?
 1. What are the most popular apps in the app store right now?
 1. What new user experience of an app or application confuses you?
 1. What behavior surprises you about your younger generation?
 
-### \#sameold
+### sameold
 
 1. What is an old technology that's been around a long time? How can it be made more invisible?
 1. What is an old technology that's been around a long time? How can it be made more human?
 1. What is an old technology that's been around a long time? How can it be made more natural?
 
-### \#technologyinsearchofaproblem
+### technologyinsearchofaproblem
 
 1. What is a cutting edge technology you are learning about in class?
 1. What is uniquely interesting or effective about a given technology?
