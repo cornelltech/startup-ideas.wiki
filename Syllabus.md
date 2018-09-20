@@ -23,6 +23,8 @@
 
 ## Class 2
 
+Seating & Teaming Assignment: http://bit.ly/2xDGWP2
+
 * Critical thinking exercise
 * Idea highlights
 * Where ideas come from
