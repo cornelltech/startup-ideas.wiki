@@ -41,6 +41,7 @@
 * Exercise: Angel and Devil critique
 
 ## Class 3
+Seating & Teaming Assignment: http://bit.ly/2xDGWP2
 
 * Critical thinking exercise
 * Idea highlights
@@ -54,6 +55,8 @@
 * Exercise: redefine vcbait ideation
 
 ## Class 4
+
+Seating & Teaming Assignment: http://bit.ly/2xDGWP2
 
 * Critical thinking exercise
 * Idea highlights
@@ -78,6 +81,8 @@
 
 ## Class 5
 
+Seating & Teaming Assignment: http://bit.ly/2xDGWP2
+
 * Critical thinking exercise
 * Idea highlights
 * Where ideas come from
@@ -94,6 +99,8 @@
 
 ## Class 6
 
+Seating & Teaming Assignment: http://bit.ly/2xDGWP2
+
 * Critical thinking exercise
 * Idea highlights
 * Critiquing and improving startup ideas
@@ -103,6 +110,8 @@
 * Exercise: Market Size critique
 
 ## Class 7
+
+Seating & Teaming Assignment: http://bit.ly/2xDGWP2
 
 * Critical thinking exercise
 * Idea highlights
