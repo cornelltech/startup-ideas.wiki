@@ -23,8 +23,6 @@
 
 ## Class 2
 
-Seating & Teaming Assignment: http://bit.ly/2xDGWP2
-
 * Critical thinking exercise
 * Idea highlights
 * Where ideas come from
@@ -43,7 +41,6 @@ Seating & Teaming Assignment: http://bit.ly/2xDGWP2
 * Exercise: Angel and Devil critique
 
 ## Class 3
-Seating & Teaming Assignment: https://docs.google.com/spreadsheets/d/1fJvdLZtBvrdqPytRxfY7Cs7n5t_Y-2OJR45MqT7DTaQ/edit#gid=1978004718
 
 * Critical thinking exercise
 * Idea highlights
@@ -57,8 +54,6 @@ Seating & Teaming Assignment: https://docs.google.com/spreadsheets/d/1fJvdLZtBvr
 * Exercise: redefine vcbait ideation
 
 ## Class 4
-
-Seating & Teaming Assignment: https://docs.google.com/spreadsheets/d/1fJvdLZtBvrdqPytRxfY7Cs7n5t_Y-2OJR45MqT7DTaQ/edit#gid=73548967
 
 * Critical thinking exercise
 * Idea highlights
@@ -83,8 +78,6 @@ Seating & Teaming Assignment: https://docs.google.com/spreadsheets/d/1fJvdLZtBvr
 
 ## Class 5
 
-Seating & Teaming Assignment: https://docs.google.com/spreadsheets/d/1fJvdLZtBvrdqPytRxfY7Cs7n5t_Y-2OJR45MqT7DTaQ/edit#gid=724494452
-
 * Critical thinking exercise
 * Idea highlights
 * Where ideas come from
@@ -101,8 +94,6 @@ Seating & Teaming Assignment: https://docs.google.com/spreadsheets/d/1fJvdLZtBvr
 
 ## Class 6
 
-Seating & Teaming Assignment: https://docs.google.com/spreadsheets/d/1fJvdLZtBvrdqPytRxfY7Cs7n5t_Y-2OJR45MqT7DTaQ/edit#gid=1440167617
-
 * Critical thinking exercise
 * Idea highlights
 * Critiquing and improving startup ideas
@@ -112,8 +103,6 @@ Seating & Teaming Assignment: https://docs.google.com/spreadsheets/d/1fJvdLZtBvr
 * Exercise: Market Size critique
 
 ## Class 7
-
-Seating & Teaming Assignment: https://docs.google.com/spreadsheets/d/1fJvdLZtBvrdqPytRxfY7Cs7n5t_Y-2OJR45MqT7DTaQ/edit#gid=1786003291
 
 * Critical thinking exercise
 * Idea highlights
