@@ -6,7 +6,7 @@
 ## Class 2
 
 * [Greg](https://drive.google.com/open?id=1bA3Xbea19zQgutoAFoXxVlyU6KHHhgmHNQt0Pqm59mc)
-* [Rei] (https://drive.google.com/file/d/1yj3gnYMqbF8HbPkNWgUjdOKhWz1qIhdu/view?usp=sharing)
+* [Rei](https://drive.google.com/open?id=1yj3gnYMqbF8HbPkNWgUjdOKhWz1qIhdu)
 
 ## Class 3
 
