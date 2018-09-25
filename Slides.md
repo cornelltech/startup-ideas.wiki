@@ -10,7 +10,7 @@
 
 ## Class 3
 
-* Greg
+* [Greg](https://drive.google.com/open?id=1jvKevAdhSRp_SwdfCbqeXTqsupgdIAeVNQnhiJr1qkU)
 * Rei
 
 ## Class 4
