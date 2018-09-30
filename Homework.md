@@ -191,4 +191,4 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * Sections 2 & 3
       * [Why You're Over-Thinking Your UI/UX](https://www.youtube.com/watch?v=Is2O666qDPs), Rohan Puri (video)
       * [Design in Tech](https://designintechreport.wordpress.com/), John Maeda (slides)
-      * [Decisions and Desire](https://hbr.org/2006/01/decisions-and-desire), Gardiner Morse (article)
+      * [Affordance, Conventions and Design](https://www.jnd.org/dn.mss/affordance_conv.html), Don Norman (essay)
