@@ -175,6 +175,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * Sections 2 & 3
       * [How to name your business](https://gimletmedia.com/episode/5-how-to-name-your-company/), Alex Blumberg (podcast)
       * [What makes great ideas?](https://www.youtube.com/watch?v=WXwT-gJhwG8), John Hegartey (video)
+      * [Four's a crowd](https://www.theguardian.com/music/2004/jan/17/classicalmusicandopera1), David Waterman (article)
 
 ## Class 7
 
