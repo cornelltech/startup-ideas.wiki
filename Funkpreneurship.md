@@ -29,7 +29,7 @@ Enter
 7. [I Can’t Tell You What To Do](https://open.spotify.com/track/2Sm7NXKZOpfQBesIV8HZ5S), ESG, *ESG*, 1991.
 > Now renegades are people with their own philosophy  
 They change the course of history
-8. [Renegades Of Funk](https://open.spotify.com/track/5EhxfnBrIfTkyqBBqw1xlA), Afrika Bambaataa & the Soulsonic Force, *Planet Rock: The Album, 1986. ([lyrics](https://genius.com/Afrika-bambaataa-and-soulsonic-force-renegades-of-funk-lyrics))
+8. [Renegades Of Funk](https://open.spotify.com/track/5EhxfnBrIfTkyqBBqw1xlA), Afrika Bambaataa & the Soulsonic Force, *Planet Rock: The Album*, 1986. ([lyrics](https://genius.com/Afrika-bambaataa-and-soulsonic-force-renegades-of-funk-lyrics))
 > I know how it feels when you know you're real  
 But every other time  
 You get up and get a raw deal  
