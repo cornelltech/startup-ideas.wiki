@@ -11,7 +11,7 @@
 ## Class 3
 
 * [Greg](https://drive.google.com/open?id=1jvKevAdhSRp_SwdfCbqeXTqsupgdIAeVNQnhiJr1qkU)
-* Rei
+* [Rei](https://drive.google.com/open?id=1DkAJSt95li-6GsdMuVe1pvK9hDN1fW7h)
 
 ## Class 4
 
