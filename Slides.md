@@ -15,7 +15,7 @@
 
 ## Class 4
 
-* Greg
+* [Greg](https://drive.google.com/open?id=1yMrQxSSpyvKKRguhYwuKP9TGxgkxQvssPH1k70xcU_I)
 * Rei
 * [Aaron](https://docs.google.com/presentation/d/1VQtj6Da3wQYwgg5iasAdNHdkBdiXS1q-2hokx8iSncw/edit#slide=id.p3)
 
