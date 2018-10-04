@@ -16,7 +16,7 @@
 ## Class 4
 
 * [Greg](https://drive.google.com/open?id=1yMrQxSSpyvKKRguhYwuKP9TGxgkxQvssPH1k70xcU_I)
-* Rei
+* [Rei](https://drive.google.com/open?id=1Kwrw73UKq5OIU4dut_lewYcqZL0ZH3ye)
 * [Aaron](https://docs.google.com/presentation/d/1VQtj6Da3wQYwgg5iasAdNHdkBdiXS1q-2hokx8iSncw/edit#slide=id.p3)
 
 ## Class 5
@@ -27,7 +27,7 @@
 ## Class 6
 
 * Greg
-* [Rei](https://drive.google.com/file/d/1zY8KV6L3ejQDkRgCPEgF1WDHkAlOva-j/view?usp=sharing)
+* Rei
 * [Thatcher](https://github.com/cornelltech/startup-ideas/blob/master/slides/Market%20Sizing%202017.pdf)
 
 ## Class 7
