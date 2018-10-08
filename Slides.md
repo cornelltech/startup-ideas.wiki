@@ -17,7 +17,7 @@
 
 * [Greg](https://drive.google.com/open?id=1yMrQxSSpyvKKRguhYwuKP9TGxgkxQvssPH1k70xcU_I)
 * [Rei](https://drive.google.com/open?id=1Kwrw73UKq5OIU4dut_lewYcqZL0ZH3ye)
-* [Aaron](https://docs.google.com/presentation/d/1VQtj6Da3wQYwgg5iasAdNHdkBdiXS1q-2hokx8iSncw/edit#slide=id.p3)
+* [Aaron](https://drive.google.com/file/d/1DTBS1Vi133SMdzd8OjMUNrR8AXMkc3f5/view?usp=sharing)
 
 ## Class 5
 
