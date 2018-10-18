@@ -108,11 +108,12 @@
 * Idea highlights
 * Critiquing and improving startup ideas
     * This week: risk
+        * Why You detail
         * Why Not detail
         * Early Adopter detail
         * Premortem detail
         * Skateboard detail
-        * Narrative detail
+        * Narrative detail        
 * Exercise: Details critique
 * Course survey
 * Outro
