@@ -133,7 +133,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * Add any compelling ideas you created during the in-class exercise to Uni, tagging the ideas as appropriate
    * Based on a Question from a faculty member, use the technologyinsearchofaproblem method to add at least one idea to Uni. Tag the ideas with technologyinsearchofaproblem and faculty.
    * Get together with one other person with whom you ideate well for an idea sprint! Add at least 25 ideas to Uni, using all 12 ideation methods at least once each, and the growth, value, and purpose startup paths at least once each. Tag the ideas with dreamteam, the method (if any), and both of you as contributors to the idea. Here are the 12 methods: sameold, mything, featureinsearchofaproduct, ineedthis, whatsnew, redefine, relate, rememberwhen, remove, replace, technologyinsearchofaproblem, youneedthis. Remember you can refer to the [[Glossary]] for help with methods.
-   * For three ideas in Uni that you have previously buzzed, complete the Disruptive detail to comment on disruptive potential of the idea and suggest a "new who" that may make the idea more disruptive
+   * For at least three ideas in Uni that you buzzed, complete the Disruptive detail to comment on disruptive potential of the idea and suggest a "new who" that may make the idea more disruptive
    * Come to the next class with an idea you like and be prepared to present and discuss it
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
    * Optional readings
