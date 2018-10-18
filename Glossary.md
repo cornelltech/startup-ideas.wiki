@@ -44,3 +44,4 @@ This is a glossary of all Uni tags and details that appear in the syllabus.
 1. **What If**: What if we changed or considered X for this idea?
 1. **Why Not**: Why do it despite all the reasons not to, even if it seems stupid or impossible to many?
 1. **Why Now**: Why is now the best time to execute on this idea?
+1. **Why You**: Why are you a great team of people to execute on this idea?
