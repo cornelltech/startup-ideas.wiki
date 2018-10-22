@@ -126,14 +126,14 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 5
 
 * Team Homework
-   * Get together with your assigned Dreamteam team. For the Class 5 Question in Uni, work together with your team to add to Uni at least as many ideas as your team size using the rememberwhen method. Tag the ideas with dreamteam and rememberwhen, and include all members of the team as contributors to the idea.
+   * Get together with your assigned Dreamteam team. For the Class 5 Question in Uni, work together with your team to add to Uni at least as many ideas as your team size using the rememberwhen method. Tag the ideas with dreamteam and rememberwhen, and include all members of the team as contributors to the idea. For each idea, complete the Desirable detail to express the idea's value to people.
 
 * Individual Homework
    * Reflect on the results of the teaming email homework. If you were named, what reasons were given, and do these reasons resonate with your own estimation of yourself? Whether you were named or not, what qualities do you have that your classmates did not know about and that may have helped the teaming exercise? Update your superpowers in the Superpowers Survey to aid the next round of teaming.
    * Add any compelling ideas you created during the in-class exercise to Uni, tagging the ideas as appropriate
    * Based on a Question from a faculty member, use the technologyinsearchofaproblem method to add at least one idea to Uni. Tag the ideas with technologyinsearchofaproblem and faculty.
    * Get together with one other person with whom you ideate well for an idea sprint! Add at least 25 ideas to Uni, using all 12 ideation methods at least once each, and the growth, value, and purpose startup paths at least once each. Tag the ideas with dreamteam, the method (if any), and both of you as contributors to the idea. Here are the 12 methods: sameold, mything, featureinsearchofaproduct, ineedthis, whatsnew, redefine, relate, rememberwhen, remove, replace, technologyinsearchofaproblem, youneedthis. Remember you can refer to the [[Glossary]] for help with methods.
-   * For at least three ideas in Uni that you buzzed, complete the Disruptive detail to comment on disruptive potential of the idea and suggest a "new who" that may make the idea more disruptive
+   * For at least three ideas in Uni that you buzzed, complete the Disruptive detail to comment on the disruptive potential of the idea and suggest a "new who" that may make the idea more disruptive
    * Come to the next class with an idea you like and be prepared to present and discuss it
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
    * Optional readings
@@ -156,7 +156,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 6
 
 * Team Homework
-   * In whatever team or teams you choose, complete details for your favorite ideas in Uni. By the next class, at least two of your ideas must have all of the details that appear in the [glossary](https://github.com/cornelltech/startup-ideas/wiki/Glossary). We encourage you to work with your teams from the last class exercise to complete at least some of the details, but it is entirely up to you this week to collaborate with any multiple combinations of your peers you want. Tallyho!
+   * In whatever team or teams you choose, complete details for your favorite ideas in Uni. By the next class, at least three of your ideas must have **all** of the details that appear in the [glossary](https://github.com/cornelltech/startup-ideas/wiki/Glossary). We encourage you to work with your teams from the last class exercise to complete at least some of the details, but it is entirely up to you this week to collaborate with any multiple combinations of your peers you want. Tallyho!
 
 * Individual Homework
    * Come to the next class with your favorite idea (the one you are considering working on in Studio next semester) and be prepared to present and discuss it; in particular, note any detail that you had difficulty completing or feel are not strong enough
