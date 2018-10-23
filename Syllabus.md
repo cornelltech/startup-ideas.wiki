@@ -90,6 +90,7 @@
        * Disruptive detail
        * Comparable detail
        * Is It Possible detail
+       * Desirable detail
 * Exercise: Disruptive "new who" critique
 
 ## Class 6
@@ -99,7 +100,6 @@
 * Critiquing and improving startup ideas
     * This week: sizing
         * Market Size detail
-        * Desirable detail
 * Exercise: Market Size critique
 
 ## Class 7
