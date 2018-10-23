@@ -158,7 +158,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * Get together with your assigned Dreamteam team. For the Class 6 Question in Uni, each team member must choose one idea they are excited about to add to Uni. Tag the idea with dreamteam, and include all members of the team as contributors to the idea. Work together with your team to complete **all** 17 details for each of the ideas—if your idea cannot stand up to this scrutiny, choose a different idea and start again. Then, once each team member has an idea they are happy with, submit this idea to the Idea Mixer for peer feedback. Finally, choose one of the ideas as a team and start a discussion in Uni with the assigned instructor (listed in the Dreamteam sheet next to your Dreamteam) to ask for feedback on the idea. Remember you can refer to the [[Glossary]] for help with details.
 
 * Individual Homework
-   * Review any ideas your receive via the Idea Mixer.
+   * Review any ideas your receive via the Idea Mixer: discuss and improve details in Uni as you see fit (note that you can add new versions details in Uni)—this is a perfect opportunity to rack up thanks!
    * Come to the next class with your favorite idea (the one you are considering working on in Studio next semester), with all details completed, and be prepared to present and discuss it; in particular, note any details that you had difficulty completing or feel are not strong enough. (This can be the idea you worked on with your Dreamteam, above)
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
    * Optional readings
