@@ -159,7 +159,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
    * In whatever team or teams you choose, complete details for your favorite ideas in Uni. By the next class, at least three of your ideas must have **all** of the details that appear in the [glossary](https://github.com/cornelltech/startup-ideas/wiki/Glossary). We encourage you to work with your teams from the last class exercise to complete at least some of the details, but it is entirely up to you this week to collaborate with any multiple combinations of your peers you want. Tallyho!
 
 * Individual Homework
-   * Come to the next class with your favorite idea (the one you are considering working on in Studio next semester) and be prepared to present and discuss it; in particular, note any detail that you had difficulty completing or feel are not strong enough
+   * Come to the next class with your favorite idea (the one you are considering working on in Studio next semester) and be prepared to present and discuss it; in particular, note any details that you had difficulty completing or feel are not strong enough
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
    * Optional readings
       * [Does Your Startup Give You Goose Bumps?](https://medium.com/@beninjlm/does-your-startup-give-you-goose-bumps-2f049f28bb0), Ben Wiener
