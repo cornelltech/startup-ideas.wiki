@@ -31,7 +31,7 @@ This is a glossary of all Uni tags and details that appear in the syllabus.
 1. **Angel**: What is great about this idea?
 1. **Bigger**: What is the potential of this idea in terms of users, usage, and value? How can this idea have more users, usage, or value?
 1. **Comparable**: Who are other competitors or players in this space?
-1. **Desirable**: How does this idea capture the hearts and souls of real people? Why do they need this idea?
+1. **Desirable**: How does this idea capture the hearts and souls of real people (or companies, or another audience)? Why do they need this idea?
 1. **Devil**: What is NOT great about this idea?
 1. **Disruptive**: Is this idea a gimmick, incremental, radical, or disruptive? How can this idea be more disruptive?
 1. **Early Adopter**: Who are the early adopters of this idea?
