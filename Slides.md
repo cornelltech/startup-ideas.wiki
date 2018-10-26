@@ -22,7 +22,7 @@
 ## Class 5
 
 * [Greg](https://drive.google.com/open?id=1cbzrtEfQjGb2OYf9nFVYXR29poCkoMfW_XRdMpPuADY)
-* Rei
+* [Rei](https://drive.google.com/file/d/1LxEkgcjHZx9DpD6RwxPNw_vP-nr5xfHF/view?usp=sharing)
 
 ## Class 6
 
