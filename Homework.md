@@ -126,7 +126,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 5
 
 * Team Homework
-   * Get together with your assigned Dreamteam team. For the Class 5 Question in Uni, work together with your team to add to Uni at least as many ideas as your team size using the rememberwhen method. Tag the ideas with dreamteam and rememberwhen, and include all members of the team as contributors to the ideas. For each idea, complete the Desirable, Disruptive, Comparable, and Is It Possible details. Choose one of the ideas as a team and start a discussion in Uni with the assigned instructor (listed in the Dreamteam sheet) to ask for feedback on your idea. Remember you can refer to the [[Glossary]] for help with details.
+   * Get together with your assigned Dreamteam team. For the Class 5 Question in Uni, work together with your team to add to Uni at least as many ideas as your team size using the rememberwhen method. Tag the ideas with dreamteam and rememberwhen, and include all members of the team as contributors to the ideas. For each idea, complete the Desirable, Disruptive, Comparable, and Is It Possible details. Choose one of the ideas as a team and start a discussion in Uni with the assigned instructor (listed in the Dreamteam sheet) to ask for feedback on your idea (i.e., @mention the instructor in the discussion area for the given idea). Remember you can refer to the [[Glossary]] for help with details.
 
 * Individual Homework
    * Reflect on the results of the teaming email homework. If you were named, what reasons were given, and do these reasons resonate with your own estimation of yourself? Whether you were named or not, what qualities do you have that your classmates did not know about and that may have helped the teaming exercise? Update your superpowers in the Superpowers Survey to aid the next round of teaming.
@@ -154,7 +154,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 ## Class 6
 
 * Team Homework
-   * Get together with your assigned Dreamteam team. For the Class 6 Question in Uni, each team member must choose one idea they are excited about to add to Uni. Tag the idea with dreamteam, and include all members of the team as contributors to the idea. Work together with your team to complete **all** 17 details for each of the ideas—if your idea cannot stand up to this scrutiny, choose a different idea and start again! Choose one of the ideas as a team and start a discussion in Uni with the assigned instructor (listed in the Dreamteam sheet) to ask for feedback on the idea. Remember you can refer to the [[Glossary]] for help with details.
+   * Get together with your assigned Dreamteam team. For the Class 6 Question in Uni, each team member must choose one idea they are excited about to add to Uni. Tag the idea with dreamteam, and include all members of the team as contributors to the idea. Work together with your team to complete **all** 17 details for each of the ideas—if your idea cannot stand up to this scrutiny, choose a different idea and start again! Choose one of the ideas as a team and start a discussion in Uni with the assigned instructor (listed in the Dreamteam sheet) to ask for feedback on the idea (i.e., @mention the instructor in the discussion area for the given idea). Remember you can refer to the [[Glossary]] for help with details.
 
 * Individual Homework
    * For one or more of your ideas (which can be the idea you worked on with your Dreamteam above), submit the idea to the Idea Mixer for peer feedback
