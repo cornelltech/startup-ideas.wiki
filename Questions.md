@@ -82,56 +82,58 @@ For the following ideation methods, you can use these questions to help provoke 
 
 #diversityscore
 Using the point system below, what is your diversity score:
-5 pts	Programming skills
+
+5 pts - 	Programming skills
  
-1 pt	Industry expertise         
+1 pt - 	Industry expertise         
 
-5 pts	Languages          
+5 pts - 	Languages          
 
-1 pt	Introversion       
+1 pt - 	Introversion       
 
-1 pt	Extraversion       
+1 pt - 	Extraversion       
 
-1 pt	Creative           
+1 pt - 	Creative           
 
-1 pt	Mastery of ‘X’ skills         
+1 pt - 	Mastery of ‘X’ skills         
 
-1 pt	Analytical           
+1 pt - 	Analytical           
 
-1 pt	Physical ability   
+1 pt - 	Physical ability   
 
-1 pt	Strategy focused             
+1 pt - 	Strategy focused             
 
-1 pt	Execution focused           
+1 pt - 	Execution focused           
 
-5 pts	Ethnicity            
+5 pts - 	Ethnicity            
 
-5 pts	Sexual orientation   
+5 pts - 	Sexual orientation   
 
-5 pts	Gender 
+5 pts - 	Gender 
 
-5 pts	Race   
+5 pts - 	Race   
 
-1 pt	Religion 
+1 pt - 	Religion 
 
-1 pt	Socioeconomic status    
+1 pt - 	Socioeconomic status    
 
-1 pt	Age        
+1 pt - 	Age        
 
-1 pt	Life experience  
+1 pt - 	Life experience  
 
-1 pt	Contemplative   
+1 pt - 	Contemplative   
 
-1 pt	Drive     
+1 pt - 	Drive     
 
-1 pt	Visionary 
+1 pt - 	Visionary 
 
-1 pt	Motivation
+1 pt - 	Motivation
 
-1 pt	Design sense      
+1 pt - 	Design sense      
 
-1 pt	Meticulous        
+1 pt - 	Meticulous        
 
-1 pt	Calmness          
+1 pt - 	Calmness          
 
-1 pt	Extreme discipline
+1 pt - 	Extreme discipline
+
