@@ -61,3 +61,20 @@ For the following ideation methods, you can use these questions to help provoke 
 1. List the most utilized features on your phone's, tablet's, or desktop's operating system. What would it means for each of those features to be a standalone product?
 
 ### uniqueabilitiesandperspectives 
+1. What 
+1. What 
+1. What 
+1. What 
+1. What 
+1. What 
+1. What 
+1. What 
+1. What 
+1. What 
+1. What 
+1. What 
+1. What 
+1. What 
+1. What 
+1. What 
+1. What 
