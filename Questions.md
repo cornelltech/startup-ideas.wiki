@@ -81,7 +81,7 @@ For the following ideation methods, you can use these questions to help provoke 
 1. How do you calm yourself? How can that experience be improved?
 
 #diversityscore
-Using the point system below, what is your diversity score:
+Using the point system below, what is your diversity score?
 
 5 pts - 	Programming skills
  
