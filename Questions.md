@@ -63,15 +63,15 @@ For the following ideation methods, you can use these questions to help provoke 
 ### uniqueabilitiesandperspectives 
 1. List the programming languages where you have proficiency. What problems can't be solved with these programming languages.
 1. In what industries do you have the most expertise? What's most inefficient about those industries?
-1. What markets do you feel comfortable entering based on your language skills?
-1. What are the types of products that are designed for introverts? Whats a missing product for this demographic?
-1. What are the types of products that are designed for extroverts? Whats a missing product for this demographic?
+1. What very large markets don't you feel comfortable entering based on your language skills?
+1. What are the types of products that are designed for introverts? What's a missing product for this demographic?
+1. What are the types of products that are designed for extroverts? What's a missing product for this demographic?
 1. What is the most creative thing you've built? How could that be bigger if you had different, complementary skills?
-1. What skills have you mastered? What could have been in place to better in able you to master those skills?
+1. What skills haven't you mastered? What could be in place to better enable you to master those skills?
 1. What does it mean to be analytical? What are things that could be built to make a non-analytical person more analytical?
-1. What human physical ability can be assisted by machines that are not yet built?
+1. Which of your physical abilities can be assisted by machines that are not yet built? Are there people at Cornell Tech with those physical abilities that you can study?
 1. Strategy is a key to remaining competitive. How do you simplify strategy and the execution of it?
-1. What is something that you do too slowly? What can be built to make you 10x faster? 
+1. What is something that you do too slowly? Who does it much faster than you and What can be built to make that person 10x faster? 
 1. Because of your ethnicity, gender, race, or religion, you are uniquely able to understand what compared to others who are not from that demographic?
 1. How can you bring an experience that is usually experienced by a small group to the masses?
 1. What is something that your generation does or believe that is fundamentally different than generations that came before you?
