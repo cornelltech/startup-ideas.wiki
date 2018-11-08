@@ -28,7 +28,7 @@
 
 * Greg
 * Rei
-* [Thatcher](https://github.com/cornelltech/startup-ideas/blob/master/slides/Market%20Sizing%202017.pdf)
+* [Thatcher](https://github.com/cornelltech/startup-ideas/blob/master/slides/Market%20Sizing%202018.pdf)
 
 ## Class 7
 
