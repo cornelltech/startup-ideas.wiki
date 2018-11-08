@@ -79,3 +79,33 @@ For the following ideation methods, you can use these questions to help provoke 
 1. How do spend time contemplating hard problems? How can that process be improved?
 1. How can you systematize discipline to enable more people to benefit from it?
 1. How do you calm yourself? How can that experience be improved?
+
+#diversityscore
+Using the point system below, what is your diversity score:
+1.	Programming skills          5 pt
+1.	Industry expertise           1 pt
+1.	Languages          5 pt
+1.	Introversion       1 pt
+1.	Extraversion       1 pt
+1.	Creative              1 pt
+1.	Mastery of ‘X’ skills         1 pt
+1.	Analytical           1 pt
+1.	Physical ability   1 pt
+1.	Strategy focused             1 pt
+1.	Execution focused           1 pt
+1.	Ethnicity             5 pt
+1.	Sexual orientation           5 pt
+1.	Gender 5 pt
+1.	Race      5 pt
+1.	Religion 1 pt
+1.	Socioeconomic status    1 pt
+1.	Age        1 pt
+1.	Life experience  1 pt
+1.	Contemplative   1 pt
+1.	Drive     1 pt
+1.	Visionary            1 pt
+1.	Motivation         1 pt
+1.	Design sense      1 pt
+1.	Meticulous         1 pt
+1.	Calmness            1 pt
+1.	Extreme discipline           1 pt
