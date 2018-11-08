@@ -26,7 +26,7 @@
 
 ## Class 6
 
-* Greg
+* [Greg](https://drive.google.com/open?id=1ZYt6mZb-6ELZMwi11LTa5jizrGsiuG0ggIYMeE_VDuc)
 * Rei
 * [Thatcher](https://github.com/cornelltech/startup-ideas/blob/master/slides/Market%20Sizing%202018.pdf)
 
