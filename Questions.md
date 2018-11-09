@@ -81,59 +81,60 @@ For the following ideation methods, you can use these questions to help provoke 
 1. How do you calm yourself? How can that experience be improved?
 
 #diversityscore
-Using the point system below, what is your diversity score?
+Using the point system below, what is your diversity score? How many of these attributes do you have in your company?
 
-5 pts - 	Programming skills
+ Programming skills
  
-1 pt - 	Industry expertise         
+ Industry expertise         
 
-5 pts - 	Languages          
+ Languages          
 
-1 pt - 	Introversion       
+ Introversion       
 
-1 pt - 	Extraversion       
+ Extraversion       
 
-1 pt - 	Creative           
+ Creative           
 
-1 pt - 	Mastery of ‘X’ skills         
+ Mastery of ‘X’ skills         
 
-1 pt - 	Analytical           
+ Analytical           
 
-1 pt - 	Physical ability   
+ Physical ability   
 
-1 pt - 	Strategy focused             
+ Strategy focused             
 
-1 pt - 	Execution focused           
+ Execution focused           
 
-5 pts - 	Ethnicity            
+ Ethnicity            
 
-5 pts - 	Sexual orientation   
+ Sexual orientation   
 
-5 pts - 	Gender 
+ Gender 
 
-5 pts - 	Race   
+ Race   
 
-1 pt - 	Religion 
+ Religion 
 
-1 pt - 	Socioeconomic status    
+ Socioeconomic status    
 
-1 pt - 	Age        
+ Age        
 
-1 pt - 	Life experience  
+ Life experience  
 
-1 pt - 	Contemplative   
+ Contemplative   
 
-1 pt - 	Drive     
+ Drive     
 
-1 pt - 	Visionary 
+ Visionary 
 
-1 pt - 	Motivation
+ Motivation
 
-1 pt - 	Design sense      
+ Design sense      
 
-1 pt - 	Meticulous        
+ Meticulous        
 
-1 pt - 	Calmness          
+ Calmness          
 
-1 pt - 	Extreme discipline
+ Extreme discipline
+
 
