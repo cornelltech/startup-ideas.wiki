@@ -158,7 +158,7 @@ You can find subtitled versions of several of the video-based homeworks [here](h
 
 * Individual Homework
    * For one of your ideas, (which can be the idea you worked on with your Dreamteam above, or another idea you want feedback on), complete all 17 details, and submit the idea to Backscratch for peer feedback (i.e., in Uni for you idea @mention the student listed in the Backstratch tab in the teaming spreadsheet and ask for help)
-   * . When you are asked for review via Backscratch (i.e., a Uni @mention), review all details of the idea, and add improved versions of at least ten of the details—this is a perfect opportunity to rack up thanks!
+   * When you are asked for review via Backscratch (i.e., a Uni @mention), review all details of the idea, and add improved versions of at least ten of the details—this is a perfect opportunity to rack up thanks!
    * Come to the next class with your favorite idea (the one you are considering working on in Studio next semester), with all details completed, and be prepared to present and discuss it; in particular, note any details that you had difficulty completing or feel are not strong enough. This can be the idea you worked on with your Dreamteam, and is hopefully an idea you put through Backscratch for review.
    * Throughout the semester, add any other new ideas you have to Uni, either individually or with others, and engage with other ideas in Uni
    * Optional readings
