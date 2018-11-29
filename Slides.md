@@ -32,5 +32,5 @@
 
 ## Class 7
 
-* Greg
+* [Greg](https://drive.google.com/open?id=1I4NvpvrLwmfIHmNNGoXI6GJhzdvieDOpVdx25_FObGM)
 * Rei
